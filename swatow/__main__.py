@@ -38,13 +38,14 @@ def build() -> None:
 def lookup(texts: list[str]) -> None:
     """列出讀音、連讀寫法與依據；有連讀寫法時按汕頭市區調值表推算各音節調值。"""
     accent = sandhi.Accent()
-    rows = list(csv.reader((sources.BUILD / 'index.tsv').open(encoding='utf-8'), delimiter='\t'))
+    rows = sources.table(sources.BUILD / 'index.tsv')
     for text in texts:
-        for word, tlo, notations, weight, basis in rows:
-            if word != text:
-                continue
-            pitches = ' / '.join('-'.join(map(str, accent.pitches(n))) for n in notations.split(' / ') if n)
-            print('\t'.join([word, tlo, notations, pitches, weight, basis]))
+        matches = [row for row in rows if row['詞'] == text]
+        if not matches:
+            print(f'{text}\t詞典未收')
+        for row in matches:
+            pitches = ' / '.join('-'.join(map(str, accent.pitches(n))) for n in row['連讀'].split(' / ') if n)
+            print('\t'.join([text, row['讀音'], row['連讀'], pitches, row['權重'], row['依據']]))
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog='python -m swatow')

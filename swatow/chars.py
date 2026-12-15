@@ -88,7 +88,6 @@ class Chars:
             if m := re.fullmatch(r'   ([a-z0-9]+),([^,]*),(\d),(-?\d),(-?\d),[^:]*:\s*', line):
                 initial, final, tone, category, frequency = m.groups()
                 accent_block = ''
-                current = []
                 # 頻率 -1 表示各地有口音差，按「常用」處理。頻率 3（罕用）的多是文讀，成語、書面詞會用到，照收但權重最低。
                 current = self._add_pujbase(char, puj.tlo('' if initial == '0' else initial, final, tone), int(category), 1 if frequency == '-1' else int(frequency))
                 continue

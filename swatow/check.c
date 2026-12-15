@@ -12,6 +12,8 @@ int main(int argc, char **argv) {
   traits.shared_data_dir = argv[1];
   traits.user_data_dir = argv[2];
   traits.min_log_level = 2;
+  // 空字串表示日誌只寫到 stderr，不在暫存目錄留檔。
+  traits.log_dir = "";
   api->setup(&traits);
   api->deployer_initialize(&traits);
   api->initialize(&traits);

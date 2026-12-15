@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from swatow.sources import CACHE, DATA, ROOT, table
+from swatow.sources import CACHE, DATA, ROOT, fetch, table
 
 SHARED_DATA = (
     ('prelude_default', 'default.yaml'),
@@ -26,6 +26,8 @@ SHARED_DATA = (
 
 def run() -> None:
     prefix = Path(os.environ.get('RIME_PREFIX', '/usr'))
+    # 測試目錄的共享資料取自來源快取，未建置過也能直接跑。
+    fetch()
     cases = table(DATA / 'typing.tsv')
     with tempfile.TemporaryDirectory() as work:
         work_dir = Path(work)
@@ -46,7 +48,8 @@ def run() -> None:
             args += [case['方案'], case['按鍵']]
         # librime 依賴的其他函式庫與它放在同一目錄。
         env = dict(os.environ, LD_LIBRARY_PATH=f'{prefix}/lib')
-        output = subprocess.run(args, check=True, capture_output=True, text=True, env=env).stdout.splitlines()
+        # librime 的錯誤日誌直接寫到 stderr，部署失敗時可見。
+        output = subprocess.run(args, check=True, stdout=subprocess.PIPE, text=True, env=env).stdout.splitlines()
     first = 0
     for case, line in zip(cases, output):
         candidates = [item.split('\x1f') for item in line.split('\t')] if line else []
