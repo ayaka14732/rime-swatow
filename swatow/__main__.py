@@ -18,8 +18,8 @@ def write_tsv(path: Path, header: list[str], rows: list[list[object]]) -> None:
 def build() -> None:
     sources.fetch()
     puj = phonology.Puj(sources.read('rules'))
-    chars = Chars(puj)
     forms = Forms()
+    chars = Chars(puj, forms)
     lexicon = Lexicon(chars, puj, forms)
     entries = lexicon.entries()
     single = [(char, tlo, weight) for char in sorted(chars.readings) if is_han(char) and forms.standard(char) for tlo, weight in lexicon.char_weights(char)]
@@ -32,8 +32,9 @@ def build() -> None:
     write_tsv(report / 's2t.tsv', ['簡體', 'OpenCC', '出處'], [[form, converted, ' '.join(sorted(refs))] for form, (converted, refs) in sorted(forms.unchecked.items())])
     write_tsv(report / 'unaligned.tsv', ['詞', '原碼', '出處'], [[word, ex.code, f'{ex.origin}:{ex.line}'] for ex, word in lexicon.unaligned])
     write_tsv(report / 'missing.tsv', ['字', '八股文字頻'], [[char, weight] for char, weight in lexicon.missing.most_common()])
-    write_tsv(report / 'uncertain.tsv', ['字', '暫定潮羅', 'dieghv 原碼'], [[char, tlo, code] for (char, tlo), code in chars.uncertain.items()])
-    print(f'單字讀音 {len(single)}，多字詞 {len(entries)}；待判：拼合存疑 {len(doubtful)}，簡轉繁未校 {len(forms.unchecked)}，韻部未定 {len(chars.uncertain)}')
+    # 非標準字形（如簡體字）不入詞典，其讀音不必判斷。
+    write_tsv(report / 'uncertain.tsv', ['字', '暫定潮羅', '出處', '原碼', '粵拼'], [[char, tlo, origin, code, ' '.join(chars.jyutping.get(char, []))] for (char, tlo), (origin, code) in chars.uncertain.items() if forms.standard(char)])
+    print(f'單字讀音 {len(single)}，多字詞 {len(entries)}；待判：拼合存疑 {len(doubtful)}，簡轉繁未校 {len(forms.unchecked)}，韻部未定 {sum(forms.standard(char) for char, _ in chars.uncertain)}')
 
 def lookup(texts: list[str]) -> None:
     """列出讀音、連讀寫法與依據；有連讀寫法時按汕頭市區調值表推算各音節調值。"""

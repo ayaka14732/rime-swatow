@@ -78,10 +78,21 @@ def from_dieghv(code: str) -> str:
     final = _nasal(final.replace('v', 'ur'))
     return initial + final + tone
 
-def from_1960(code: str) -> str:
-    # 府城的 iê、iou、iêng、uêng 等韻先換成汕頭的對應韻，其餘差異由逐字比對時的 similar() 容許。
+# 府城韻母中能定潮羅韻部的：an/ang 雖合流，-ian、-uan 類讀 iêng、uêng（入聲 iêg、uêg），與 -iang、-uang 類的 iang、uang 仍分；
+# 「飯」「門」一類府城仍讀 png、mng，所以府城的 ung、ug 只能是潮羅 un、ut（汕頭唇音聲母後 -ung 的歧義在府城不存在）。
+FUCHENG_FINALS = {'iêng': 'ian', 'uêng': 'uan', 'iêg': 'iat', 'uêg': 'uat', 'ung': 'un', 'ug': 'ut'}
+
+def from_fucheng(code: str) -> str:
+    """teochew-g2p 的府城音換成潮羅：FUCHENG_FINALS 的韻母直接寫成潮羅韻部，其餘同 from_1960()。"""
     initial, final, tone = _split_dieghv(code)
-    for old, new in (('iêng', 'iang'), ('uêng', 'uang'), ('iêg', 'iak'), ('uêg', 'uak'), ('iou', 'iau'), ('iê', 'io')):
+    if final in FUCHENG_FINALS:
+        return initial + FUCHENG_FINALS[final] + tone
+    return from_1960(code)
+
+def from_1960(code: str) -> str:
+    """1960 年《潮州話拼音方案》的音節換成潮羅：iê、iou 換成汕頭的 io、iau，其餘差異由逐字比對時的 similar() 容許。"""
+    initial, final, tone = _split_dieghv(code)
+    for old, new in (('iou', 'iau'), ('iê', 'io')):
         final = final.replace(old, new)
     final = final.replace('ê', 'E').replace('e', 'ur').replace('E', 'e').replace('ao', 'au')
     final = re.sub(r'b$', 'p', final)
@@ -148,45 +159,80 @@ class Puj:
         return self.tlo(*split(code))
 
 MERGED_FINALS = {'ang': 'an', 'ak': 'at', 'iang': 'ian', 'iak': 'iat', 'uang': 'uan', 'uak': 'uat'}
+LABIALS = ('p', 'ph', 'b', 'm')
 
-def coda(syllable: str) -> str:
-    """潮羅音節的韻尾類別：-m/-p 為 m，-n/-t 為 n，-ng/-k 為 ng，其餘為空。"""
-    final = split(syllable)[1]
-    if re.search(r'[aeiou][mp]$', final):
-        return 'm'
-    if re.search(r'[aeiou]n$|urn$|t$', final):
-        return 'n'
-    if re.search(r'[aeiou]ng$|k$', final):
-        return 'ng'
+def rhyme_group(code: str) -> str:
+    """粵拼音節所屬的韻攝組，用來推定潮羅韻部；推不出時為空。
+
+    韻尾本身不足以定潮羅韻部（見 docs/design.md「推定潮羅韻部」），所以看整個韻母：-ong、-oeng、-ung 及其入聲為「宕江通」；-ang、-aang、-eng、-ing 及其入聲為「曾梗」；-m/-p 為「咸深」；-n/-t 為「臻山」，其中 -an/-at 多屬臻攝開口，另記為「臻開」；唇音聲母的 -aan/-aat/-an/-at 可能是中古 -m 韻異化而來（「凡」faan4、「法」faat3），另記為「唇化」。
+    """
+    m = re.fullmatch(r'(gw|kw|ng|[bpmfdtnlgkhwzcsj]?)([a-z]+?)(\d)', code)
+    if m is None:
+        return ''
+    initial, final = m.group(1), m.group(2)
+    if re.fullmatch(r'(o|oe|u)(ng|k)', final):
+        return '宕江通'
+    if re.fullmatch(r'(aa?|e|i)(ng|k)', final):
+        return '曾梗'
+    if re.search(r'[mp]$', final):
+        return '咸深'
+    if re.search(r'[nt]$', final):
+        if initial in ('b', 'p', 'm', 'f') and final in ('aan', 'aat', 'an', 'at'):
+            return '唇化'
+        return '臻開' if final in ('an', 'at') else '臻山'
     return ''
 
-def jyutping_coda(code: str) -> str:
-    """粵拼保留中古 -m/-n/-ng/-p/-t/-k 韻尾，用來推定潮羅的韻部。"""
-    m = re.search(r'[aeiouy](m|n|ng|p|t|k)\d$', code)
-    return {'m': 'm', 'p': 'm', 'n': 'n', 't': 'n', 'ng': 'ng', 'k': 'ng'}[m.group(1)] if m else ''
+def guess_tlo(phonetic: str, groups: set[str], others: list[str]) -> tuple[str, bool]:
+    """把只知汕頭讀音的音節寫成潮羅，第二項表示韻部是否確定；不確定的須在 data/chars.tsv 判斷。groups 是該字各粵拼讀音的韻攝組，others 是該字已有讀音的潮羅寫法。
 
-def guess_tlo(phonetic: str, codas: set[str]) -> tuple[str, bool]:
-    """把只知汕頭讀音的音節寫成潮羅，第二項表示韻部是否確定。
-
-    -ing/-ik 一律是潮羅 in/it。-ang、-ak 一類按 codas（同字其他讀音或粵拼的韻尾類別）推定，只有 -n/-t（或 -m/-p）一類時取該類；推不出時暫取 -ng/-k，須在 data/chars.tsv 判斷。
+    依據與準確率見 docs/design.md「推定潮羅韻部」：
+    - 同字已有汕頭韻母相同的讀音（只差聲母或聲調，如「凡」huam5 之於 huam6）時，照抄其韻部。唇音聲母的 -ung 例外，見下。
+    - -ing/-ik、-uk、-urk 一律是 in/it、ut、urt（潮羅沒有 ing、uk 等韻母）。
+    - -ung 是 un；唇音聲母後也可能是潮羅 B62 飯部的 ung（「飯」pung7、「門」mung5），不確定。
+    - -urng：零聲母與 h 聲母一律是 urn，k 組以外的聲母一律是聲母加 ng（「村」tshng1）；k 組聲母按韻攝，臻開、唇化（「根」gan1）是 urn，宕江通、其餘臻山（「岡」gong1、「管」gun2）是 ng。
+    - -ang 一類：宕江通是 -ng，臻山是 -n。唇音聲母的 -uang/-uak 可能是 B31 凡部的 -m（「凡」「法」），不確定。曾梗攝的 -uang/-uak 是 -ng；-ang、-iang 一類文白不一，不確定：唇音聲母暫取 -ng（「北」pak4、「崩」pang1），其餘暫取 B43 等部的 -n（「等」tan2、「力」lat8）。
     """
     initial, final, tone = split(phonetic)
-    final = {'ing': 'in', 'ik': 'it', 'uk': 'ut', 'urk': 'urt'}.get(final, final)
-    if final == 'ung' and initial not in ('p', 'ph', 'm', 'b'):
-        final = 'un'
+    if not (final == 'ung' and initial in LABIALS):
+        same = {initial + split(other)[1] + tone for other in others if split(shantou(other))[1] == final}
+        same = {tlo for tlo in same if shantou(tlo) == phonetic}
+        if len(same) == 1:
+            return same.pop(), True
+    if final in ('ing', 'ik', 'uk', 'urk'):
+        return initial + {'ing': 'in', 'ik': 'it', 'uk': 'ut', 'urk': 'urt'}[final] + tone, True
+    if final == 'ung':
+        return initial + 'un' + tone, initial not in LABIALS
     if final == 'urng':
-        final = 'urn' if initial in ('', 'h', 'k', 'kh', 'g', 'ng') else 'ng'
+        # shantou() 不把 hng、ng 換成 urng，所以零聲母與 h 聲母的 -urng 只能來自 urn；潮羅 urn 只見於這兩者與 k 組聲母之後。
+        if initial in ('', 'h'):
+            return initial + 'urn' + tone, True
+        if initial not in ('k', 'kh', 'g', 'ng'):
+            return initial + 'ng' + tone, True
+        if groups and groups <= {'臻開', '唇化'}:
+            return initial + 'urn' + tone, True
+        if groups and groups <= {'宕江通', '臻山'}:
+            return initial + 'ng' + tone, True
+        return initial + 'urn' + tone, False
     if final not in MERGED_FINALS:
-        return initial + final + tone, True
-    codas = codas - {''}
-    if codas == {'n'}:
-        final = MERGED_FINALS[final]
-    elif codas == {'m'} and final in ('uang', 'uak'):
-        final = {'uang': 'uam', 'uak': 'uap'}[final]
-    return initial + final + tone, len(codas) == 1
+        return phonetic, True
+    coronal = initial + MERGED_FINALS[final] + tone
+    if groups and groups <= {'臻山', '臻開'}:
+        return coronal, True
+    if groups and groups <= {'臻山', '臻開', '唇化'}:
+        return coronal, final not in ('uang', 'uak')
+    if '宕江通' in groups and groups <= {'宕江通', '曾梗'}:
+        return phonetic, True
+    if groups == {'曾梗'} and final in ('uang', 'uak'):
+        return phonetic, True
+    if groups == {'咸深'} and final in ('uang', 'uak'):
+        return initial + {'uang': 'uam', 'uak': 'uap'}[final] + tone, False
+    return (coronal if '曾梗' in groups and initial not in LABIALS else phonetic), False
 
 def similar(a: str, b: str) -> bool:
-    """府城音換算後與汕頭讀音仍可能差一兩個韻母字母（如 ie/io 以外的零星對應），聲母、聲調相同即視為同一讀音。"""
+    """府城音換算後與汕頭讀音仍可能差一兩個韻母字母，聲母、聲調相同即視為同一讀音。
+
+    差異不限元音：鼻化在兩地也不一致（「幽」汕頭 iunn1、府城 iu1）。限定韻尾相同會丟掉這類正確的對應，而詞中讀音與字表讀音韻尾相同的錯配（「磚」府城口語 tsng1 配到汕頭文讀 tsuang1）照樣攔不住，所以不加限制；只在該字恰有一個相近讀音時採用。
+    """
     ai, af, at = split(a)
     bi, bf, bt = split(b)
     return ai == bi and at == bt and _distance(af, bf) <= 2

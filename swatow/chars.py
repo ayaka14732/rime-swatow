@@ -3,9 +3,8 @@
 import re
 from dataclasses import dataclass, field
 
-import opencc
-
 from swatow import phonology
+from swatow.forms import Forms
 from swatow.sources import DATA, read, table
 
 # pujbase 的文白標記與使用頻率標記，見其 README。
@@ -31,14 +30,15 @@ class Example:
     line: int
 
 class Chars:
-    def __init__(self, puj: phonology.Puj):
+    def __init__(self, puj: phonology.Puj, forms: Forms):
+        self.forms = forms
         self.readings: dict[str, list[Reading]] = {}
         self.defaults: dict[str, str] = {}
         # 只在詞尾生效的預設讀音，如「X中」的「中」取 tang1。
         self.final_defaults: dict[str, str] = {}
         self.examples: list[Example] = []
-        # 韻部推不出的 dieghv 讀音，鍵為（字, 暫定潮羅），值為 dieghv 原碼。
-        self.uncertain: dict[tuple[str, str], str] = {}
+        # 韻部推不出的讀音，鍵為（字, 暫定潮羅），值為（出處, 原碼）。
+        self.uncertain: dict[tuple[str, str], tuple[str, str]] = {}
         self.optional_nasal: list[tuple[str, Reading, Reading]] = []
         self.jyutping: dict[str, list[str]] = {}
         self.fucheng = {char: codes.split('|') for char, codes in (line.split('#') for line in read('chars').splitlines() if '#' in line)}
@@ -123,15 +123,17 @@ class Chars:
                 if (old := self.get(word, phonology.shantou(phonetic))) is not None:
                     old.origins.add('dieghv')
                 else:
-                    tlo, certain = phonology.guess_tlo(phonetic, self.codas(word))
+                    tlo, certain = phonology.guess_tlo(phonetic, self.rhymes(word), self.tlos(word))
                     self._add(word, Reading(tlo, UNKNOWN, 0, {'dieghv'}))
                     if not certain:
-                        self.uncertain[word, tlo] = code
+                        self.uncertain[word, tlo] = (f'dieghv:{number}', code)
             else:
                 self.examples.append(Example(word, code, 'dieghv', number))
 
     def _apply_decisions(self) -> None:
-        for row in table(DATA / 'chars.tsv'):
+        """兩份汕頭字表都沒有的字，先借異體讀音或取府城字音，再套用判斷；這些字排在最後，借來的讀音才是判斷後的。"""
+        for row in sorted(table(DATA / 'chars.tsv'), key=lambda row: row['字'] not in self.readings):
+            self.ensure(row['字'])
             {'增': self._decide_add, '刪': self._decide_drop, '預設': self._decide_default, '詞尾預設': self._decide_final_default}[row['處理']](row['字'], row['讀音'])
 
     def _decide_add(self, char: str, tlo: str) -> None:
@@ -144,6 +146,7 @@ class Chars:
 
     def _decide_drop(self, char: str, tlo: str) -> None:
         self.readings[char] = [r for r in self.readings[char] if r.tlo != tlo]
+        self.uncertain.pop((char, tlo), None)
 
     def _decide_default(self, char: str, tlo: str) -> None:
         self.defaults[char] = tlo
@@ -151,12 +154,17 @@ class Chars:
     def _decide_final_default(self, char: str, tlo: str) -> None:
         self.final_defaults[char] = tlo
 
-    def codas(self, char: str) -> set[str]:
-        """推定潮羅韻部用的韻尾類別：先看同字其他讀音，不能確定時看粵拼。"""
-        codas = {phonology.coda(r.tlo) for r in self.readings.get(char, ())} - {''}
-        if len(codas) == 1:
-            return codas
-        return {phonology.jyutping_coda(code) for code in self.jyutping.get(char, ())} - {''}
+    def rhymes(self, char: str) -> set[str]:
+        """推定潮羅韻部用的粵拼韻攝組。粵拼字表以繁體為字頭，簡體字查其 OpenCC 繁體。"""
+        codes = self.jyutping.get(char) or self.jyutping.get(self.forms.s2t.convert(char), ())
+        return {phonology.rhyme_group(code) for code in codes} - {''}
+
+    def tlos(self, char: str) -> list[str]:
+        return [r.tlo for r in self.readings.get(char, ())]
+
+    def ensure(self, char: str) -> bool:
+        """字表沒有的字先借異體讀音，再試府城字音。"""
+        return char in self.readings or self.borrow(char, self.forms.variants(char)) or self.from_fucheng(char)
 
     def borrow(self, char: str, variants: list[str]) -> bool:
         """字表沒有的字借用異體的讀音，如「爲」借「為」、「峯」借「峰」。"""
@@ -168,14 +176,16 @@ class Chars:
         self.borrowed[char] = variant
         return True
 
-    def from_fucheng(self, char: str, t2s: opencc.OpenCC) -> bool:
+    def from_fucheng(self, char: str) -> bool:
         """兩份汕頭字表與異體都查不到的罕用字，取 teochew-g2p 的府城字音換算，韻部按粵拼推定。"""
-        codes = self.fucheng.get(char) or self.fucheng.get(t2s.convert(char))
+        codes = self.fucheng.get(char) or self.fucheng.get(self.forms.t2s.convert(char))
         if not codes:
             return False
         for code in codes:
-            tlo, _ = phonology.guess_tlo(phonology.from_1960(code), self.codas(char))
+            tlo, certain = phonology.guess_tlo(phonology.from_fucheng(code), self.rhymes(char), self.tlos(char))
             self._add(char, Reading(tlo, UNKNOWN, 2, {'府城'}))
+            if not certain:
+                self.uncertain[char, tlo] = ('府城字表', code)
         return True
 
     def prior(self, reading: Reading) -> float:

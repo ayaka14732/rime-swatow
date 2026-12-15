@@ -125,13 +125,13 @@ class Lexicon:
         self.essay = self._essay()
         for word, weight in self.essay.items():
             for char in word:
-                if not self._ensure(char):
+                if not self.chars.ensure(char):
                     self.missing[char] += weight
         self.places: set[str] = set()
         for name, code in _place_names():
             reference = f'divisions:{code}'
             place = forms.normalize(forms.traditional(name, reference), reference)
-            if all(self._ensure(char) for char in place):
+            if all(self.chars.ensure(char) for char in place):
                 self.places.add(place)
         self.usage = self._usage()
         self.decisions = self._decisions()
@@ -149,10 +149,6 @@ class Lexicon:
             essay[word] = max(essay.get(word, 0), int(weight))
         return essay
 
-    def _ensure(self, char: str) -> bool:
-        """字表沒有的字先借異體讀音，再試府城字音。"""
-        return char in self.chars.readings or self.chars.borrow(char, self.forms.variants(char)) or self.chars.from_fucheng(char, self.forms.t2s)
-
     def _collect(self, example: Example) -> None:
         forms = example.word.split('/')
         readings = _readings(example)
@@ -166,7 +162,7 @@ class Lexicon:
             reference = f'{example.origin}:{example.line}'
             word = form if example.origin in TRADITIONAL else self.forms.traditional(form, reference)
             try:
-                tlo = self._align(word, codes, example.origin)
+                tlo = self._align(word, codes, example.origin, reference)
             except ValueError:
                 tlo = None
             if tlo is None:
@@ -177,18 +173,20 @@ class Lexicon:
                 standard = self.forms.normalize(word, reference)
                 self.evidence[standard].append(Evidence(standard, tlo, example.origin, example.line, notation))
 
-    def _align(self, word: str, codes: list[str], origin: str) -> tuple[str, ...] | None:
+    def _align(self, word: str, codes: list[str], origin: str, reference: str) -> tuple[str, ...] | None:
         if len(word) != len(codes):
             return None
         result = []
         for char, code in zip(word, codes):
             if origin == 'dieghv':
                 variants = [phonology.from_dieghv(code)]
-            elif origin == 'idioms' or origin in FUCHENG:
+            elif origin == 'idioms':
                 variants = [phonology.from_1960(code)]
+            elif origin in FUCHENG:
+                variants = [phonology.from_fucheng(code)]
             else:
                 variants = self.puj.syllable(code)
-            self._ensure(char)
+            self.chars.ensure(char)
             options = self.chars.readings.get(char, [])
             if reading := next((r for v in variants if (r := self.chars.get(char, phonology.shantou(v))) is not None), None):
                 result.append(reading.tlo)
@@ -198,7 +196,10 @@ class Lexicon:
                     return None
                 result.append(close[0].tlo)
             elif origin in ('dieghv', 'idioms'):
-                result.append(phonology.guess_tlo(variants[0], self.chars.codas(char))[0])
+                tlo, certain = phonology.guess_tlo(variants[0], self.chars.rhymes(char), self.chars.tlos(char))
+                result.append(tlo)
+                if not certain:
+                    self.chars.uncertain.setdefault((char, tlo), (reference, code))
             else:
                 result.append(variants[0])
         return tuple(result)

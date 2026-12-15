@@ -50,7 +50,7 @@ RIME_PREFIX=/path/to/librime/usr .venv/bin/python -m swatow check
 |---|---|---|
 | `review.tsv` | 按字拼合、含未定多音字的詞，按詞頻排序 | 錯的在 `words.tsv` 列正確讀音；同一字反覆出錯時在 `chars.tsv` 改 `預設` |
 | `s2t.tsv` | 未校對的簡轉繁 | 校對後併入 `data/s2t.tsv` |
-| `uncertain.tsv` | 推不出潮羅韻部的 dieghv 字音 | 在 `chars.tsv` 以 `增` 寫定 |
+| `uncertain.tsv` | 推不出潮羅韻部的字音（dieghv、府城字表，以及 dieghv 與熟語辭典整詞中對不上字表的音節），附出處、原碼與粵拼 | 在 `chars.tsv` 以 `增` 寫定，說明欄交代所據的韻攝、同類字或潮羅韻表；無據可依時保留暫定寫法並註明存疑；借錯的讀音以 `刪` 去掉 |
 | `unaligned.tsv` | 對不上汕頭字表的整詞證據 | 有價值的詞在 `words.tsv` 補 |
 | `missing.tsv` | 八股文中字表沒有的字 | 需要時在 `chars.tsv` 以 `增` 補字音 |
 | `index.tsv` | 詞典全部條目及其依據 | `lookup` 命令讀這個檔 |

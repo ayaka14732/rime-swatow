@@ -241,9 +241,9 @@ use_preset_vocabulary: false
 亗	sue3	206
 亗	hue3	206
 亘	keng6	75
-亘	thang3	75
+亘	than3	75
 亙	keng6	213
-亙	thang3	426
+亙	than3	426
 些	se1	22871
 亜	a1	298
 亜	a3	298
@@ -303,8 +303,8 @@ use_preset_vocabulary: false
 他	tha1	338574
 仗	tsiang6	1273
 付	hu3	6901
-仙	sian1	2678
-仙	suann1	926
+仙	sian1	2681
+仙	suann1	923
 仚	sian1	369
 仛	tsha3	208
 仛	theh8	208
@@ -627,7 +627,7 @@ use_preset_vocabulary: false
 倲	tong1	240
 倲	tong5	240
 倳	sai7	568
-倴	phung1	404
+倴	phun1	404
 倷	nai2	429
 倹	khiam6	148
 倹	khionn7	148
@@ -820,7 +820,7 @@ use_preset_vocabulary: false
 光	kng1	2535
 克	khek4	97
 克	khiok4	5930
-克	khak4	1944
+克	khat4	1944
 兌	tue6	1209
 兌	tui6	18
 免	mian2	3059
@@ -1020,7 +1020,7 @@ use_preset_vocabulary: false
 削	siah4	1221
 削	siak4	18
 剋	khek4	216
-剋	khak4	433
+剋	khat4	433
 剌	lah4	98
 剌	lah8	98
 剌	la1	591
@@ -1064,7 +1064,7 @@ use_preset_vocabulary: false
 割	kuah4	2280
 割	kat4	17
 剳	tsap4	185
-剳	tsak4	185
+剳	tsat4	185
 剴	khai2	503
 創	tshang3	2324
 創	tshang1	586
@@ -1366,7 +1366,7 @@ use_preset_vocabulary: false
 句	kau1	1327
 另	leng6	1173
 另	leng5	8214
-另	ziang5	2347
+另	zian5	2347
 叨	thau1	348
 叩	kha3	432
 叩	khau3	432
@@ -1975,7 +1975,7 @@ use_preset_vocabulary: false
 噸	tun2	1480
 噸	than1	1480
 噹	tang1	802
-噻	sak4	1665
+噻	sat4	1665
 噼	phit4	666
 噽	phi2	309
 嚀	leng5	595
@@ -2126,9 +2126,9 @@ use_preset_vocabulary: false
 坊	huang2	1384
 坊	huang5	461
 坊	huang1	461
-坋	pung3	162
+坋	pun3	162
 坋	hun7	162
-坌	phung3	505
+坌	phun3	505
 坍	tan1	281
 坍	than1	281
 坎	kham2	685
@@ -2561,7 +2561,9 @@ use_preset_vocabulary: false
 妯	tek8	295
 妯	tok8	148
 妲	than2	617
-妳	lur2	2085
+妳	lur2	695
+妳	nainn2	695
+妳	ninn6	695
 妷	it8	497
 妹	mue6	1413
 妹	mue7	1876
@@ -2740,7 +2742,7 @@ use_preset_vocabulary: false
 嬖	phi3	574
 嬗	sian5	555
 嬙	tshiang5	566
-嬛	huang5	569
+嬛	huan5	569
 嬜	ann5	363
 嬝	niaunn2	1
 嬡	ai3	96
@@ -2818,7 +2820,7 @@ use_preset_vocabulary: false
 學	he6	2989
 孺	zu2	316
 孺	zu5	316
-孼	ngiak8	330
+孼	ngiat8	330
 孽	ngiat8	863
 孿	luan3	296
 孿	luan5	296
@@ -3103,7 +3105,7 @@ use_preset_vocabulary: false
 峒	tang7	308
 峙	sur6	176
 峙	si6	176
-峛	liak8	185
+峛	liat8	185
 峛	li2	185
 峝	thong5	199
 峝	tang7	199
@@ -4142,7 +4144,7 @@ use_preset_vocabulary: false
 扔	zeng2	569
 扔	zong5	569
 扔	zong2	1138
-扔	ziang5	1138
+扔	zian5	1138
 払	hut4	439
 托	thoh4	2338
 托	thok4	468
@@ -4157,7 +4159,8 @@ use_preset_vocabulary: false
 扣	khou3	11
 扦	tshiam1	552
 扭	niu2	799
-扮	pan3	1518
+扮	pan3	1262
+扮	puan6	257
 扯	tshe2	1518
 扯	tui2	1518
 扱	tshap4	452
@@ -4476,8 +4479,8 @@ use_preset_vocabulary: false
 揅	ngian5	168
 揆	khui5	564
 揉	ziu5	1644
-揌	sak4	152
-揌	thak4	152
+揌	sat4	152
+揌	that4	152
 揍	tshou3	1521
 揎	suan1	423
 描	bio5	754
@@ -4568,7 +4571,7 @@ use_preset_vocabulary: false
 搯	thau1	2
 搰	kut8	167
 搰	khut4	167
-搳	hak4	279
+搳	hat4	279
 搴	khian1	585
 搵	un3	965
 搶	tshionn2	6352
@@ -4648,7 +4651,7 @@ use_preset_vocabulary: false
 撘	tah4	442
 撙	tsun1	401
 撚	niam3	57
-撚	ziang5	114
+撚	zian5	114
 撚	niam1	114
 撚	niam2	114
 撝	hui1	3
@@ -4713,7 +4716,7 @@ use_preset_vocabulary: false
 擔	tam1	6
 擔	tann3	397
 擔	tam3	6
-擖	khak4	286
+擖	khat4	286
 擗	phek4	404
 擘	phek4	485
 擘	peh4	43
@@ -4761,7 +4764,7 @@ use_preset_vocabulary: false
 攏	long2	942
 攔	lan5	643
 攔	nuann5	32
-攔	nua7	643
+攔	nuann7	643
 攖	eng1	495
 攘	ziang2	322
 攘	ziang5	322
@@ -4953,7 +4956,7 @@ use_preset_vocabulary: false
 旺	uang6	2676
 旻	bun5	735
 旼	min5	204
-旼	bung5	204
+旼	bun5	204
 旾	tshun1	294
 昀	un5	729
 昂	ngang1	2198
@@ -5039,7 +5042,7 @@ use_preset_vocabulary: false
 晟	seng5	987
 晡	pu1	514
 晢	tsiat4	469
-晣	tsiak4	374
+晣	tsiat4	374
 晤	ngo6	842
 晤	u6	13
 晦	hue3	692
@@ -5563,7 +5566,7 @@ use_preset_vocabulary: false
 楂	tsa1	556
 楊	iang5	1768
 楊	ionn5	9515
-楍	pung2	339
+楍	pun2	339
 楓	pang1	2240
 楓	pung1	33
 楓	hong1	16
@@ -5863,7 +5866,7 @@ use_preset_vocabulary: false
 歓	huan1	242
 歔	hur1	465
 歔	hi1	7
-歕	phung3	232
+歕	phun3	232
 歘	huh4	388
 歙	khip4	277
 歙	hip4	277
@@ -6475,7 +6478,7 @@ use_preset_vocabulary: false
 湧	iong3	1370
 湨	kuak8	57
 湨	kek8	113
-湨	khiak4	113
+湨	khiat4	113
 湩	tong3	369
 湫	tshiu1	616
 湮	in1	320
@@ -6806,7 +6809,7 @@ use_preset_vocabulary: false
 瀰	ni2	604
 瀲	liam2	195
 瀲	niam2	389
-瀵	phung3	528
+瀵	phun3	528
 瀹	iak4	636
 瀼	siang1	263
 瀼	ziang2	263
@@ -6851,7 +6854,7 @@ use_preset_vocabulary: false
 災	tso1	33
 炁	khi3	535
 炅	kuang2	604
-炆	bung1	537
+炆	bun1	537
 炊	tshue1	728
 炊	tshui1	18
 炎	iam7	2350
@@ -7075,7 +7078,7 @@ use_preset_vocabulary: false
 爀	heh4	406
 爆	pau6	3985
 爆	phak8	1196
-爇	ziak8	105
+爇	ziat8	105
 爇	zuah8	105
 爍	iak4	247
 爍	sih4	495
@@ -7174,7 +7177,7 @@ use_preset_vocabulary: false
 犁	loi5	434
 犁	li5	434
 犄	i2	376
-犇	phung1	594
+犇	phun1	594
 犋	ku6	367
 犋	ki6	6
 犍	kian6	540
@@ -7259,7 +7262,7 @@ use_preset_vocabulary: false
 猨	uan5	322
 猩	seng1	636
 猩	tshenn1	32
-猰	ak4	393
+猰	at4	393
 猱	nau5	97
 猱	ziu5	194
 猱	nau1	194
@@ -7349,7 +7352,7 @@ use_preset_vocabulary: false
 玨	kok4	1
 玨	kuak4	1
 玩	nguan2	67947
-玫	bung5	1085
+玫	bun5	1085
 玭	phin5	379
 玲	leng5	2487
 玳	tai3	643
@@ -8458,7 +8461,7 @@ use_preset_vocabulary: false
 稟	pin2	726
 稠	tsiu1	1001
 稨	pian2	171
-稭	kiak4	154
+稭	kiat4	154
 稭	kai1	154
 種	tseng2	9064
 種	tsong2	50
@@ -8597,7 +8600,7 @@ use_preset_vocabulary: false
 竹	tok4	23
 竺	tek4	774
 竺	tok4	6
-竻	lak8	198
+竻	lat8	198
 竻	lek8	198
 竼	phong5	303
 竽	u1	577
@@ -8670,7 +8673,7 @@ use_preset_vocabulary: false
 筢	pha5	6
 筥	kur2	362
 筦	kuan2	191
-筦	kurn2	191
+筦	kng2	191
 筧	kan2	610
 筭	sng3	396
 筮	tshi1	277
@@ -8918,7 +8921,7 @@ use_preset_vocabulary: false
 糯	tsut8	592
 糯	no3	198
 糰	thuan5	640
-糱	ngiak8	232
+糱	ngiat8	232
 糲	li6	555
 糴	tiah8	499
 糵	ngiat8	358
@@ -8947,7 +8950,7 @@ use_preset_vocabulary: false
 紉	zim2	586
 紊	bun5	269
 紊	bun3	134
-紊	bung7	269
+紊	bun7	269
 紋	bun5	1948
 納	nap8	2923
 紐	niu2	824
@@ -9471,7 +9474,7 @@ use_preset_vocabulary: false
 聚	tsu6	3090
 聞	bun6	2489
 聞	bun5	57
-聞	bung3	832
+聞	bun3	832
 聯	lian5	3832
 聯	lin5	163
 聰	tshong1	1473
@@ -10549,7 +10552,7 @@ use_preset_vocabulary: false
 虣	pau6	243
 虧	khui1	5763
 虩	sek4	179
-虩	khiak4	179
+虩	khiat4	179
 虫	thang5	1125
 虫	tshong5	34
 虯	khiu1	326
@@ -10898,7 +10901,7 @@ use_preset_vocabulary: false
 衭	hu1	328
 衰	sue1	1931
 衰	sui1	14
-衱	khiak4	321
+衱	khiat4	321
 衲	nap8	607
 衵	nek8	289
 衷	tshong1	760
@@ -11453,7 +11456,7 @@ use_preset_vocabulary: false
 象	siang6	10417
 豢	huan6	656
 豨	hi1	504
-豩	huan1	335
+豩	huang1	335
 豪	hau5	2416
 豫	ur6	1169
 豫	i6	9
@@ -11463,7 +11466,7 @@ use_preset_vocabulary: false
 豳	pin1	341
 豳	pian1	170
 豵	tsong1	277
-豶	phung5	301
+豶	phun5	301
 豸	tsai6	572
 豹	pa3	1175
 豹	pau3	18
@@ -11897,7 +11900,7 @@ use_preset_vocabulary: false
 輕	khin1	6082
 輕	kheng1	45
 輗	nginn5	2
-輙	tiak4	319
+輙	tiat4	319
 輛	liang2	2649
 輜	tsur1	419
 輝	hui1	3105
@@ -11946,7 +11949,7 @@ use_preset_vocabulary: false
 轍	thiat4	809
 轎	kio7	895
 轎	kiau6	13
-轒	phung5	328
+轒	phun5	328
 轔	lin5	420
 轕	kuah4	390
 轘	huan5	374
@@ -11991,7 +11994,7 @@ use_preset_vocabulary: false
 辺	pinn1	266
 辻	sip8	267
 辻	tsap8	267
-辿	thiang1	431
+辿	thian1	431
 迂	u1	609
 迄	ngurt4	516
 迄	hit4	103
@@ -12439,8 +12442,7 @@ use_preset_vocabulary: false
 鈂	tim3	265
 鈃	heng5	380
 鈄	tau2	573
-鈅	iak4	264
-鈅	gueh8	264
+鈅	gueh8	529
 鈇	hu1	4
 鈈	put4	693
 鈉	nap8	1341
@@ -12621,8 +12623,8 @@ use_preset_vocabulary: false
 鍀	tit4	759
 鍁	hurn1	1
 鍁	hng1	1
-鍅	huan1	476
-鍆	mung5	577
+鍅	huap4	476
+鍆	mun5	577
 鍇	khai2	632
 鍉	si5	409
 鍊	lian7	2739
@@ -13564,7 +13566,7 @@ use_preset_vocabulary: false
 驍	hiau1	714
 驏	tshan2	321
 驒	tho5	317
-驔	tiang6	278
+驔	tian6	278
 驕	kiau1	884
 驗	ngiam7	1465
 驚	kiann1	2306
@@ -13723,7 +13725,7 @@ use_preset_vocabulary: false
 鮄	hut8	349
 鮈	ku1	440
 鮊	peh8	220
-鮊	puak8	220
+鮊	puat8	220
 鮋	iu5	463
 鮍	phi5	337
 鮎	niam5	643
@@ -13849,7 +13851,7 @@ use_preset_vocabulary: false
 鱗	lin5	618
 鱘	tshim5	594
 鱚	hi2	365
-鱝	pung7	391
+鱝	pun7	391
 鱟	hau7	603
 鱟	hou6	4
 鱠	kuai3	380
@@ -13884,7 +13886,7 @@ use_preset_vocabulary: false
 鳶	ian1	738
 鳺	hu1	262
 鳾	si1	1
-鴂	kuak4	384
+鴂	kuat4	384
 鴃	kuat4	1
 鴆	tim1	578
 鴇	pau2	550
@@ -14260,6 +14262,7 @@ use_preset_vocabulary: false
 𧚔	tsheng7	1
 𧝞	ki1	1
 𧟄	ziang2	1
+𧧸	pat4	1
 𧿼	kua1	1
 𨁏	pu1	1
 𨄮	sut4	1
@@ -23516,7 +23519,7 @@ use_preset_vocabulary: false
 並驅	peng6 khu1	424
 並鼓勵	peng6 kou2 li6	151
 丫丫	a1 a1	1205
-丫嬛	a1 huang5	201
+丫嬛	a1 huan5	201
 丫子	a1 tsur2	532
 丫巴兒	a1 pa1 zi5	141
 丫杈	a1 tshe1	357
@@ -28920,10 +28923,10 @@ use_preset_vocabulary: false
 井陘礦區	tsenn2 heng5 khuang3 khu1	619
 井陘縣	tsenn2 heng5 kuinn7	616
 井鹽	tsenn2 iam5	434
-亙古	thang3 kou2	737
-亙古不變	thang3 kou2 put4 pian3	316
-亙古未有	thang3 kou2 bue7 u6	422
-亙古通今	thang3 kou2 thong1 kim1	151
+亙古	than3 kou2	737
+亙古不變	than3 kou2 put4 pian3	316
+亙古未有	than3 kou2 bue7 u6	422
+亙古通今	than3 kou2 thong1 kim1	151
 些些	se1 se1	526
 些什麼	se1 sim6 moh4	2836
 些個	se1 kai5	551
@@ -37838,7 +37841,7 @@ use_preset_vocabulary: false
 倮蟲	lo2 thang5	285
 倳企	sai7 khia6	10000
 倳橫	sai7 huenn5	10000
-倴城	phung1 siann5	355
+倴城	phun1 siann5	355
 值不值	tat8 put4 tat8	956
 值不值得	tat8 put4 tat8 tit4	1233
 值了	tat8 liau3	816
@@ -66899,6 +66902,7 @@ use_preset_vocabulary: false
 唔見去	m6 kinn3 khur3	3000
 唔謎	m6 mi6	3000
 唔過心	m7 kue3 sim1	30000
+唔𧧸	m6 pat4	3000
 唧咕	tsiat4 ku1	423
 唧唧	tsiat4 tsiat4	883
 唧唧咕咕	tsiat4 tsiat4 ku1 ku1	390
@@ -69656,7 +69660,7 @@ use_preset_vocabulary: false
 噹的	tang1 ti1	654
 噹的一聲	tang1 ti1 tsek8 siann1	419
 噹的一響	tang1 ti1 tsek8 hiang2	244
-噻唑	sak4 tso6	542
+噻唑	sat4 tso6	542
 噼啪	phit4 phah4	532
 噼里啪啦	phit4 li2 phah4 la1	710
 嚅動	zu5 tong6	393
@@ -74766,7 +74770,7 @@ use_preset_vocabulary: false
 坊肆	huang2 sur3	272
 坊間	huang2 kan1	815
 坊間傳聞	huang2 kan1 thuan5 bun6	143
-坌集	phung3 tsip8	215
+坌集	phun3 tsip8	215
 坍倒	tan1 to2	320
 坍塌	tan1 thap8	1105
 坍壞	tan1 huai6	180
@@ -116970,7 +116974,7 @@ use_preset_vocabulary: false
 托勒密	thoh4 lek8 mit8	498
 托勒密王	thoh4 lek8 mit8 uang5	222
 托勒爾	thoh4 lek8 zur2	277
-托勒玫	thoh4 lek8 bung5	287
+托勒玫	thoh4 lek8 bun5	287
 托地	thoh4 ti7	392
 托塔天王	thoh4 thah4 thian1 uang5	451
 托墨	thoh4 bak8	242
@@ -117241,6 +117245,7 @@ use_preset_vocabulary: false
 扭過頭去	niu2 kue3 thau5 khur3	505
 扭開	niu2 khai1	500
 扭頭	niu2 thau5	1099
+扮仙	puan6 sian1	3000
 扮作	pan3 tsak4	539
 扮做	pan3 tso3	429
 扮像	pan3 tshionn6	338
@@ -117255,6 +117260,7 @@ use_preset_vocabulary: false
 扮的	pan3 ti1	487
 扮相	pan3 siang1	812
 扮着	pan3 tioh4	306
+扮神扮鬼	puan6 sin5 puan6 kui2	3000
 扮虎獅	puan6 hounn2 sai1	30000
 扮裝	pan3 tsuang1	455
 扮裝皇后	pan3 tsuang1 huang5 hou6	253
@@ -142648,7 +142654,7 @@ use_preset_vocabulary: false
 朱俊曉	tsu1 tsun3 hiau2	184
 朱偉	tsu1 ui2	547
 朱儁	tsu1 tsun3	494
-朱允炆	tsu1 zun2 bung1	486
+朱允炆	tsu1 zun2 bun1	486
 朱元璋	tsu1 nguan5 tsiang1	3297
 朱元祥	tsu1 nguan5 siang5	192
 朱先	tsu1 soinn1	328
@@ -148856,8 +148862,8 @@ use_preset_vocabulary: false
 橫下心來	huenn5 e6 sim1 lai5	412
 橫了心	huenn5 liau3 sim1	392
 橫事	huenn5 sur7	350
-橫亙	huenn5 thang3	590
-橫亙在	huenn5 thang3 to6	542
+橫亙	huenn5 than3	590
+橫亙在	huenn5 than3 to6	542
 橫倒豎歪	huenn5 to2 su6 uai1	188
 橫傳	huenn5 thuan5	184
 橫出	huenn5 tshut4	444
@@ -173510,16 +173516,16 @@ use_preset_vocabulary: false
 玩電腦	nguan2 tian6 nau2	793
 玩鬧	nguan2 nau7	269
 玩點	nguan2 tiam2	269
-玫琳凱	bung5 nim5 khai2	772
-玫瑰	bung5 kui3	4732
-玫瑰戰爭	bung5 kui3 tsian3 tsenn1	442
-玫瑰星雲	bung5 kui3 tshenn1 hun5	348
-玫瑰紅	bung5 kui3 ang5	580
-玫瑰色	bung5 kui3 sek4	574
-玫瑰花	bung5 kui3 hue1	1147
-玫瑰花的	bung5 kui3 hue1 ti1	130
-玫瑰花茶	bung5 kui3 hue1 te5	311
-玫瑰蝦	bung5 kui3 he5	158
+玫琳凱	bun5 nim5 khai2	772
+玫瑰	bun5 kui3	4732
+玫瑰戰爭	bun5 kui3 tsian3 tsenn1	442
+玫瑰星雲	bun5 kui3 tshenn1 hun5	348
+玫瑰紅	bun5 kui3 ang5	580
+玫瑰色	bun5 kui3 sek4	574
+玫瑰花	bun5 kui3 hue1	1147
+玫瑰花的	bun5 kui3 hue1 ti1	130
+玫瑰花茶	bun5 kui3 hue1 te5	311
+玫瑰蝦	bun5 kui3 he5	158
 玲玎	leng5 teng1	143
 玲玲	leng5 leng5	966
 玲瓏	leng5 long5	1289
@@ -174952,8 +174958,8 @@ use_preset_vocabulary: false
 甄別考試	in1 piat8 khau2 tshi3	206
 甄后	in1 hou6	374
 甄姬	in1 ki1	494
-甄嬛	in1 huang5	1092
-甄嬛傳	in1 huang5 thuan5	577
+甄嬛	in1 huan5	1092
+甄嬛傳	in1 huan5 thuan5	577
 甄子丹	in1 tsur2 tan1	1166
 甄宓	in1 mit8	338
 甄審	in1 sim2	273
@@ -175856,7 +175862,7 @@ use_preset_vocabulary: false
 生靈塗炭	seng1 leng5 thu5 thuann3	514
 生面	seng1 min7	604
 生面孔	seng1 min7 khong2	472
-生頭唔𧧸面	tshenn1 thau5 m6 pak4 min7	30000
+生頭唔𧧸面	tshenn1 thau5 m6 pat4 min7	30000
 生願	seng1 nguan6	387
 生風	seng1 hong1	554
 生食	seng1 tsiah8	581
@@ -179955,7 +179961,7 @@ use_preset_vocabulary: false
 白玉	peh8 gek8	1050
 白玉縣	peh8 gek8 kuinn7	470
 白玉蘭	peh8 gek8 lan5	595
-白玫瑰	peh8 bung5 kui3	198
+白玫瑰	peh8 bun5 kui3	198
 白班	peh8 pan1	702
 白班兒	peh8 pan1 zi5	158
 白璧微瑕	peh8 piah4 mui5 hia5	399
@@ -181477,7 +181483,7 @@ use_preset_vocabulary: false
 監院	kam3 inn7	461
 盤上	puann5 tsionn7	756
 盤中	puann5 tang1	1697
-盤亙	puann5 thang3	409
+盤亙	puann5 than3	409
 盤住	puann5 tsu6	387
 盤倒	puann5 to2	342
 盤剝	phuan5 pak4	546
@@ -194987,7 +194993,7 @@ use_preset_vocabulary: false
 紅牛皮菜	ang5 gu5 phue5 tshai3	204
 紅玉	ang5 gek8	602
 紅玉髓	ang5 gek8 tshue2	426
-紅玫瑰	ang5 bung5 kui3	808
+紅玫瑰	ang5 bun5 kui3	808
 紅珊瑚	ang5 san1 hu5	526
 紅班	ang5 pan1	407
 紅球	ang5 kiu5	138
@@ -198409,7 +198415,7 @@ use_preset_vocabulary: false
 綾羅綢緞	leng5 lo5 tiu5 tng7	468
 綾辻行人	leng5 sip8 kiann5 nang5	108
 綿中	mian5 tang1	100
-綿亙	mian5 thang3	493
+綿亙	mian5 than3	493
 綿力	mian5 lat8	452
 綿子	mian5 tsur2	278
 綿密	mian5 mit8	611
@@ -202817,7 +202823,7 @@ use_preset_vocabulary: false
 老齡	lau6 leng5	798
 老齡化	lau6 leng5 hue3	954
 老龜精	lau6 ku1 tsiann1	30000
-老𧧸熟	lau6 pak4 sek8	30000
+老𧧸熟	lau6 pat4 sek8	30000
 考一下	khau2 tsek8 e7	143
 考一個	khau2 tsek8 kai5	716
 考上	khau2 tsionn6	7192
@@ -205064,7 +205070,7 @@ use_preset_vocabulary: false
 肚裏躊躇	tou2 li2 thiu5 thu5	183
 肚量	tou2 liang6	559
 肚飢	tou2 ki1	359
-肚飽唔𧧸外媽	tou2 pa2 m6 pak4 gua7 ma2	30000
+肚飽唔𧧸外媽	tou2 pa2 m6 pat4 gua7 ma2	30000
 肛交	kong1 kau1	629
 肛瘻	kong1 liu6	304
 肛裂	kong1 lih8	322
@@ -211849,7 +211855,7 @@ use_preset_vocabulary: false
 苫布	tiam6 pu3	426
 苯丙氨酸	pun2 piann2 an1 sng1	529
 苯丙胺	pun2 piann2 an1	507
-苯並噻吩	pun2 peng6 sak4 hun1	397
+苯並噻吩	pun2 peng6 sat4 hun1	397
 苯乙烯	pun2 it4 hi1	622
 苯基	pun2 ki1	627
 苯環	pun2 huan5	476
@@ -217299,7 +217305,7 @@ use_preset_vocabulary: false
 蝟毛	ui2 mo5	277
 蝟集	ui2 tsip8	350
 蝠婆	pit8 po5	30000
-蝠鱝	pit8 pung7	419
+蝠鱝	pit8 pun7	419
 蝤蛑	iu5 mou5	322
 蝤蠐	iu5 tshi5	351
 蝦丸	he5 inn5	462
@@ -239704,7 +239710,7 @@ use_preset_vocabulary: false
 連乘	lian5 seng6	416
 連乘積	lian5 seng5 tseh4	288
 連了	lian5 liau3	493
-連亙	lian5 thang3	361
+連亙	lian5 than3	361
 連些	lian5 se1	330
 連人	lian5 nang5	607
 連他	lian5 tha1	235
@@ -249185,7 +249191,7 @@ use_preset_vocabulary: false
 錯漏	tsho3 lau7	585
 錯用	tsho3 eng7	516
 錯的	tsho3 ti1	3786
-錯着人	tshak4 tioh8 nan7	30000
+錯着人	tshak4 tioh8 nang7	30000
 錯節	tsho3 tsat4	536
 錯綜	tsho3 tsong1	654
 錯綜複雜	tsho3 tsong1 hok4 tsap8	867
@@ -262296,7 +262302,7 @@ use_preset_vocabulary: false
 風爐子	huang1 lou5 tsur2	182
 風物	hong1 mueh8	600
 風物誌	hong1 mueh8 tsi3	489
-風玫瑰圖	hong1 bung5 kui3 tou5	288
+風玫瑰圖	hong1 bun5 kui3 tou5	288
 風琴	huang1 khim5	618
 風生水起	hong1 seng1 tsui2 khi2	1099
 風疹	hong1 tsian2	574
@@ -268174,7 +268180,7 @@ use_preset_vocabulary: false
 鶉衣	sun5 i1	340
 鶉衣百結	sun5 i1 peh4 kat4	286
 鶖鷺	tshiu1 lu6	200
-鶗鴂	thi5 kuak4	321
+鶗鴂	thi5 kuat4	321
 鶗鴃	thi5 kuat4	233
 鶬鶊	tshang1 kenn1	231
 鶯啼	eng1 thi5	329
@@ -268225,7 +268231,7 @@ use_preset_vocabulary: false
 鷁首	ngek8 siu2	247
 鷂子	iau5 tsur2	522
 鷂子翻身	iau5 tsur2 huan1 sin1	431
-鷂鱝	iau5 pung7	209
+鷂鱝	iau5 pun7	209
 鷂鷹	iau5 eng1	433
 鷓鴣	tsia3 kou1	599
 鷓鴣天	tsia3 kou1 thian1	539
@@ -271020,7 +271026,7 @@ use_preset_vocabulary: false
 𤰉了	la6 liau3	3000
 𤰉用	la6 eng7	3000
 𧚔衫	tsheng7 sann1	10000
-𧧸文𧧸墨	pak4 bun5 pak4 bak8	30000
+𧧸文𧧸墨	pat4 bun5 pat4 bak8	30000
 𨁏來踢去	pu1 lai5 that4 khur3	30000
 𨑨迌	thit4 tho5	30000
 𨻧隍	liu5 ng5	30000

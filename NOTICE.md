@@ -13,7 +13,7 @@
 | [p1an-lin-jung/teochew-g2p](https://github.com/p1an-lin-jung/teochew-g2p) 的詞表與字表 | 府城音的通用詞、口語詞、地名、歷史詞、年號讀音，用來選取汕頭字音；罕用字的府城字音 | BSD-3-Clause，Copyright (c) 2024, lim_iong_puan |
 | [modood/Administrative-divisions-of-China](https://github.com/modood/Administrative-divisions-of-China) 的 `areas.csv`、`streets.csv` | 汕頭、汕尾、潮州、揭陽四市的區縣與鄉鎮街道名 | WTFPL |
 | [rime/rime-essay](https://github.com/rime/rime-essay)（八股文） | 書面詞形、字頻與詞頻 | LGPL-3.0 |
-| [rime/rime-cantonese](https://github.com/rime/rime-cantonese) 的 `jyut6ping3.chars.dict.yaml` | 只取粵拼韻尾，推定潮羅韻部 | CC BY 4.0 |
+| [rime/rime-cantonese](https://github.com/rime/rime-cantonese) 的 `jyut6ping3.chars.dict.yaml` | 只取粵拼韻母所屬的韻攝，輔助推定潮羅韻部（見 docs/design.md「推定潮羅韻部」） | CC BY 4.0 |
 | [BYVoid/OpenCC](https://github.com/BYVoid/OpenCC)（Python 套件 `opencc` 1.4.2 及 `STCharacters.txt`、`TWVariants.txt`、`HKVariants.txt`） | 簡轉繁、判斷 OpenCC 標準字形、查異體 | Apache-2.0 |
 | [rime/rime-prelude](https://github.com/rime/rime-prelude)、[rime/rime-luna-pinyin](https://github.com/rime/rime-luna-pinyin)、[CanCLID/rime-loengfan](https://github.com/CanCLID/rime-loengfan) | 只在 `check` 回放時放進測試目錄，測試反查與符號；不入詞典 | LGPL-3.0、LGPL-3.0、CC BY 4.0 |
 | 潮正會《潮州話羅馬字注音方案》第二版（內部版本 20170114001） | 拼寫規範 | 僅限學術交流，倉庫不附原件 |

@@ -1,5 +1,5 @@
 字	讀音	處理	說明
-彭	phan5	增	dieghv phang5。梗攝白讀，按潮羅 B43（瓶 pan5、層 tsan5）歸 an 韻；粵拼為 -ng，不採用。
+彭	phan5	增	dieghv phang5。梗攝白讀，按潮羅 B43 等部（瓶 pan5、等 tan2）歸 an 韻；粵拼為 -ng，不採用。
 彭	pan1	增	dieghv bang1。同上歸 an 韻。
 茉	mak8	增	dieghv mak8，是 pujbase 白讀 bak8 的鼻化聲母變體，同屬 ak 韻；粵拼 mut6 對應的是文讀 muat8。
 催	khak4	增	dieghv kak4。同字只有 tshui1，粵拼無韻尾可參照，暫歸 ak 韻。
@@ -496,3 +496,59 @@
 喫	ngurt4	刪	「喫」在 OpenCC 標準字形中只表「吃」（「口吃」仍作「吃」），汕頭話讀訓讀 tsiah8，文讀不用。
 喫	khoi3	刪	同上。
 於	ur1	預設	《潮州音字典》（dieghv）汕頭只收 ur1，書面詞以 ur1 為首讀；pujbase 的 i1 列為又讀，見 data/words.tsv。
+鵪	ang1	增	dieghv ang1。覃韻（-m），汕頭此讀失去 -m 韻尾，潮羅韻部無據可依，暫按汕頭讀音寫 ang，存疑。
+毯	thang2	增	dieghv tang2、府城 tang2。談韻（-m），口語「地毯」讀 -ng，韻部無據可依，暫寫 ang，存疑。
+亙	than3	增	dieghv tang3。登韻（曾攝一等）非唇音字，按潮羅 B43 等部（等 tan2、賊 tshat8）歸 an；此讀來歷不明，存疑。
+搨	thak4	增	dieghv tak4。與「榻」「塌」同屬盍韻（-p），汕頭口語讀 -k，韻部無據可依，暫寫 ak，存疑。
+蹋	thak4	增	dieghv tak4。盍韻（-p），汕頭口語讀 -k，韻部無據可依，暫寫 ak，存疑。
+溻	thak4	增	dieghv tak4。與「榻」同屬盍韻（-p），汕頭口語讀 -k，韻部無據可依，暫寫 ak，存疑。
+榻	thak4	增	dieghv tak4、府城另有 tab4。盍韻（-p），汕頭口語讀 -k，韻部無據可依，暫寫 ak，存疑。
+塌	thak4	增	dieghv tak4、府城另有 tab4。盍韻（-p），汕頭口語讀 -k，韻部無據可依，暫寫 ak，存疑。
+䆲	khang1	增	dieghv kang1。從穴，與「孔」「空」口語 khang1（東韻，-ng）同讀，歸 ang；粵拼 kwaang1 無例可循，存疑。
+剋	khat4	增	dieghv kak4。德韻（曾攝一等）非唇音字，與 pujbase「刻」khat4 同，歸潮羅 B43 等部（賊 tshat8）。
+克	khat4	增	dieghv kak4。與「剋」「刻」同音同韻，歸潮羅 B43 等部 at。
+糌	tsang1	增	dieghv zang1。覃韻（-m），「糌粑」讀 -ng，韻部無據可依，暫寫 ang，存疑。
+昝	tsang3	增	dieghv zang3、府城 zang3。覃韻（-m），汕頭、府城都讀 -ng，韻部無據可依，暫寫 ang，存疑。
+剳	tsat4	增	dieghv zak4。「剳」同「劄」，pujbase「劄」「扎」「紮」作 tsat4，歸 at 韻。
+芟	sang1	增	dieghv sang1、府城 sang1。銜韻（-m），汕頭、府城都讀 -ng，韻部無據可依，暫寫 ang，存疑。
+扔	zian5	增	dieghv riang5。蒸韻（曾攝三等）非唇音字，pujbase 同類的「即」tsiat4、「抶」tiat4 歸 ian/iat，從之；此讀來歷不明，存疑。
+墊	tiang6	增	dieghv diang6。添韻（-m），汕頭口語讀 -ng，韻部無據可依，暫寫 iang，存疑。
+簟	tiang6	增	dieghv diang6，府城只有 diam6。添韻（-m），韻部無據可依，暫寫 iang，存疑。
+鬣	liak8	增	dieghv liak8、府城 liag8。葉韻（-p），府城讀 iag 不讀 iêg（-iat 類府城讀 iêg），按府城歸 iak，存疑。
+湨	khiat4	增	dieghv kiak4。錫韻（梗攝四等）非唇音字，按曾梗攝白讀歸 iat（pujbase 同類的「虢」khiat4、「磔」tiat4），存疑。
+另	zian5	增	dieghv riang5。「另」屬青韻去聲（郎定切），此讀聲母、韻母都與正讀 leng 不合，來歷不明；按曾梗攝非唇音字歸 ian，存疑。
+撚	zian5	增	dieghv riang5。先韻（乃殄切，-n），按臻山攝歸 ian。
+聞	bun3	增	dieghv bhung3。文韻（-n）文讀，同字 bun5、bun6 都歸潮羅 B38 君部 un，從之。
+玫	bun5	增	dieghv bhung5。「玫」屬灰韻，本無鼻音韻尾，汕頭讀 bung5 是從聲旁「文」bun5 讀，歸 un 韻。
+紊	bun7	增	dieghv bhung7。文韻去聲（-n），同字 bun5、bun3 歸 un 韻，從之。
+扮	puan6	增	熟語辭典 buang6（「扮塗戲」「扮虎獅」）。山韻（打扮，-n），歸 uan；u 介音來歷不明，存疑。
+𧧸	pat4	增	熟語辭典 bag4（「老𧧸熟」「𧧸文𧧸墨」），即「識得」義的 pat4，見 data/words.tsv 的「捌」；《廣韻》以之為「別」的異體（仙韻入聲，-t），歸 at 韻。
+棓	pang6	增	府城 bang6。「棓」同「棒」（江韻上聲，-ng），歸 ang 韻。
+僰	phak8	增	府城 pag8。德韻（曾攝一等）唇音字，同 pujbase「北」pak4、「墨」bak8 歸 ak 韻。
+箐	tshiang1	增	府城 ciang1。府城讀 iang 不讀 iêng（-ian 類府城讀 iêng），歸 iang 韻。
+嘣	pang1	增	府城 bang1。象聲字，同唇音曾梗攝字「崩」「繃」pang1 歸 ang 韻。
+噻	sat4	增	府城 sag4。從「塞」得聲，同 pujbase「塞」sat4 歸潮羅 B43 等部 at。
+垵	ang2	增	府城 ang2。《廣韻》未收，粵拼 am 為 -m 而府城讀 -ng，韻部無據可依，暫寫 ang，存疑。
+祊	pang1	增	府城 bang1。庚韻唇音字，同「崩」pang1 歸 ang 韻。
+屘	mang1	增	府城 mang1。方言字（排行最小），《廣韻》未收，韻部無據可依，暫寫 ang，存疑。
+嵁	tsang6	增	府城 zang6（另有 zam6）。咸韻（-m）讀 -ng，韻部無據可依，暫寫 ang，存疑。
+揌	sat4	增	府城 sag4。即潮汕話「塞進、推擠」的 sak4，同 pujbase「塞」sat4 歸 at 韻。
+搳	hat4	增	府城 hag4。粵拼 hat6，屬臻山攝 -t 韻，歸 at。
+擖	khat4	增	府城 kag4。《廣韻》山韻、刪韻入聲（-t），歸 at 韻。
+暅	huan2	增	府城 huang2。元韻上聲（況晚切，-n），歸 uan 韻。
+毚	tshang5	增	府城 cang5（另有 cam5）。咸韻（-m）讀 -ng，韻部無據可依，暫寫 ang，存疑。
+泝	suak4	增	府城 suag4。「泝」同「溯」，pujbase「溯」作 suak4，從之。
+遡	suak4	增	府城 suag4。「遡」同「溯」，pujbase「溯」作 suak4，從之。
+猰	at4	增	府城 ag4。《廣韻》山韻、刪韻、先韻入聲（-t），歸 at 韻。
+瞂	huat8	增	府城 huag8。元韻入聲（-t），歸 uat 韻。
+竻	lat8	增	府城 lag8。德韻（曾攝一等）非唇音字，同 pujbase「力」lat8 歸潮羅 B43 等部。
+綳	pang1	增	府城 bang1。即「繃」，唇音曾梗攝字，同「崩」pang1 歸 ang 韻。
+缾	pan5	增	府城 bang5。「缾」即「瓶」，潮羅 B43 等部以「瓶」pan5 為例字，從之。
+膙	kiang2	增	府城 giang2。陽韻上聲（-ng），歸 iang 韻。
+豩	huang1	增	府城 huang1。府城讀 uang 不讀 uêng（-uan 類府城讀 uêng），按府城歸 uang；字書另有 huān 一讀，存疑。
+鈅	iak4	刪	府城字表沒有「鈅」，以簡體「钥」查得的是「鑰」的字音；「鈅」另有 gueh8。
+鍅	huan1	刪	府城字表沒有「鍅」，以簡體「钫」查得的是「鈁」的字音。
+鍅	huap4	增	化學元素名，讀聲旁「法」huap4（潮羅 B31 凡部）。
+𣈶	huang2	增	府城 huang2。府城讀 uang 不讀 uêng，按府城歸 uang。
+𫢗	tiang5	增	府城 diang5（「底𫢗」）。府城讀 iang 不讀 iêng（-ian 類府城讀 iêng），歸 iang 韻。
+鏰	pang2	增	府城 bang2。「鋼鏰」的「鏰」同「蹦」，唇音曾梗攝字，同「崩」pang1 歸 ang 韻。
