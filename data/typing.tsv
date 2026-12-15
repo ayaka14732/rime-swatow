@@ -1,0 +1,60 @@
+方案	按鍵	期望	提示	說明
+swatow	suannthau	汕頭		地名
+swatow	tiotsiu	潮州		地名
+swatow	suannthauue	汕頭話		方言名
+swatow	kakinang	家己人	ka-ki7-nang5	整詞讀音與單字不同（己 ki7）
+swatow	tsiahpung	食飯		口語動賓
+swatow	tsiahte	食茶		口語動賓
+swatow	tsiahmue	食糜		口語動賓
+swatow	huekhui	花開	hue-khui	花朵義讀 hue1
+swatow	kuangkuang	觀光	kuang-kuang	觀 kuan1 按汕頭合流讀法輸入，提示顯示實際讀音
+swatow	ngurnghang	銀行	ngurng5-hang5	銀 ngurn5 按汕頭合流讀法輸入，提示顯示實際讀音
+swatow	tiangue	電話	tiang6-ue7	電 tian6 按汕頭合流讀法輸入，提示顯示實際讀音
+swatow	tshiuki	手機		現代詞
+swatow	tiangnau	電腦	tiang6-nau2	現代詞；電 tian6 按實際讀音打 tiang
+swatow	hakseng	學生		文讀
+swatow	taihak	大學		文讀
+swatow	tuanang	大人		白讀
+swatow	kimzik	今日	kim-zik8	時間詞；日 zit8 按實際讀音打 zik
+swatow	menntshi	夜市		鼻聲母寫鼻化
+swatow	metshi	夜市		鼻聲母省寫鼻化
+swatow	gunekinn	牛肉丸		特產
+swatow	kuetiau	粿條		特產
+swatow	lohhou	落雨		口語
+swatow	simmoh	什麼		書面詞
+swatow	mihkai	乜個		口語疑問
+swatow	uaainntsiahpung	我愛食飯		組句
+swatow	lurhotsiahpung	汝好食飯		組句：汝、好、食飯
+swatow	ikhurhakhau	伊去學校		組句
+swatow	uamunglurtsiahpungbo	我問汝食飯無		組句：句末「無」
+swatow	kimzikuaainnkhurtiotsiu	今日我愛去潮州		組句
+swatow	suannthaunangkangsuannthauue	汕頭人講汕頭話		組句
+swatow	uasisuannthaunang	我是汕頭人		組句
+swatow	ua	我		單字首選
+swatow	lur	汝		單字首選
+swatow	i	伊		單字首選
+swatow	suannvthauvv	汕頭		完整聲調鍵
+swatow	kavkiqqnangvv	家己人		完整聲調鍵
+swatow	kakinangvv	家己人		部分聲調鍵
+swatow	huevkhuiv	花開		完整聲調鍵
+swatow	tsiahvvpungqq	食飯		完整聲調鍵
+swatow	surngtshai	酸菜	surng-tshai3	酸 sng1 按汕頭實際讀音輸入，提示顯示實際讀音
+swatow	huangnang	凡人	huang5-nang5	凡 huam5 按汕頭合流讀法輸入，提示顯示實際讀音
+swatow	ninnki	年紀		鼻聲母寫鼻化
+swatow	niki	年紀		鼻聲母省寫鼻化
+swatow	mennvvtshixx	夜市		完整聲調鍵
+swatow	uaxsixxsuannvthauvvnangvv	我是汕頭人		組句、完整聲調鍵
+swatow	kuangvkuangv	觀光	kuang-kuang	完整聲調鍵，按汕頭合流讀法
+swatow	kimvzikvv	今日	kim-zik8	聲調鍵：v 陰平、vv 陽入
+swatow	tsiahvv	食		入聲用 vv 表陽入
+swatow	kkn	家己人		首字母簡拼
+swatow	`chaozhou	潮州		普通話拼音反查（librime 只為單字反查讀音，詞組無提示）
+swatow	`shantou	汕頭		普通話拼音反查
+swatow	rseoisaan	汕	sang3 suann suann3	粵語兩分反查
+swatow	/jt	↑		符號
+swatow+simplification	suannthau	汕头		簡體輸出
+swatow	tshk	手機		首字母簡拼（tsh 聲母）
+swatow	`ren	人	nang5 zing5	普通話拼音反查，提示該字全部汕頭讀音
+swatow	suannthaunangkangxsuannthauue	汕頭人講汕頭話		組句：打出「講」的聲調 x（陰上），與「人工」區分
+swatow	ivkhurqhakhau	伊去學校		組句：打出聲調區分「伊」與「移」
+swatow	kahtang	甲東		鄉鎮地名（陸豐市甲東鎮），取自行政區劃資料

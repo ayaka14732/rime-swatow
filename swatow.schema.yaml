@@ -1,0 +1,148 @@
+# Rime schema
+# encoding: utf-8
+#
+# 汕頭話潮羅輸入法，由 rime-swatow 建置生成，請勿直接修改。以 MIT 授權（見 LICENSE）。
+
+schema:
+  schema_id: swatow
+  name: 汕頭話
+  version: "1.0.0"
+  description: |
+    汕頭市區音，以潮州話羅馬字注音方案第二版的字母按實際讀音輸入。
+    聲調可打可不打：v 平、x 上、q 去，單按陰調、雙按陽調，入聲用 v、vv。
+    ` 普通話拼音反查，r 粵語兩分反查，/ 輸入符號。
+  dependencies:
+    - luna_pinyin
+    - loengfan
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: full_shape
+    states: [ 半角, 全角 ]
+  - name: simplification
+    states: [ 漢字, 汉字 ]
+  - name: ascii_punct
+    states: [ 。，, ．， ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - affix_segmentor@luna_pinyin
+    - affix_segmentor@loengfan
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+    - script_translator@luna_pinyin
+    - script_translator@loengfan
+  filters:
+    - simplifier
+    - uniquifier
+    - reverse_lookup_filter@swatow_reverse_lookup
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+  algebra:
+    - xform/uam(?=[1-8])/uang/
+    - xform/uap(?=[1-8])/uak/
+    - xform/urn(?=[1-8])/urng/
+    - xform/urt(?=[1-8])/urk/
+    - xform/([aeiou])n(?=[1-8])/$1ng/
+    - xform/([aeiou])t(?=[1-8])/$1k/
+    - xform/(?<![a-z])(p|ph|b|m|t|th|n|l|k|kh|g|ng|ts|tsh|s|z)ng(?=[1-8])/$1urng/
+    - derive/^(m|n|ng)([aeiou]+)nn([1-8])$/$1$2$3/
+    - derive/^(m|n|ng)([aeiou]+)hnn([1-8])$/$1$2h$3/
+    - derive/^(m|n|ng)([aeiou]+)([1-8])$/$1$2nn$3/
+    - derive/^(m|n|ng)([aeiou]+)h([1-8])$/$1$2hnn$3/
+    - derive/[1-8]$//
+    - abbrev/^([a-z]).+$/$1/
+    - abbrev/^(tsh|ts|ph|th|kh|ng)[aeiou].*$/$1/
+    - xform/[14]$/v/
+    - xform/[58]$/vv/
+    - xform/2$/x/
+    - xform/6$/xx/
+    - xform/3$/q/
+    - xform/7$/qq/
+
+translator:
+  dictionary: swatow
+  spelling_hints: 5
+  preedit_format:
+    - xform/(hnn|[ptkh])vv/${1}8/
+    - xform/(hnn|[ptkh])v/${1}4/
+    - xform/vv/5/
+    - xform/v/1/
+    - xform/xx/6/
+    - xform/x/2/
+    - xform/qq/7/
+    - xform/q/3/
+  comment_format:
+    - xform/uam(?=[1-8])/uang/
+    - xform/uap(?=[1-8])/uak/
+    - xform/urn(?=[1-8])/urng/
+    - xform/urt(?=[1-8])/urk/
+    - xform/([aeiou])n(?=[1-8])/$1ng/
+    - xform/([aeiou])t(?=[1-8])/$1k/
+    - xform/(?<![a-z])(p|ph|b|m|t|th|n|l|k|kh|g|ng|ts|tsh|s|z)ng(?=[1-8])/$1urng/
+    - xform/([a-z])[14](?= |$)/$1/
+    - xform/ /-/
+
+luna_pinyin:
+  tag: luna_pinyin
+  dictionary: luna_pinyin
+  prefix: "`"
+  suffix: ";"
+  tips: 〔普通話〕
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([nl])ue/$1üe/
+    - xform/([jqxy])v/$1u/
+
+loengfan:
+  tag: loengfan
+  dictionary: loengfan
+  prefix: "r"
+  suffix: ";"
+  tips: 〔粵語兩分〕
+
+swatow_reverse_lookup:
+  tags: [ luna_pinyin, loengfan ]
+  dictionary: swatow
+  overwrite_comment: true
+  comment_format:
+    - xform/uam(?=[1-8])/uang/
+    - xform/uap(?=[1-8])/uak/
+    - xform/urn(?=[1-8])/urng/
+    - xform/urt(?=[1-8])/urk/
+    - xform/([aeiou])n(?=[1-8])/$1ng/
+    - xform/([aeiou])t(?=[1-8])/$1k/
+    - xform/(?<![a-z])(p|ph|b|m|t|th|n|l|k|kh|g|ng|ts|tsh|s|z)ng(?=[1-8])/$1urng/
+    - xform/([a-z])[14](?= |$)/$1/
+
+punctuator:
+  import_preset: symbols
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default
+  patterns:
+    punct: "^/([0-9]0?|[a-z]+)$"
+    luna_pinyin: "^`[a-z']*;?$"
+    loengfan: "^r[a-z']*;?$"
