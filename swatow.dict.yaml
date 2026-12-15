@@ -10804,7 +10804,7 @@ use_preset_vocabulary: false
 蟲	thang5	2313
 蟲	tshong5	17
 蟳	zim5	411
-蟶	than1	569
+蟶	thang1	569
 蟶	tsheng1	9
 蟷	tang1	301
 蟹	hoi6	1608
@@ -13229,8 +13229,8 @@ use_preset_vocabulary: false
 頁	hioh8	25237
 頁	hiap8	379
 頂	teng2	13651
-頃	kheng2	11
-頃	khuang2	747
+頃	khuan2	752
+頃	kheng2	6
 項	hang6	5558
 順	sun6	3868
 頇	han1	199
@@ -15344,7 +15344,7 @@ use_preset_vocabulary: false
 一彆頭	tsek8 piat8 thau5	180
 一彈	tsek8 than5	606
 一彈指	tsek8 than5 tsi2	441
-一彈指頃	tsek8 than5 tsi2 khuang2	311
+一彈指頃	tsek8 than5 tsi2 khuan2	311
 一役	tsek8 hiah8	268
 一往	tsek8 uang2	638
 一往情深	tsek8 uang2 tsheng5 tshim1	582
@@ -16122,7 +16122,7 @@ use_preset_vocabulary: false
 一碗粥	tsek8 uann2 tsok8	100
 一碗麪	tsek8 uann2 minn7	542
 一碟	tsek8 tih8	762
-一碧萬頃	tsek8 phek4 buan7 khuang2	392
+一碧萬頃	tsek8 phek4 buan7 khuan2	392
 一碰	tsek8 phong3	744
 一碰到	tsek8 phong3 kau3	124
 一碼	tsek8 be2	610
@@ -36098,7 +36098,7 @@ use_preset_vocabulary: false
 俄語系	ngo5 gur2 hi6	432
 俄語組	ngo5 gur2 tsu1	231
 俄軍	ngo5 kun1	759
-俄頃	ngo5 khuang2	432
+俄頃	ngo5 khuan2	432
 俊俏	tsun3 tshiau2	728
 俊偉	tsun3 ui2	560
 俊傑	tsun3 kiat8	960
@@ -44784,7 +44784,7 @@ use_preset_vocabulary: false
 公關能力	kong1 kuan1 leng5 lat8	162
 公關部	kong1 kuan1 pou6	724
 公雞	kong1 koi1	984
-公頃	kong1 khuang2	924
+公頃	kong1 khuan2	924
 公項	kong1 hang6	331
 公餘	kong1 ur5	402
 公餘之暇	kong1 ur5 tsur1 hia3	285
@@ -55515,7 +55515,7 @@ use_preset_vocabulary: false
 千難萬難	tshoinn1 lan5 buan7 lan5	462
 千面	tshoinn1 min7	107
 千面人	tshoinn1 min7 nang5	435
-千頃陂	tshoinn1 khuang2 pi1	138
+千頃陂	tshoinn1 khuan2 pi1	138
 千頭百緒	tshoinn1 thau5 peh4 su2	194
 千頭萬緒	tshoinn1 thau5 buan7 su2	550
 千餘	tshoinn1 ur5	974
@@ -94603,7 +94603,7 @@ use_preset_vocabulary: false
 少陽	siau3 iang5	593
 少陽病	siau3 iang5 penn7	402
 少陽經	siau3 iang5 keng1	404
-少頃	tsio2 khuang2	464
+少頃	tsio2 khuan2	464
 少食	tsio2 tsiah8	112
 少食多餐	tsio2 tsiah8 to1 tshan1	264
 少點	tsio2 tiam2	940
@@ -98669,7 +98669,7 @@ use_preset_vocabulary: false
 市電	tshi6 tian6	586
 市面	tshi6 min7	1620
 市面上	tshi6 min7 tsionn7	14205
-市頃	tshi6 khuang2	131
+市頃	tshi6 khuan2	131
 市領導	tshi6 niann2 tau6	1011
 市黨部	tshi6 tang2 pou6	434
 布丁	pu3 teng1	980
@@ -141207,7 +141207,7 @@ use_preset_vocabulary: false
 有面子	u6 min7 tsur2	594
 有韌性	u6 zim2 senn3	265
 有音樂	u6 im1 gauh8	120
-有頃	u6 khuang2	402
+有頃	u6 khuan2	402
 有項目	u6 hang6 mak8	247
 有預感	u6 ur6 kam2	145
 有預謀	u6 ur6 mong5	586
@@ -168006,7 +168006,7 @@ use_preset_vocabulary: false
 然而	zian5 zur5	73164
 然而我	zian5 zur5 ua2	886
 然諾	zian5 nap8	446
-然頃	zian5 khuang2	173
+然頃	zian5 khuan2	173
 然鵝	zian5 go5	926
 煅煉	tuan3 lian7	487
 煅燒	tuan3 sio1	576
@@ -168125,7 +168125,7 @@ use_preset_vocabulary: false
 煙波	in1 po1	612
 煙波客	in1 po1 kheh4	270
 煙波浩渺	in1 po1 hau2 miau2	494
-煙波萬頃	in1 po1 buan7 khuang2	256
+煙波萬頃	in1 po1 buan7 khuan2	256
 煙波釣叟	in1 po1 tionn3 sou2	351
 煙波釣徒	in1 po1 tionn3 thu5	312
 煙海	in1 hai2	552
@@ -185901,7 +185901,7 @@ use_preset_vocabulary: false
 碧油油	phek4 iu5 iu5	331
 碧波	phek4 po1	826
 碧波盪漾	phek4 po1 tang6 iang6	558
-碧波萬頃	phek4 po1 buan7 khuang2	461
+碧波萬頃	phek4 po1 buan7 khuan2	461
 碧海	phek4 hai2	857
 碧海晴空	phek4 hai2 tsenn5 khong1	371
 碧海藍天	phek4 hai2 nann5 thian1	156
@@ -213973,9 +213973,9 @@ use_preset_vocabulary: false
 萬靈丹	buan7 leng5 tan1	423
 萬靈節	buan7 leng5 tsoih4	332
 萬靈藥	buan7 leng5 ioh8	396
-萬頃	buan7 khuang2	607
-萬頃琉璃	buan7 khuang2 liu5 li5	207
-萬頃碧波	buan7 khuang2 phek4 po1	431
+萬頃	buan7 khuan2	607
+萬頃琉璃	buan7 khuan2 liu5 li5	207
+萬頃碧波	buan7 khuan2 phek4 po1	431
 萬頭攢動	buan7 thau5 tsan3 tong6	383
 萬顆	buan7 kho2	142
 萬餘	buan7 ur5	1274
@@ -217673,7 +217673,7 @@ use_preset_vocabulary: false
 蟲鳥叫聲	thang5 tsiau2 kio3 siann1	166
 蟲鳴	thang5 meng5	570
 蟶乾	thang1 kuann1	370
-蟶子	than1 tsur2	295
+蟶子	thang1 tsur2	295
 蟹厴	hoi6 inn2	30000
 蟹殼	hoi6 khak4	507
 蟹爪蘭	hoi6 ziau2 lan5	459
@@ -237041,7 +237041,7 @@ use_preset_vocabulary: false
 近鄉情怯	kurn6 hionn1 tsheng5 khiak4	459
 近鄰	kurn6 lin5	596
 近零	kurn6 lan5	407
-近頃	kurn6 khuang2	264
+近頃	kurn6 khuan2	264
 近體詩	kurn6 thi2 si1	506
 近點	kurn6 tiam2	219
 迒車	hang5 tshia1	3000
@@ -260738,12 +260738,12 @@ use_preset_vocabulary: false
 頂風冒雨	teng2 huang1 mau6 hou6	433
 頂骨	teng2 kut4	445
 頂點	teng2 tiam2	1920
-頃久	khuang2 ku2	187
-頃之	khuang2 tsur1	404
-頃刻	khuang2 khek4	656
-頃刻之間	khuang2 khek4 tsur1 kan1	527
-頃刻間	khuang2 khek4 kan1	617
-頃者	khuang2 tsia2	332
+頃久	khuan2 ku2	187
+頃之	khuan2 tsur1	404
+頃刻	khuan2 khek4	656
+頃刻之間	khuan2 khek4 tsur1 kan1	527
+頃刻間	khuan2 khek4 kan1	617
+頃者	khuan2 tsia2	332
 項上人頭	hang6 tsionn7 nang5 thau5	435
 項下	hang6 e6	799
 項伯	hang6 peh4	244
@@ -263069,7 +263069,7 @@ use_preset_vocabulary: false
 食醋	tsiah8 tshou3	593
 食野之苹	tsiah8 ia2 tsur1 phin5	325
 食量	tsiah8 liang6	776
-食頃	tsiah8 khuang2	361
+食頃	tsiah8 khuan2	361
 食食	tsiah8 sit8	10000
 食飯	tsiah8 pung7	60000
 食餌	tsiah8 zi7	453
