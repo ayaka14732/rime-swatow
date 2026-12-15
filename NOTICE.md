@@ -26,3 +26,4 @@
 | 吳華重、林適民主編《潮州音字典》普通話對照（廣東人民出版社，1983），[掃描本](https://www.mogher.com/docs/潮州音字典%20普通话对照（吴华重1983）.pdf) | 按義項定讀音，說明欄引用頁碼 | 版權屬作者及出版社，只引用，不收錄原文 |
 | Fielde《汕頭方言音義字典》（A Pronouncing and Defining Dictionary of the Swatow Dialect，1883）、Duffus《汕頭方言英漢詞彙》（English-Chinese Vocabulary of the Vernacular or Spoken Language of Swatow，1883）、《汕頭話讀本》（Handbook of the Swatow Vernacular） | 十九世紀汕頭口語讀法的佐證；用 [hokkien-writing/dataset](https://github.com/hokkien-writing/dataset) 的整理本 | 原書已入公有領域，整理本 MIT |
 | 周耀文《潮汕話同音字彙》（2010）、蔡俊明《潮州方言詞滙》（1991）、陳恩泉《潮·普雙言語詞典》（2010）、劉堯咨《說潮州話》（1995）等 | 口語讀音與按義選讀的佐證，說明欄引用頁碼 | 版權屬作者及出版社，只引用，不收錄原文 |
+| 陳復衡《潮汕注音字集》（汕頭大潮社，1928）、鳴平《潮汕十五音》（1938） | 汕頭已合流的韻尾（-m/-n/-ng）按韻書定潮羅韻部，說明欄引用頁碼 | 只引用，不收錄原文 |

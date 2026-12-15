@@ -6001,7 +6001,7 @@ use_preset_vocabulary: false
 毫	hau5	1083
 毬	kiu5	568
 毯	tham2	270
-毯	thang2	539
+毯	than2	539
 毳	tshui2	471
 毴	pi1	252
 毷	mau6	307
@@ -9919,7 +9919,7 @@ use_preset_vocabulary: false
 芙	hu5	1050
 芝	tsur1	1797
 芟	sam1	193
-芟	sang1	385
+芟	san1	385
 芡	khiam6	651
 芣	phiu5	679
 芤	khau1	558
@@ -13229,8 +13229,8 @@ use_preset_vocabulary: false
 頁	hioh8	25237
 頁	hiap8	379
 頂	teng2	13651
-頃	khuan2	752
-頃	kheng2	6
+頃	kheng2	11
+頃	khuang2	747
 項	hang6	5558
 順	sun6	3868
 頇	han1	199
@@ -13934,7 +13934,7 @@ use_preset_vocabulary: false
 鵡	bu2	525
 鵩	hok8	368
 鵪	am1	164
-鵪	ang1	329
+鵪	an1	329
 鵬	phong5	2348
 鵬	pheng5	17
 鵮	tsham7	295
@@ -15344,7 +15344,7 @@ use_preset_vocabulary: false
 一彆頭	tsek8 piat8 thau5	180
 一彈	tsek8 than5	606
 一彈指	tsek8 than5 tsi2	441
-一彈指頃	tsek8 than5 tsi2 khuan2	311
+一彈指頃	tsek8 than5 tsi2 khuang2	311
 一役	tsek8 hiah8	268
 一往	tsek8 uang2	638
 一往情深	tsek8 uang2 tsheng5 tshim1	582
@@ -16122,7 +16122,7 @@ use_preset_vocabulary: false
 一碗粥	tsek8 uann2 tsok8	100
 一碗麪	tsek8 uann2 minn7	542
 一碟	tsek8 tih8	762
-一碧萬頃	tsek8 phek4 buan7 khuan2	392
+一碧萬頃	tsek8 phek4 buan7 khuang2	392
 一碰	tsek8 phong3	744
 一碰到	tsek8 phong3 kau3	124
 一碼	tsek8 be2	610
@@ -36098,7 +36098,7 @@ use_preset_vocabulary: false
 俄語系	ngo5 gur2 hi6	432
 俄語組	ngo5 gur2 tsu1	231
 俄軍	ngo5 kun1	759
-俄頃	ngo5 khuan2	432
+俄頃	ngo5 khuang2	432
 俊俏	tsun3 tshiau2	728
 俊偉	tsun3 ui2	560
 俊傑	tsun3 kiat8	960
@@ -44784,7 +44784,7 @@ use_preset_vocabulary: false
 公關能力	kong1 kuan1 leng5 lat8	162
 公關部	kong1 kuan1 pou6	724
 公雞	kong1 koi1	984
-公頃	kong1 khuan2	924
+公頃	kong1 khuang2	924
 公項	kong1 hang6	331
 公餘	kong1 ur5	402
 公餘之暇	kong1 ur5 tsur1 hia3	285
@@ -55515,7 +55515,7 @@ use_preset_vocabulary: false
 千難萬難	tshoinn1 lan5 buan7 lan5	462
 千面	tshoinn1 min7	107
 千面人	tshoinn1 min7 nang5	435
-千頃陂	tshoinn1 khuan2 pi1	138
+千頃陂	tshoinn1 khuang2 pi1	138
 千頭百緒	tshoinn1 thau5 peh4 su2	194
 千頭萬緒	tshoinn1 thau5 buan7 su2	550
 千餘	tshoinn1 ur5	974
@@ -64517,7 +64517,7 @@ use_preset_vocabulary: false
 吸回去	khip4 hue5 khur3	346
 吸地	khip4 ti7	366
 吸地板	khip4 ti7 pan2	270
-吸地毯	khip4 ti7 thang2	307
+吸地毯	khip4 ti7 than2	307
 吸塵	khip4 tin5	703
 吸塵器	khip4 tin5 khi3	857
 吸塵機	khip4 tin5 ki1	496
@@ -74491,11 +74491,11 @@ use_preset_vocabulary: false
 地段	ti7 tng7	1888
 地殼	ti7 khak4	797
 地殼運動	ti7 khak4 un7 tong6	518
-地毯	ti7 thang2	1360
-地毯上	ti7 thang2 tsionn7	147
-地毯式	ti7 thang2 sek4	375
+地毯	ti7 than2	1360
+地毯上	ti7 than2 tsionn7	147
+地毯式	ti7 than2 sek4	375
 地毯式轟炸	ti7 thang2 sek4 hong1 tsa3	415
-地毯拖鞋	ti7 thang2 thua1 oi5	149
+地毯拖鞋	ti7 than2 thua1 oi5	149
 地氣	ti7 khi3	217
 地波	ti7 po1	454
 地洞	ti7 tang7	586
@@ -77212,7 +77212,7 @@ use_preset_vocabulary: false
 壁架	piah4 ke3	422
 壁櫃	piah4 kuinn7	588
 壁櫥	piah4 tu5	553
-壁毯	piah4 thang2	431
+壁毯	piah4 than2	431
 壁洞	piah4 tang7	312
 壁燈	piah4 teng1	594
 壁爐	piah4 lou5	611
@@ -94603,7 +94603,7 @@ use_preset_vocabulary: false
 少陽	siau3 iang5	593
 少陽病	siau3 iang5 penn7	402
 少陽經	siau3 iang5 keng1	404
-少頃	tsio2 khuan2	464
+少頃	tsio2 khuang2	464
 少食	tsio2 tsiah8	112
 少食多餐	tsio2 tsiah8 to1 tshan1	264
 少點	tsio2 tiam2	940
@@ -98669,7 +98669,7 @@ use_preset_vocabulary: false
 市電	tshi6 tian6	586
 市面	tshi6 min7	1620
 市面上	tshi6 min7 tsionn7	14205
-市頃	tshi6 khuan2	131
+市頃	tshi6 khuang2	131
 市領導	tshi6 niann2 tau6	1011
 市黨部	tshi6 tang2 pou6	434
 布丁	pu3 teng1	980
@@ -123267,7 +123267,7 @@ use_preset_vocabulary: false
 掛架	khua3 ke3	545
 掛機	khua3 ki1	1851
 掛欠	khua3 khiam3	252
-掛毯	khua3 thang2	524
+掛毯	khua3 than2	524
 掛滿	khua3 muann2	843
 掛漏	khua3 lau7	287
 掛火	khua3 hue2	249
@@ -141207,7 +141207,7 @@ use_preset_vocabulary: false
 有面子	u6 min7 tsur2	594
 有韌性	u6 zim2 senn3	265
 有音樂	u6 im1 gauh8	120
-有頃	u6 khuan2	402
+有頃	u6 khuang2	402
 有項目	u6 hang6 mak8	247
 有預感	u6 ur6 kam2	145
 有預謀	u6 ur6 mong5	586
@@ -146806,7 +146806,7 @@ use_preset_vocabulary: false
 棕櫚油	tsang1 lur5 iu5	847
 棕櫚科	tsang1 lur5 khue1	444
 棕毛	tsang1 mo5	423
-棕毯	tsang1 thang2	169
+棕毯	tsang1 than2	169
 棕熊	tsang1 him5	547
 棕球	tsang3 kiu5	30000
 棕矮星	tsang1 oi2 tshenn1	299
@@ -152937,8 +152937,8 @@ use_preset_vocabulary: false
 毛毛蟲	mo5 mo5 thang5	852
 毛毛躁躁	mo5 mo5 tshau3 tshau3	432
 毛毛雨	mo5 mo5 hou6	562
-毛毯	mo5 thang2	736
-毛毯裏	mo5 thang2 li2	339
+毛毯	mo5 than2	736
+毛毯裏	mo5 than2 li2	339
 毛氈	mo5 tsinn1	640
 毛氈苔	mo5 tsinn1 thi5	300
 毛洋槐	mo5 ionn5 huai5	102
@@ -153143,8 +153143,8 @@ use_preset_vocabulary: false
 毫髮無損	hau5 huat4 bo5 sun2	526
 毬果	kiu5 kue2	230
 毬花	kiu5 hue1	199
-毯子	thang2 tsur2	784
-毯裏	thang2 li2	254
+毯子	than2 tsur2	784
+毯裏	than2 li2	254
 毳幕	tshui2 mo6	234
 毽子	kian6 tsur2	523
 毽球	kian6 kiu5	497
@@ -153155,7 +153155,7 @@ use_preset_vocabulary: false
 氈帽	tsinn1 bo7	502
 氈房	tsinn1 pang5	507
 氈條	tsinn1 tiau5	337
-氈毯	tsinn1 thang2	396
+氈毯	tsinn1 than2	396
 氍毹	khur5 zu5	368
 氏家族	si6 ke1 tsok8	733
 氏族	si6 tsok8	971
@@ -168006,7 +168006,7 @@ use_preset_vocabulary: false
 然而	zian5 zur5	73164
 然而我	zian5 zur5 ua2	886
 然諾	zian5 nap8	446
-然頃	zian5 khuan2	173
+然頃	zian5 khuang2	173
 然鵝	zian5 go5	926
 煅煉	tuan3 lian7	487
 煅燒	tuan3 sio1	576
@@ -168125,7 +168125,7 @@ use_preset_vocabulary: false
 煙波	in1 po1	612
 煙波客	in1 po1 kheh4	270
 煙波浩渺	in1 po1 hau2 miau2	494
-煙波萬頃	in1 po1 buan7 khuan2	256
+煙波萬頃	in1 po1 buan7 khuang2	256
 煙波釣叟	in1 po1 tionn3 sou2	351
 煙波釣徒	in1 po1 tionn3 thu5	312
 煙海	in1 hai2	552
@@ -170498,7 +170498,7 @@ use_preset_vocabulary: false
 牀柱	tshng5 thiau6	394
 牀榻	tshng5 thap4	554
 牀櫃	tshng5 kuinn7	30000
-牀毯	tshng5 thang2	401
+牀毯	tshng5 than2	401
 牀沿	tshng5 in5	571
 牀的	tshng5 ti1	684
 牀笠	tshng5 loih8	445
@@ -170530,7 +170530,7 @@ use_preset_vocabulary: false
 牆宇	tshionn5 u2	269
 牆旮旯	tshionn5 khak4 la1	320
 牆根	tshionn5 kurn1	564
-牆毯	tshionn5 thang2	228
+牆毯	tshionn5 than2	228
 牆漆	tshionn5 tshat4	167
 牆的	tshionn5 ti1	677
 牆皮	tshionn5 phue5	136
@@ -185901,7 +185901,7 @@ use_preset_vocabulary: false
 碧油油	phek4 iu5 iu5	331
 碧波	phek4 po1	826
 碧波盪漾	phek4 po1 tang6 iang6	558
-碧波萬頃	phek4 po1 buan7 khuan2	461
+碧波萬頃	phek4 po1 buan7 khuang2	461
 碧海	phek4 hai2	857
 碧海晴空	phek4 hai2 tsenn5 khong1	371
 碧海藍天	phek4 hai2 nann5 thian1	156
@@ -194904,7 +194904,7 @@ use_preset_vocabulary: false
 紅四軍	ang5 si3 kun1	507
 紅圈	ang5 khou1	1253
 紅土	ang5 thou2	638
-紅地毯	ang5 ti7 thang2	885
+紅地毯	ang5 ti7 than2	885
 紅堡	ang5 pau2	422
 紅場	ang5 tionn5	3000
 紅場鎮	ang5 tionn5 tin3	3000
@@ -195018,7 +195018,7 @@ use_preset_vocabulary: false
 紅毛丹	ang5 mo5 tan1	465
 紅毛城	ang5 mo5 siann5	344
 紅毛灰	ang5 mo5 hue1	3000
-紅毯	ang5 thang2	662
+紅毯	ang5 than2	662
 紅汞	ang5 kong3	387
 紅河	ang5 ho5	867
 紅河三角洲	ang5 ho5 sann1 kak4 tsiu1	326
@@ -197041,7 +197041,7 @@ use_preset_vocabulary: false
 絨布	zong5 pou3	713
 絨毛	zong5 mo5	830
 絨毛性腺激素	zong5 mo5 senn3 suann3 kek4 su3	197
-絨毯	zong5 thang2	509
+絨毯	zong5 than2	509
 絨氈	zong5 tsinn1	346
 絨絲	zong5 si1	342
 絨線	zong5 suann3	562
@@ -198710,7 +198710,7 @@ use_preset_vocabulary: false
 線條圖	suann3 tiau5 tou5	416
 線段	suann3 tng7	756
 線段樹	suann3 tng7 tshiu7	128
-線毯	suann3 thang2	381
+線毯	suann3 than2	381
 線民	suann3 min5	386
 線狀	suann3 tsuang6	545
 線的	suann3 ti1	3286
@@ -199910,7 +199910,7 @@ use_preset_vocabulary: false
 繡戶	siu3 hou6	423
 繡房	siu3 pang5	423
 繡有	siu3 u6	512
-繡毯	siu3 thang2	273
+繡毯	siu3 than2	273
 繡球	siu3 kiu5	607
 繡球花	siu3 kiu5 hue1	472
 繡的	siu3 ti1	594
@@ -201022,7 +201022,7 @@ use_preset_vocabulary: false
 羊母	ionn5 bo2	10000
 羊毛	ionn5 mo5	2410
 羊毛出在羊身上	ionn5 mo5 tshut4 to6 ionn5 sin1 tsionn7	475
-羊毛毯	ionn5 mo5 thang2	409
+羊毛毯	ionn5 mo5 than2	409
 羊毛狀	ionn5 mo5 tsuang6	322
 羊毛皮	ionn5 mo5 phue5	351
 羊毛線	ionn5 mo5 suann3	439
@@ -211084,8 +211084,8 @@ use_preset_vocabulary: false
 芝麻醬	tsur1 mua5 tsionn3	555
 芝麻開花節節高	tsur1 mua5 khui1 hue1 tsat4 tsat4 kau1	453
 芝麻餅	tsur1 mua5 piann2	445
-芟秋	sang1 tshiu1	121
-芟除	sang1 tur5	310
+芟秋	san1 tshiu1	121
+芟除	san1 tur5	310
 芡實	khiam6 sit8	561
 芡粉	khiam6 hun2	438
 芥子	kai3 tsur2	580
@@ -211329,7 +211329,7 @@ use_preset_vocabulary: false
 花樣翻新	hue1 ionn7 huan1 sin1	537
 花樹	hue1 tshiu7	571
 花橋	hue1 kio5	626
-花毯	hue1 thang2	398
+花毯	hue1 than2	398
 花池子	hue1 ti5 tsur2	301
 花海	hue1 hai2	646
 花消	hua1 siau1	449
@@ -213973,9 +213973,9 @@ use_preset_vocabulary: false
 萬靈丹	buan7 leng5 tan1	423
 萬靈節	buan7 leng5 tsoih4	332
 萬靈藥	buan7 leng5 ioh8	396
-萬頃	buan7 khuan2	607
-萬頃琉璃	buan7 khuan2 liu5 li5	207
-萬頃碧波	buan7 khuan2 phek4 po1	431
+萬頃	buan7 khuang2	607
+萬頃琉璃	buan7 khuang2 liu5 li5	207
+萬頃碧波	buan7 khuang2 phek4 po1	431
 萬頭攢動	buan7 thau5 tsan3 tong6	383
 萬顆	buan7 kho2	142
 萬餘	buan7 ur5	1274
@@ -233452,7 +233452,7 @@ use_preset_vocabulary: false
 跪得	kui6 tit4	404
 跪拜	kui6 pai3	605
 跪拜禮	kui6 pai3 loi2	433
-跪毯	kui6 thang2	102
+跪毯	kui6 than2	102
 跪求	kui6 khiu5	869
 跪着	kui6 tioh4	1176
 跪禱	kui6 tau2	245
@@ -234752,7 +234752,7 @@ use_preset_vocabulary: false
 軍機處	kun1 ki1 tshu3	508
 軍權	kun1 khuan5	540
 軍歌	kun1 ko1	604
-軍毯	kun1 thang2	345
+軍毯	kun1 than2	345
 軍民	kun1 min5	997
 軍民一家	kun1 min5 tsek8 ke1	394
 軍民共建	kun1 min5 kang7 kian6	494
@@ -237041,7 +237041,7 @@ use_preset_vocabulary: false
 近鄉情怯	kurn6 hionn1 tsheng5 khiak4	459
 近鄰	kurn6 lin5	596
 近零	kurn6 lan5	407
-近頃	kurn6 khuan2	264
+近頃	kurn6 khuang2	264
 近體詩	kurn6 thi2 si1	506
 近點	kurn6 tiam2	219
 迒車	hang5 tshia1	3000
@@ -257937,7 +257937,7 @@ use_preset_vocabulary: false
 電熱	tian6 ziat8	869
 電熱器	tian6 ziat8 khi3	500
 電熱杯	tian6 ziat8 pue1	456
-電熱毯	tian6 ziat8 thang2	574
+電熱毯	tian6 ziat8 than2	574
 電熱水器	tian6 ziat8 tsui2 khi3	983
 電熱水壺	tian6 ziat8 tsui2 hu5	148
 電燈	tian6 teng1	842
@@ -260738,12 +260738,12 @@ use_preset_vocabulary: false
 頂風冒雨	teng2 huang1 mau6 hou6	433
 頂骨	teng2 kut4	445
 頂點	teng2 tiam2	1920
-頃久	khuan2 ku2	187
-頃之	khuan2 tsur1	404
-頃刻	khuan2 khek4	656
-頃刻之間	khuan2 khek4 tsur1 kan1	527
-頃刻間	khuan2 khek4 kan1	617
-頃者	khuan2 tsia2	332
+頃久	khuang2 ku2	187
+頃之	khuang2 tsur1	404
+頃刻	khuang2 khek4	656
+頃刻之間	khuang2 khek4 tsur1 kan1	527
+頃刻間	khuang2 khek4 kan1	617
+頃者	khuang2 tsia2	332
 項上人頭	hang6 tsionn7 nang5 thau5	435
 項下	hang6 e6	799
 項伯	hang6 peh4	244
@@ -263069,7 +263069,7 @@ use_preset_vocabulary: false
 食醋	tsiah8 tshou3	593
 食野之苹	tsiah8 ia2 tsur1 phin5	325
 食量	tsiah8 liang6	776
-食頃	tsiah8 khuan2	361
+食頃	tsiah8 khuang2	361
 食食	tsiah8 sit8	10000
 食飯	tsiah8 pung7	60000
 食餌	tsiah8 zi7	453
@@ -267070,7 +267070,7 @@ use_preset_vocabulary: false
 鬥鬥嘴	tou3 tou3 tshui3	444
 鬥魚	tou3 hur5	1418
 鬥鴨	tou3 ah4	331
-鬥鵪鶉	tou3 ang1 sun5	323
+鬥鵪鶉	tou3 an1 sun5	323
 鬥麗	tou3 li6	382
 鬥𬣦	tau3 a3	10000
 鬥𲂉	tau3 a3	10000
@@ -268239,8 +268239,8 @@ use_preset_vocabulary: false
 鵠立	khok4 lip8	329
 鵠面	khok4 min7	279
 鵠面鳩形	khok4 min7 khiu1 heng5	143
-鵪鶉	ang1 sun5	745
-鵪鶉蛋	ang1 sun5 tan3	570
+鵪鶉	an1 sun5	745
+鵪鶉蛋	an1 sun5 tan3	570
 鵬摶	phong5 thuan5	264
 鵬程	phong5 thiann5	640
 鵬程萬里	phong5 thiann5 buan7 li2	476
