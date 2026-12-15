@@ -14362,10 +14362,10 @@ use_preset_vocabulary: false
 一上車	tsek8 tsionn6 tshia1	131
 一下	tsek8 e7	161487
 一下下	tsek8 e7 e6	900
-一下來	tsek8 e7 lai5	536
+一下來	tsek8 hia6 lai5	536
 一下兒	tsek8 e7 zi5	441
-一下午	tsek8 e7 ngou2	1626
-一下去	tsek8 e7 khur3	532
+一下午	tsek8 e6 ngou2	1626
+一下去	tsek8 hia6 khur3	532
 一下吧	tsek8 e7 pa1	2599
 一下啊	tsek8 e7 a1	275
 一下嗎	tsek8 e7 ma2	466
@@ -15058,7 +15058,7 @@ use_preset_vocabulary: false
 一大坪	tsek8 tua7 phiann5	3000
 一大堆	tsek8 tua7 tu1	9079
 一大塊	tsek8 tua7 ko3	807
-一大夥	tsek8 tua7 hue2	409
+一大夥	tsek8 tai6 hue2	409
 一大家子	tsek8 tua7 ke1 tsur2	213
 一大截	tsek8 tua7 tsoih8	1161
 一大批	tsek8 tua7 phoi1	3362
@@ -15626,7 +15626,7 @@ use_preset_vocabulary: false
 一書中	tsek8 tsur1 tang1	1236
 一會	tsek8 hue6	12452
 一會兒	tsek8 hue6 zi5	6518
-一會說	tsek8 oi6 sueh4	209
+一會說	tsek8 hue6 sueh4	209
 一月	it4 gueh8	2117
 一月份	it4 gueh8 hun7	730
 一有	tsek8 u6	693
@@ -15990,7 +15990,7 @@ use_preset_vocabulary: false
 一男半女	tsek8 nam5 puann3 nng2	406
 一男子	tsek8 nam5 tsur2	862
 一畝	tsek8 bou2	763
-一畝三分地	tsek8 bou2 sann1 pun1 ti7	527
+一畝三分地	tsek8 bou2 sann1 hun1 ti7	527
 一畝地	tsek8 bou2 ti7	146
 一畢業	tsek8 pit8 ngiap8	847
 一番	tsek8 huan1	8875
@@ -16199,7 +16199,7 @@ use_preset_vocabulary: false
 一等親	it4 teng2 tshin1	215
 一筐	tsek8 kheng1	138
 一筒	tsek8 tang5	499
-一箇中心	tsek8 ko6 tong1 sim1	125
+一箇中心	tsek8 kai5 tong1 sim1	125
 一算	tsek8 sng3	613
 一算之下	tsek8 sng3 tsur1 e6	243
 一管	tsek8 kuan2	250
@@ -16488,7 +16488,7 @@ use_preset_vocabulary: false
 一見到	tsek8 kian3 kau3	222
 一見如故	tsek8 kian3 zu5 ku3	568
 一見鍾情	tsek8 kian3 tseng1 tsheng5	1153
-一見面	tsek8 kian3 min7	604
+一見面	tsek8 kinn3 min7	604
 一見高低	tsek8 kian3 kau1 ti1	241
 一視同仁	tsek8 si6 tang5 zin5	787
 一親芳澤	tsek8 tshin1 huang1 tsek8	474
@@ -17053,7 +17053,7 @@ use_preset_vocabulary: false
 七俠五義	tshit4 hiap8 ngou6 ngi6	482
 七俠鎮	tshit4 hiap8 tin3	175
 七個	tshit4 kai5	2105
-七個人	tshit4 ko6 zin5	571
+七個人	tshit4 kai5 nang5	571
 七個八個	tshit4 kai5 poih4 kai5	316
 七個月	tshit4 kai5 gueh8	325
 七倍	tshit4 pue6	482
@@ -17241,7 +17241,7 @@ use_preset_vocabulary: false
 七絕	tshit4 tsoh8	627
 七線	tshit4 suann3	419
 七美	tshit4 mui2	451
-七美鄉	tshit4 bue2 hionn1	256
+七美鄉	tshit4 mui2 hionn1	256
 七老八十	tshit4 lau6 poih4 tsap8	504
 七老八老	tshit4 lau6 poih4 lau6	30000
 七聲	tshit4 siann1	401
@@ -17335,7 +17335,7 @@ use_preset_vocabulary: false
 三一	sann1 tsek8	858
 三一三十一	sann1 tsek8 sann1 tsap8 it4	246
 三一學院	sann1 tsek8 hak8 inn7	466
-三一重工	sann1 tsek8 teng5 kang1	199
+三一重工	sann1 tsek8 tong6 kang1	199
 三七	sann1 tshit4	878
 三七五減租	sann1 tshit4 ngou6 kiam2 tsou1	257
 三七仔	sann1 tshit4 kiann2	208
@@ -17648,7 +17648,7 @@ use_preset_vocabulary: false
 三大發明	sann1 tai6 huat4 meng5	389
 三大部分	sann1 tai6 pou6 hun7	123
 三大革命	sann1 tai6 kek4 meng6	380
-三大革命運動	sann1 tai6 kek4 miann7 un7 tong6	283
+三大革命運動	sann1 tai6 kek4 meng6 un7 tong6	283
 三大類	sann1 tua7 lui7	598
 三天	sann1 thinn1	6260
 三天三夜	sann1 thinn1 sann1 menn5	514
@@ -18136,7 +18136,7 @@ use_preset_vocabulary: false
 三菱	sann1 leng5	1408
 三菱汽車	sann1 leng5 khi3 tshia1	156
 三萬	sann1 buan7	1321
-三萬一千	sann1 buan7 it4 tshoinn1	312
+三萬一千	sann1 buan7 tsek8 tshoinn1	312
 三萬七千	sann1 buan7 tshit4 tshoinn1	341
 三萬三千	sann1 buan7 sann1 tshoinn1	343
 三萬二千	sann1 buan7 nonn6 tshoinn1	360
@@ -18579,7 +18579,7 @@ use_preset_vocabulary: false
 上大學	tsionn6 tai6 hak8	742
 上天	tsionn6 thinn1	3777
 上天入地	tsionn6 thinn1 zip8 ti7	534
-上天堂	tsionn6 thinn1 tng5	588
+上天堂	tsionn6 thian1 tng5	588
 上天無路	tsionn6 thinn1 bo5 lou7	441
 上夸克	tsionn7 khua1 khiok4	303
 上奏	tsionn6 tsau3	540
@@ -18601,7 +18601,7 @@ use_preset_vocabulary: false
 上家	tsionn7 ke1	693
 上寫	tsionn7 sia2	1107
 上將	siang6 tsiang3	968
-上將軍	siang6 tsiang3 kun1	525
+上將軍	siang6 tsiang1 kun1	525
 上將軍官	siang6 tsiang3 kun1 kuann1	258
 上尉	siang6 ue3	823
 上尉軍官	siang6 ue3 kun1 kuann1	385
@@ -19817,7 +19817,7 @@ use_preset_vocabulary: false
 不了情	put4 liau2 tsheng5	613
 不了漢	put4 liau2 han3	221
 不了自己	put4 liau2 tsur6 ki2	125
-不了解	put4 liau2 koi2	8174
+不了解	put4 liau2 kai2	8174
 不予	put4 ur2	1629
 不予受理	put4 ur2 siu6 li2	116
 不予理會	put4 ur2 li2 hue6	514
@@ -20452,7 +20452,7 @@ use_preset_vocabulary: false
 不喫不喝	put4 tsiah8 put4 hat4	477
 不喫了	put4 tsiah8 liau3	189
 不喫早餐	put4 tsiah8 tsa2 tshan1	237
-不喫東西	put4 tsiah8 tong1 si1	217
+不喫東西	put4 tsiah8 tang1 sai1	217
 不喫煙火食	put4 tsiah8 in1 hue2 sit8	190
 不喫白不喫	put4 tsiah8 peh8 put4 tsiah8	426
 不喫肉	put4 tsiah8 nek8	356
@@ -20571,7 +20571,7 @@ use_preset_vocabulary: false
 不太多	put4 thai3 to1	483
 不太大	put4 thai3 tua7	586
 不太好	put4 thai3 ho2	6678
-不太好吧	put4 thai3 ho2 pa7	102
+不太好吧	put4 thai3 ho2 pa1	102
 不太好用	put4 thai3 ho2 eng7	144
 不太好看	put4 thai3 ho2 thoinn2	320
 不太好聽	put4 thai3 ho2 thiann1	127
@@ -20579,7 +20579,7 @@ use_preset_vocabulary: false
 不太容易	put4 thai3 iong5 koi7	1255
 不太對	put4 thai3 tui3	647
 不太差	put4 thai3 tsha1	140
-不太常見	put4 thai3 siang5 kian3	147
+不太常見	put4 thai3 sionn5 kian3	147
 不太平	put4 thai3 pheng5	121
 不太強	put4 thai3 khiang5	113
 不太想	put4 thai3 sionn6	572
@@ -20606,7 +20606,7 @@ use_preset_vocabulary: false
 不太記得	put4 thai3 ki3 tit4	338
 不太貴	put4 thai3 kui3	138
 不太遠	put4 thai3 hng6	117
-不太重要	put4 thai3 tang6 iau3	349
+不太重要	put4 thai3 tong6 iau3	349
 不太難	put4 thai3 lan5	192
 不太需要	put4 thai3 su1 iau3	437
 不太願意	put4 thai3 nguan6 i3	590
@@ -20842,7 +20842,7 @@ use_preset_vocabulary: false
 不幸	put4 heng6	5014
 不幸中之	put4 heng6 tong1 tsur1	385
 不幸中之大幸	put4 heng6 tong1 tsur1 tai6 heng6	354
-不幸中的大幸	put4 heng6 tong1 ti1 tua7 heng6	444
+不幸中的大幸	put4 heng6 tong3 tek8 tai6 heng6	444
 不幸中的萬幸	put4 heng6 tong3 tek8 buan7 heng6	121
 不幸之事	put4 heng6 tsur1 sur7	345
 不幸之幸	put4 heng6 tsur1 heng6	263
@@ -21605,7 +21605,7 @@ use_preset_vocabulary: false
 不爭不搶	put4 tsenn1 put4 tshionn2	148
 不爭氣	put4 tsenn1 khi3	771
 不爲	put4 ui5	2716
-不爲了	put4 ui5 liau3	143
+不爲了	put4 ui7 liau3	143
 不爲五斗米折腰	put4 ui5 ngou6 tau2 bi2 tsih4 io1	433
 不爲人知	put4 ui5 nang5 tsai1	1312
 不爲已甚	put4 ui5 inn2 sim6	313
@@ -21945,7 +21945,7 @@ use_preset_vocabulary: false
 不管怎樣	put4 kuan2 tsa3 ionn7	1357
 不管怎麼	put4 kuan2 tsa3 moh4	711
 不管怎麼樣	put4 kuan2 tsa3 moh4 ionn7	1108
-不管怎麼說	put4 kuan2 tso3 moh4 sueh4	1070
+不管怎麼說	put4 kuan2 tsa3 moh4 sueh4	1070
 不管是	put4 kuan2 si6	20517
 不管是否	put4 kuan2 si6 hounn2	278
 不管是誰	put4 kuan2 si6 sui5	576
@@ -22043,7 +22043,7 @@ use_preset_vocabulary: false
 不聲不響	put4 siann1 put4 hiang2	579
 不聽	put4 thiann1	3068
 不聽使喚	put4 thiann1 sai2 huan3	181
-不聽命	put4 thiann1 miann7	387
+不聽命	put4 thiann1 meng6	387
 不聽話	put4 thiann1 ue7	907
 不肖	put4 siau6	578
 不肖子	put4 siau6 tsur2	424
@@ -22284,7 +22284,7 @@ use_preset_vocabulary: false
 不要把	put4 iau3 pa2	3219
 不要抱怨	put4 iau3 phau6 uan3	249
 不要期望	put4 iau3 khi5 monn7	105
-不要求	put4 iau3 khiu5	1479
+不要求	put4 iau1 khiu5	1479
 不要焦慮	put4 iau3 tsiau1 lur6	101
 不要爲	put4 iau3 ui5	239
 不要用	put4 iau3 eng7	2973
@@ -22322,7 +22322,7 @@ use_preset_vocabulary: false
 不見棺材不落淚	put4 kian3 kuann1 tshai5 put4 loh8 lui6	427
 不見經傳	put4 kian3 kiann1 tng7	592
 不見蹤影	put4 kian3 tsong1 iann2	598
-不見面	put4 kian3 min7	598
+不見面	put4 kinn3 min7	598
 不規則	put4 kui1 tsek4	1400
 不規則三角形	put4 kui1 tsek4 sann1 kak4 heng5	310
 不規則四邊形	put4 kui1 tsek4 si3 pian1 heng5	304
@@ -22686,14 +22686,14 @@ use_preset_vocabulary: false
 不長	put4 tng5	1637
 不長一智	put4 tsiang2 tsek8 ti3	363
 不長不短	put4 tng5 put4 to2	505
-不長久	put4 tng5 ku2	337
+不長久	put4 tshiang5 ku2	337
 不開	put4 khui1	2636
 不開	put4 khai1	1318
 不開口	put4 khui1 khau2	139
-不開心	put4 khui1 sim1	3258
+不開心	put4 khai1 sim1	3258
 不開放	put4 khai1 huang3	311
-不開玩笑	put4 khui1 nguan2 tshio3	269
-不開竅	put4 khui1 khiau3	502
+不開玩笑	put4 khai1 nguan2 tshio3	269
+不開竅	put4 khai1 khiau3	502
 不開門	put4 khui1 mung5	226
 不間斷	put4 koinn3 tuan6	1064
 不間斷電源	put4 koinn3 tuan6 tian6 nguan5	577
@@ -22740,7 +22740,7 @@ use_preset_vocabulary: false
 不靈	put4 leng5	971
 不靈敏	put4 leng5 mian2	120
 不靠	put4 kou6	1361
-不靠譜	put4 khau3 phou2	3727
+不靠譜	put4 kou6 phou2	3727
 不韙	put4 ui2	518
 不響	put4 hiang2	227
 不頂	put4 teng2	128
@@ -23769,7 +23769,7 @@ use_preset_vocabulary: false
 中國國際廣播電臺	tong1 kok4 kok4 tsi3 kuang2 pua3 tian6 thai5	542
 中國國際航空公司	tong1 kok4 kok4 tsi3 phang5 khong1 kong1 si1	550
 中國地圖	tong1 kok4 ti7 tou5	244
-中國地球物理學會	tong1 kok4 ti7 kiu5 mueh8 li2 oh8 oi6	507
+中國地球物理學會	tong1 kok4 ti7 kiu5 mueh8 li2 hak8 hue6	507
 中國地質大學	tong1 kok4 ti7 tsioh4 tai6 hak8	667
 中國地質調查局	tong1 kok4 ti7 tsioh4 thiau5 tshe5 kek8	477
 中國地震局	tong1 kok4 ti7 tsin2 kek8	564
@@ -23881,7 +23881,7 @@ use_preset_vocabulary: false
 中國當局	tong1 kok4 tng1 kek8	450
 中國發展	tong1 kok4 huat4 tian2	816
 中國白酒	tong1 kok4 peh8 tsiu2	202
-中國的大學	tong1 kok4 ti1 tua7 hak8	171
+中國的大學	tong1 kok4 ti1 tai6 hak8	171
 中國石化	tong1 kok4 tsioh8 hue3	1090
 中國石油	tong1 kok4 tsioh8 iu5	1298
 中國石油公司	tong1 kok4 tsioh8 iu5 kong1 si1	409
@@ -24662,7 +24662,7 @@ use_preset_vocabulary: false
 中西合璧	tong1 sai1 hah8 piah4	577
 中西思想	tong1 sai1 sur1 siang2	330
 中西文化	tong1 sai1 bun5 hue3	585
-中西方	tong1 sai1 huang1	390
+中西方	tong1 sai1 hng1	390
 中西部	tong1 sai1 pou6	928
 中西部地區	tong1 sai1 pou6 ti7 khu1	165
 中西醫	tong1 sai1 ui1	735
@@ -25956,7 +25956,7 @@ use_preset_vocabulary: false
 九位	kau2 ui7	578
 九位數	kau2 ui7 siau3	391
 九個	kau2 kai5	1441
-九個人	kau2 ko6 zin5	531
+九個人	kau2 kai5 nang5	531
 九個月	kau2 kai5 gueh8	719
 九倍	kau2 pue6	428
 九億	kau2 ek8	502
@@ -26395,7 +26395,7 @@ use_preset_vocabulary: false
 也很有	ia7 hurn2 u6	1057
 也很清楚	ia7 hurn2 tsheng1 tsho2	426
 也很貴	ia7 hurn2 kui3	189
-也很重要	ia7 hurn2 tang6 iau3	2951
+也很重要	ia7 hurn2 tong6 iau3	2951
 也很高興	ia7 hurn2 kau1 heng3	121
 也得	ia7 tit4	7523
 也得到	ia7 tit4 kau3	318
@@ -26658,7 +26658,7 @@ use_preset_vocabulary: false
 乳畜	zu2 thiok4	337
 乳癌	zu2 ngam5	606
 乳白	zu2 peh8	575
-乳白天空	zu2 peh8 thinn1 khong1	249
+乳白天空	zu2 peh8 thian1 khong1	249
 乳白色	zu2 peh8 sek4	791
 乳突	zu2 tut8	542
 乳突竇	zu2 tut8 tou6	227
@@ -27146,7 +27146,7 @@ use_preset_vocabulary: false
 了卻此生	liau2 khiak4 tshur2 senn1	328
 了去	liau2 khur3	712
 了吧	liau3 pa7	20407
-了吧唧	liau3 pa7 tsiat4	127
+了吧唧	liau3 pa1 tsiat4	127
 了呀	liau3 ia1	1069
 了呢	liau3 ni5	6228
 了哥	liau6 ko1	30000
@@ -27406,7 +27406,7 @@ use_preset_vocabulary: false
 二來	zi6 lai5	2786
 二信	zi6 sin3	321
 二個	nonn6 kai5	1497
-二個人	nonn6 kai5 nang5	613
+二個人	nonn6 ko6 zin5	613
 二個月	nonn6 kai5 gueh8	746
 二倍	zi6 pue6	558
 二倍體	zi6 pue6 thi2	477
@@ -27985,7 +27985,7 @@ use_preset_vocabulary: false
 二零二三	zi6 leng5 zi6 sann1	3000
 二零二二	zi6 leng5 zi6 zi6	3000
 二零二四	zi6 leng5 zi6 si3	3000
-二零零	zi6 leng5 lan5	726
+二零零	zi6 lan5 lan5	726
 二零零二	zi6 leng5 leng5 zi6	3000
 二面角	zi6 min7 kak4	426
 二頁	zi6 hioh8	596
@@ -28325,7 +28325,7 @@ use_preset_vocabulary: false
 五保	ngou6 po2	587
 五保戶	ngou6 po2 hou6	537
 五個	ngou6 kai5	7530
-五個人	ngou6 ko6 zin5	1566
+五個人	ngou6 kai5 nang5	1566
 五個字	ngou6 kai5 zi7	319
 五個方面	ngou6 kai5 huang1 min7	760
 五個月	ngou6 kai5 gueh8	884
@@ -28598,7 +28598,7 @@ use_preset_vocabulary: false
 五步	ngou6 pou7	634
 五步蛇	ngou6 pou7 tsua5	439
 五歲	ngou6 sue3	906
-五歲時	ngou6 hue3 si5	493
+五歲時	ngou6 sue3 si5	493
 五段	ngou6 tng7	593
 五殺	ngou6 suah4	233
 五毒	ngou6 tak8	600
@@ -28616,7 +28616,7 @@ use_preset_vocabulary: false
 五湖四海	ngou6 ou5 si3 hai2	730
 五濁惡世	ngou6 tsuak8 ak4 si3	442
 五無間業	ngou6 bo5 koinn3 ngiap8	281
-五燈會元	ngou6 teng1 oi6 nguan5	445
+五燈會元	ngou6 teng1 hue6 nguan5	445
 五燈獎	ngou6 teng1 tsiang3	341
 五營	ngou6 iann5	524
 五營區	ngou6 iann5 khu1	469
@@ -29356,7 +29356,7 @@ use_preset_vocabulary: false
 交替使用	kau1 thi3 sai2 eng7	144
 交替法	kau1 thi3 huap4	347
 交會	kau1 hue6	873
-交會對接	kau1 oi6 tui3 tsih4	239
+交會對接	kau1 hue6 tui3 tsih4	239
 交會法	kau1 oi6 huap4	329
 交朋友	kau1 pheng5 iu2	1592
 交杯	kau1 pue1	462
@@ -30338,7 +30338,7 @@ use_preset_vocabulary: false
 人生大事	zin5 senn1 tua7 sur7	313
 人生如夢	zin5 senn1 zu5 mang7	572
 人生如戲	zin5 senn1 zu5 hi3	142
-人生如朝露	zin5 senn1 zu5 tshiau5 lou7	318
+人生如朝露	zin5 senn1 zu5 tshiau5 lou3	318
 人生如萍	zin5 senn1 zu5 pheng5	236
 人生如逆旅	zin5 senn1 zu5 ngek8 li2	102
 人生意義	zin5 senn1 i3 ngi6	526
@@ -30369,7 +30369,7 @@ use_preset_vocabulary: false
 人的價值	nang5 ti1 ke3 tat8	200
 人的因素	nang5 ti1 in1 su3	131
 人的壽命	nang5 ti1 siu7 miann7	157
-人的大腦	nang5 ti1 tua7 nau2	520
+人的大腦	nang5 ti1 tai6 nau2	520
 人的本質	nang5 ti1 pung2 tsioh4	219
 人的皮膚	nang5 ti1 phue5 hu1	116
 人的能力	nang5 ti1 leng5 lat8	448
@@ -30866,7 +30866,7 @@ use_preset_vocabulary: false
 今年着忌	kim1 ninn5 tioh8 khionn7	10000
 今年秋	kim1 ninn5 tshiu1	103
 今年過年	kim1 ninn5 kue3 ninn5	191
-今年雙十一	kim1 ninn5 sang1 tsap8 it4	197
+今年雙十一	kim1 ninn5 sang1 tsap8 tsek8	197
 今後	kim1 au6	6742
 今愁古恨	kim1 tshou5 kou2 hurn6	235
 今文	kim1 bun5	481
@@ -31147,7 +31147,7 @@ use_preset_vocabulary: false
 他始終	tha1 si2 tsong1	468
 他娘	tha1 nio5	893
 他媽	tha1 ma2	3686
-他媽媽	tha1 ma2 ma2	879
+他媽媽	tha1 ma1 ma1	879
 他媽的	tha1 ma2 ti1	2431
 他孃的	tha1 nionn5 ti1	694
 他家	tha1 ke1	6406
@@ -31529,7 +31529,7 @@ use_preset_vocabulary: false
 仙庵鎮	sian1 am1 tin3	3000
 仙才	sian1 tshai5	396
 仙方	sian1 hng1	451
-仙方兒	sian1 hng1 zi5	107
+仙方兒	sian1 huang1 zi5	107
 仙林	sian1 lim5	100
 仙桃	sian1 tho5	667
 仙桃市	sian1 tho5 tshi6	608
@@ -32112,7 +32112,7 @@ use_preset_vocabulary: false
 以爲我	inn2 ui5 ua2	899
 以爲是	inn2 ui5 si6	3096
 以爲會	inn2 ui5 hue6	644
-以爲自己	inn2 ui7 tsur6 ki2	3505
+以爲自己	inn2 ui5 tsur6 ki2	3505
 以父之名	inn2 pe6 tsur1 miann5	183
 以牙還牙	inn2 ge5 huan5 ge5	571
 以物易物	inn2 mueh8 ek8 mueh8	153
@@ -34324,7 +34324,7 @@ use_preset_vocabulary: false
 作爲大	tsak4 ui5 tai6	112
 作爲對	tsak4 ui5 tui3	357
 作爲目標	tsak4 ui5 mak8 phiau1	201
-作爲自己	tsak4 ui7 tsur6 ki2	477
+作爲自己	tsak4 ui5 tsur6 ki2	477
 作爲補償	tsak4 ui5 pou2 sionn5	147
 作爲貨幣	tsak4 ui5 hue3 pi6	206
 作物	tsak4 mueh8	1498
@@ -34576,7 +34576,7 @@ use_preset_vocabulary: false
 你姐姐	lur2 tse2 tse2	123
 你娘	lur2 nio5	135
 你媽	lur2 ma2	3411
-你媽媽	lur2 ma2 ma2	471
+你媽媽	lur2 ma1 ma1	471
 你媽的	lur2 ma2 ti1	167
 你媽的屄	lur2 ma2 ti1 bai1	206
 你學	lur2 hak8	1072
@@ -34625,10 +34625,10 @@ use_preset_vocabulary: false
 你怎麼	lur2 tso3 moh4	5320
 你怎麼了	lur2 tso3 moh4 liau3	237
 你怎麼就	lur2 tso3 moh4 tsu6	187
-你怎麼樣	lur2 tso3 moh4 ionn7	114
+你怎麼樣	lur2 tsa3 moh4 ionn7	114
 你怎麼知道	lur2 tso3 moh4 tsai1 tau6	813
 你怎麼說	lur2 tso3 moh4 sueh4	115
-你怎麼辦	lur2 tso3 moh4 phoinn7	502
+你怎麼辦	lur2 tsa3 moh4 phoinn7	502
 你怎麼這樣	lur2 tso3 moh4 tse2 ionn7	113
 你怕	lur2 phann3	789
 你情我願	lur2 tsheng5 ua2 nguan6	238
@@ -36619,7 +36619,7 @@ use_preset_vocabulary: false
 信天翁	sin3 thian1 ong1	520
 信奉	sin3 hong6	1657
 信女	sin3 nng2	564
-信孚中外	sin3 pou1 tang1 gua7	183
+信孚中外	sin3 pou1 tong1 gua7	183
 信守	sin3 siu2	620
 信守不渝	sin3 siu2 put4 zu5	286
 信宜	sin3 ngi5	608
@@ -38328,8 +38328,8 @@ use_preset_vocabulary: false
 做上	tso3 tsionn7	596
 做上去	tso3 tsionn6 khur3	142
 做下	tso3 e7	3000
-做下來	tso3 e7 lai5	534
-做下去	tso3 e7 khur3	1063
+做下來	tso3 hia6 lai5	534
+做下去	tso3 hia6 khur3	1063
 做不下去	tso3 put4 hia6 khur3	351
 做不了	tso3 put4 liau2	2952
 做不來	tso3 put4 lai5	393
@@ -43895,7 +43895,7 @@ use_preset_vocabulary: false
 八佾	poih4 it8	444
 八佾舞	poih4 it8 bu2	329
 八個	poih4 kai5	2401
-八個人	poih4 ko6 zin5	354
+八個人	poih4 kai5 nang5	354
 八個字	poih4 kai5 zi7	363
 八個月	poih4 kai5 gueh8	773
 八倍	poih4 pue6	507
@@ -44815,7 +44815,7 @@ use_preset_vocabulary: false
 六便士	lak8 pian6 sur6	189
 六信	lak8 sin3	326
 六個	lak8 kai5	3653
-六個人	lak8 ko6 zin5	623
+六個人	lak8 kai5 nang5	623
 六個字	lak8 kai5 zi7	336
 六個月	lak8 kai5 gueh8	1490
 六倍	lak8 pue6	124
@@ -45581,7 +45581,7 @@ use_preset_vocabulary: false
 其實也	khi5 sit8 ia7	6771
 其實你	khi5 sit8 lur2	1656
 其實吧	khi5 sit8 pa1	817
-其實在	khi5 sit8 tsai6	699
+其實在	khi5 sit8 to6	699
 其實大家	khi5 sit8 tai6 ke1	988
 其實就	khi5 sit8 tsu6	1996
 其實就是	khi5 sit8 tsu6 si6	15761
@@ -46408,7 +46408,7 @@ use_preset_vocabulary: false
 冬季作物	tang1 khui3 tsak4 mueh8	335
 冬季奧運會	tang1 khui3 o3 un7 hue6	513
 冬季檔	tang1 khui3 tang3	416
-冬季節	tang1 khui3 tsoih4	418
+冬季節	tang1 khui3 tsat4	418
 冬季賽	tang1 khui3 sai3	382
 冬季運動	tang1 khui3 un7 tong6	539
 冬學	tang1 hak8	381
@@ -46815,7 +46815,7 @@ use_preset_vocabulary: false
 冷靜下來	nenn2 tsenn6 hia6 lai5	1163
 冷面	nenn2 min7	668
 冷面冷心	nenn2 min7 nenn2 sim1	298
-冷面相	nenn2 min7 sionn3	117
+冷面相	nenn2 min7 siang1	117
 冷顫	nenn2 tsian3	404
 冷風	nenn2 huang1	946
 冷颼颼	nenn2 sou1 sou1	512
@@ -47186,7 +47186,7 @@ use_preset_vocabulary: false
 凸邊	tut8 pian1	323
 凸鏡	tut8 kiann3	407
 凸面	tut8 min7	469
-凸面部分	tut8 min7 pou6 hun1	124
+凸面部分	tut8 min7 pou6 hun7	124
 凸面鏡	tut8 min7 kiann3	464
 凸面體	tut8 min7 thi2	207
 凸顯	tut8 hian2	3112
@@ -48008,7 +48008,7 @@ use_preset_vocabulary: false
 分不開的	hun1 put4 khui1 ti1	617
 分中心	hun1 tong1 sim1	711
 分久必合	hun1 ku2 pit4 hah8	469
-分久必合合久必分	hun1 ku2 pit4 kah4 kah4 ku2 pit4 hun1	327
+分久必合合久必分	hun1 ku2 pit4 hah8 hah8 ku2 pit4 hun1	327
 分之	hun1 tsur1	744
 分之一	hun1 tsur1 tsek8	875
 分了	hun1 liau3	2504
@@ -51802,7 +51802,7 @@ use_preset_vocabulary: false
 劉長卿	lau5 tshiang5 kheng1	294
 劉長瑜	lau5 tshiang5 zu5	408
 劉長發	lau5 tshiang5 huat4	363
-劉阮上天臺	lau5 uan2 tsionn6 thinn1 thai5	102
+劉阮上天臺	lau5 uan2 tsionn6 thian1 thai5	102
 劉雪華	lau5 soh4 hua5	523
 劉雲山	lau5 hun5 suann1	520
 劉震雲	lau5 tsin2 hun5	174
@@ -52100,7 +52100,7 @@ use_preset_vocabulary: false
 加上去	kia1 tsionn7 khur3	700
 加上我	kia1 tsionn7 ua2	342
 加下	ke1 e7	512
-加下來	ke1 e7 lai5	292
+加下來	ke1 hia6 lai5	292
 加下去	ke1 e7 khur3	348
 加不加	kia1 put4 kia1	190
 加之	kia1 tsur1	3360
@@ -52593,7 +52593,7 @@ use_preset_vocabulary: false
 劣酒	luat4 tsiu2	382
 劣馬	luat4 be2	426
 助人	tso6 nang5	808
-助人爲快樂之本	tso6 nang5 ui5 khuai3 lak8 tsur1 pung2	424
+助人爲快樂之本	tso6 nang5 ui5 khuai3 gauh8 tsur1 pung2	424
 助人爲樂	tso6 nang5 ui5 gauh8	591
 助他	tso6 tha1	104
 助你	tso6 lur2	671
@@ -53995,7 +53995,7 @@ use_preset_vocabulary: false
 化齋	hue3 tse1	416
 北一	pak4 tsek8	617
 北一女	pak4 tsek8 nng2	353
-北一女中	pak4 tsek8 nng2 tong1	303
+北一女中	pak4 tsek8 nng2 tang1	303
 北上	pak4 siang6	1807
 北上列車	pak4 siang6 liat8 tshia1	432
 北二高	pak4 zi6 kau1	262
@@ -54725,7 +54725,7 @@ use_preset_vocabulary: false
 十來天	tsap8 lai5 thian1	540
 十信	tsap8 sin3	418
 十個	tsap8 kai5	4305
-十個人	tsap8 ko6 zin5	768
+十個人	tsap8 kai5 nang5	768
 十個億	tsap8 kai5 ek8	136
 十個指頭有長短	tsap8 kai5 tsoinn2 thau5 u6 tng5 to2	254
 十個月	tsap8 kai5 gueh8	721
@@ -56251,7 +56251,7 @@ use_preset_vocabulary: false
 南師	nam5 sur1	566
 南師大	nam5 sur1 tai6	409
 南平	nam5 pheng5	896
-南平地區	nam5 penn5 ti7 khu1	395
+南平地區	nam5 pheng5 ti7 khu1	395
 南平市	nam5 pheng5 tshi6	612
 南康	nam5 khang1	605
 南康市	nam5 khang1 tshi6	537
@@ -57568,7 +57568,7 @@ use_preset_vocabulary: false
 厚片	kau6 phian3	510
 厚生	kau6 senn1	531
 厚生勞動省	kau6 senn1 lau5 tong6 senn2	457
-厚生相	kau6 senn1 sionn3	186
+厚生相	kau6 senn1 siang1	186
 厚生省	kau6 senn1 senn2	446
 厚用	kau6 eng7	282
 厚的	kau6 ti1	1457
@@ -57716,7 +57716,7 @@ use_preset_vocabulary: false
 原子數	nguan5 tsur2 siau3	431
 原子時代	nguan5 tsur2 si5 to7	367
 原子核	nguan5 tsur2 hek4	2574
-原子核反應堆	nguan5 tsur2 hek4 huan2 eng3 tui1	279
+原子核反應堆	nguan5 tsur2 hek4 huan2 eng3 tu1	279
 原子模型	nguan5 tsur2 mo5 heng5	112
 原子武器	nguan5 tsur2 bu2 khi3	385
 原子爐	nguan5 tsur2 lou5	310
@@ -58027,7 +58027,7 @@ use_preset_vocabulary: false
 去年底	khur3 ninn5 toi2	901
 去年度	khur3 ninn5 tou7	392
 去年此時	khur3 ninn5 tshur2 si5	464
-去年雙十一	khur3 ninn5 sang1 tsap8 it4	140
+去年雙十一	khur3 ninn5 sang1 tsap8 tsek8	140
 去幹	khur3 kan3	1068
 去廣告	khur3 kuang2 kau3	150
 去弄	khur3 long6	329
@@ -59589,7 +59589,7 @@ use_preset_vocabulary: false
 口不應心	khau2 put4 eng3 sim1	328
 口不擇言	khau2 put4 toh8 ngan5	513
 口中	khau2 tang1	3767
-口中的	khau2 tong3 tek8	2042
+口中的	khau2 tang1 ti1	2042
 口乾	khau2 kan1	741
 口乾舌燥	khau2 kan1 tsih8 tshau3	571
 口交	khau2 kau1	1036
@@ -60268,7 +60268,7 @@ use_preset_vocabulary: false
 只可在	tsi2 kho2 to6	426
 只可惜	tsi2 kho2 sioh4	1583
 只可意會	tsi2 kho2 i3 hue6	523
-只可意會不可言傳	tsi2 kho2 i3 oi6 put4 kho2 ngan5 thuan5	475
+只可意會不可言傳	tsi2 kho2 i3 hue6 put4 kho2 ngan5 thuan5	475
 只合	tsi2 hah8	461
 只向	tsi2 hiang3	110
 只含	tsi2 ham5	531
@@ -61413,8 +61413,8 @@ use_preset_vocabulary: false
 可移植性	kho2 i5 sek4 senn3	496
 可稱	kho2 tsheng1	248
 可穿	kho2 tsheng7	551
-可穿戴	kho2 tsheng7 tai3	199
-可穿戴設備	kho2 tsheng7 tai3 siat4 pi6	330
+可穿戴	kho2 tshuan1 tai3	199
+可穿戴設備	kho2 tshuan1 tai3 siat4 pi6	330
 可笑	kho2 tshio3	2562
 可笑的	kho2 tshio3 ti1	908
 可笑的是	kho2 tshio3 ti1 si6	581
@@ -62035,7 +62035,7 @@ use_preset_vocabulary: false
 各大報	kak4 tai6 po3	454
 各大媒體	kak4 tai6 bue5 thi2	369
 各大學	kak4 tai6 hak8	223
-各大廠	kak4 tai6 tshiang2	131
+各大廠	kak4 tua7 tshiang2	131
 各大軍區	kak4 tai6 kun1 khu1	431
 各大醫院	kak4 tai6 ui1 inn7	142
 各大銀行	kak4 tai6 ngurn5 hang5	420
@@ -63435,7 +63435,7 @@ use_preset_vocabulary: false
 同盟	tang5 meng5	1425
 同盟國	tang5 meng5 kok4	527
 同盟會	tang5 meng5 hue6	571
-同盟會宣言	tang5 meng5 oi6 suan1 ngan5	179
+同盟會宣言	tang5 meng5 hue6 suan1 ngan5	179
 同盟條約	tang5 meng5 tiau5 ioh4	433
 同盟罷工	tang5 meng5 pa6 kang1	314
 同盟者	tang5 meng5 tsia2	472
@@ -63915,8 +63915,8 @@ use_preset_vocabulary: false
 吐魯番盆地	thou3 lu2 huan1 phun5 ti7	466
 向上	hiang3 tsionn6	7624
 向上地	hiang3 tsionn6 ti7	384
-向上爬	hiang3 tsionn6 pe5	167
-向上遊	hiang3 tsionn6 iu5	103
+向上爬	hiang3 tsionn7 pe5	167
+向上遊	hiang3 tsionn7 iu5	103
 向下	hiang3 e6	5053
 向下兼容	hiang3 e6 kiam1 iong5	520
 向下看	hiang3 e6 thoinn2	140
@@ -64407,7 +64407,7 @@ use_preset_vocabulary: false
 吳牛見月	gou5 gu5 kian3 gueh8	153
 吳玉章	gou5 gek8 tsiang1	482
 吳王	gou5 uang5	714
-吳王夫差	gou5 uang5 hu1 tshe1	104
+吳王夫差	gou5 uang5 hu1 tsha1	104
 吳王闔廬	gou5 uang5 hap8 lou5	341
 吳王闔閭	gou5 uang5 hap8 lur5	453
 吳用	gou5 eng7	557
@@ -64858,7 +64858,7 @@ use_preset_vocabulary: false
 呈現	thiann5 hin7	16116
 呈現出	thiann5 hin7 tshut4	4198
 呈現出來	thiann5 hin7 tshut4 lai5	590
-呈現在	thiann5 hin7 tsai6	772
+呈現在	thiann5 hin7 to6	772
 呈祥	thiann5 siang5	589
 呈給	thiann5 kip4	486
 呈繳本	thiann5 kiau2 pung2	259
@@ -66005,7 +66005,7 @@ use_preset_vocabulary: false
 哀矜勿喜	ai1 keng1 mai3 hi2	357
 哀而不傷	ai1 zur5 put4 sionn1	442
 哀苦	ai1 khou2	386
-哀莫大於心死	ai1 mok8 tua7 ur1 sim1 si2	501
+哀莫大於心死	ai1 mok8 tai6 ur1 sim1 si2	501
 哀號	ai1 ho7	581
 哀號不已	ai1 ho7 put4 inn2	289
 哀訴	ai1 su3	386
@@ -66339,7 +66339,7 @@ use_preset_vocabulary: false
 員山	uan5 suann1	302
 員山鄉	uan5 suann1 hionn1	245
 員工	uan5 kang1	36792
-員工人數	uan5 kang1 zin5 siau3	129
+員工人數	uan5 kang1 nang5 siau3	129
 員工培訓	uan5 kang1 pue5 hun3	166
 員工宿舍	uan5 kang1 suah4 sia3	111
 員工工資	uan5 kang1 kang1 tsur1	378
@@ -66475,7 +66475,7 @@ use_preset_vocabulary: false
 哪來	na2 lai5	1483
 哪個	na2 kai5	46216
 哪個不是	na2 kai5 put4 si6	830
-哪個人	na2 ko6 zin5	612
+哪個人	na2 kai5 nang5	612
 哪個區	na2 kai5 khu1	124
 哪個國家	na2 kai5 kok4 ke1	1318
 哪個地方	na2 kai5 ti7 hng1	768
@@ -70011,7 +70011,7 @@ use_preset_vocabulary: false
 四位	si3 ui7	1675
 四位數	si3 ui7 siau3	519
 四個	si3 kai5	15981
-四個人	si3 ko6 zin5	2268
+四個人	si3 kai5 nang5	2268
 四個堅持	si3 kai5 kian1 thi5	408
 四個字	si3 kai5 zi7	2200
 四個月	si3 kai5 gueh8	1860
@@ -70190,13 +70190,13 @@ use_preset_vocabulary: false
 四巷	si3 hang7	531
 四平	si3 pheng5	870
 四平八穩	si3 pheng5 poih4 un2	536
-四平地區	si3 penn5 ti7 khu1	434
+四平地區	si3 pheng5 ti7 khu1	434
 四平市	si3 pheng5 tshi6	596
 四平調	si3 pheng5 thiau5	405
 四年	si3 ninn5	10378
 四年來	si3 ninn5 lai5	188
 四年制	si3 ninn5 tsi3	523
-四年制的大學	si3 ninn5 tsi3 ti1 tua7 hak8	262
+四年制的大學	si3 ninn5 tsi3 ti1 tai6 hak8	262
 四年前	si3 ninn5 tsoinn5	841
 四年後	si3 ninn5 au6	643
 四年時間	si3 ninn5 si5 kan1	249
@@ -70307,7 +70307,7 @@ use_preset_vocabulary: false
 四正斷	si3 tsiann3 tuan6	347
 四步	si3 pou7	630
 四歲	si3 sue3	862
-四歲時	si3 hue3 si5	468
+四歲時	si3 sue3 si5	468
 四段	si3 tng7	620
 四殺	si3 suah4	111
 四民	si3 min5	461
@@ -70430,7 +70430,7 @@ use_preset_vocabulary: false
 四色筆	si3 sek4 pit4	264
 四荒	si3 huang1	286
 四萬	si3 buan7	792
-四萬一千	si3 buan7 it4 tshoinn1	254
+四萬一千	si3 buan7 tsek8 tshoinn1	254
 四萬七千	si3 buan7 tshit4 tshoinn1	326
 四萬三千	si3 buan7 sann1 tshoinn1	324
 四萬五千	si3 buan7 ngou6 tshoinn1	410
@@ -76178,7 +76178,7 @@ use_preset_vocabulary: false
 報務	po3 bu6	457
 報務員	po3 bu6 uan5	455
 報名	po3 miann5	12649
-報名人數	po3 miann5 zin5 siau3	742
+報名人數	po3 miann5 nang5 siau3	742
 報名入口	po3 miann5 zip8 khau2	147
 報名參加	po3 miann5 tsham1 kia1	1041
 報名單	po3 miann5 tuann1	440
@@ -78435,7 +78435,7 @@ use_preset_vocabulary: false
 多夢	to1 mang7	112
 多大	to1 tua7	9782
 多大了	to1 tua7 liau3	198
-多大程度	to1 tua7 thiann5 tou7	412
+多大程度	to1 tai6 thiann5 tou7	412
 多大點事	to1 tua7 tiam2 sur7	427
 多天	to1 thian1	1027
 多天後	to1 thian1 au6	474
@@ -79318,7 +79318,7 @@ use_preset_vocabulary: false
 大一歲	tai6 it4 sue3	149
 大一統	tai6 it4 thong2	997
 大一統誌	tai6 it4 thong2 tsi3	234
-大一點	tai6 it4 tiam2	1211
+大一點	tai6 tsek8 tiam2	1211
 大丈	tua7 tionn6	3000
 大丈夫	tai6 tsiang6 hu1	779
 大丈夫志在四方	tai6 tsiang6 hu1 tsi3 to6 si3 huang1	263
@@ -79905,8 +79905,8 @@ use_preset_vocabulary: false
 大學畢業	tai6 hak8 pit8 ngiap8	3916
 大學老師	tai6 hak8 lau6 sur1	1283
 大學者	tai6 hak8 tsia2	119
-大學英語	tai6 oh8 eng1 gur2	885
-大學英語四級	tai6 oh8 eng1 gur2 si3 khip4	199
+大學英語	tai6 hak8 eng1 gur2	885
+大學英語四級	tai6 hak8 eng1 gur2 si3 khip4	199
 大學裏	tai6 hak8 li2	3494
 大學課程	tai6 hak8 khue3 thiann5	428
 大學部	tai6 hak8 pou6	472
@@ -80009,7 +80009,6 @@ use_preset_vocabulary: false
 大小便	tai6 siau2 pian6	808
 大小姆	tua7 sio2 m2	30000
 大小姐	tua7 sio2 tsia2	1340
-大小姐	tua7 sio2 tsia2	670
 大小寫	tua7 soi3 sia2	839
 大小年	tua7 soi3 ninn5	145
 大小通喫	tua7 soi3 thong1 tsiah8	477
@@ -80060,7 +80059,7 @@ use_preset_vocabulary: false
 大師們	tai6 sur1 mung5	742
 大師傅	tai6 sur1 hu3	559
 大師兄	tai6 sur1 hiann1	1004
-大師父	tai6 sur1 pe6	411
+大師父	tai6 sai1 pe6	411
 大師級	tai6 sur1 khip4	745
 大師賽	tua7 sur1 sai3	769
 大帳	tai6 tionn3	392
@@ -80584,7 +80583,7 @@ use_preset_vocabulary: false
 大熬小炒	tua7 ngau5 sio2 tsha2	30000
 大熱	tua7 zuah8	1664
 大熱天	tua7 zuah8 thinn1	762
-大熱門	tua7 zuah8 mung5	338
+大熱門	tua7 ziat8 mung5	338
 大燈	tua7 teng1	1591
 大營	tua7 iann5	266
 大爆冷門	tai6 pau6 nenn2 mung5	401
@@ -81064,7 +81063,7 @@ use_preset_vocabulary: false
 大西洋中脊	tai6 sai1 ionn5 tong1 tsit4	286
 大西洋國	tai6 sai1 ionn5 kok4	217
 大西洋城	tai6 sai1 ionn5 siann5	458
-大西洋洋中脊	tai6 sai1 ionn5 ionn5 tong1 tsit4	177
+大西洋洋中脊	tai6 sai1 ionn5 ionn5 tang1 tsit4	177
 大要	tai6 iau3	509
 大規模	tai6 kui1 mo5	7087
 大規模殺傷性武器	tai6 kui1 mo5 suah4 sionn1 senn3 bu2 khi3	528
@@ -81354,7 +81353,7 @@ use_preset_vocabulary: false
 大難不死	tai6 lan7 put4 si2	603
 大難不死必有後福	tai6 lan7 put4 si2 pit4 u6 au6 hok4	430
 大難臨頭	tai6 lan7 lim5 thau5	532
-大難題	tai6 lan7 toi5	202
+大難題	tai6 lan5 toi5	202
 大雨	tua7 hou6	1928
 大雨傾盆	tua7 hou6 khuang1 phun5	519
 大雨如注	tua7 hou6 zu5 tsu3	415
@@ -82251,7 +82250,7 @@ use_preset_vocabulary: false
 太冷	thai3 nenn2	844
 太冷了	thai3 nenn2 liau3	238
 太刀	thai3 to1	399
-太划算了	thai3 hua1 suan3 liau3	124
+太划算了	thai3 hua1 sng3 liau3	124
 太初	thai3 tsho1	533
 太初元將	thai3 tsho1 nguan5 tsiang1	3000
 太初曆	thai3 tsho1 leh8	390
@@ -82381,7 +82380,7 @@ use_preset_vocabulary: false
 太師椅	thai3 sur1 inn2	521
 太常	thai3 siang5	564
 太常寺	thai3 sionn5 zi7	3000
-太常見了	thai3 siang5 kian3 liau3	245
+太常見了	thai3 sionn5 kian3 liau3	245
 太平	thai3 pheng5	3000
 太平人壽	thai3 pheng5 nang5 siu7	142
 太平公主	thai3 pheng5 kong1 tsu2	420
@@ -82676,8 +82675,8 @@ use_preset_vocabulary: false
 太醫院	thai3 ui1 inn7	526
 太重	thai3 tang6	1515
 太重了	thai3 tang6 liau3	545
-太重要	thai3 tang6 iau3	236
-太重要了	thai3 tang6 iau3 liau3	1241
+太重要	thai3 tong6 iau3	236
+太重要了	thai3 tong6 iau3 liau3	1241
 太鋼	thai3 kng3	734
 太長	thai3 tng5	2139
 太長了	thai3 tng5 liau3	975
@@ -83324,7 +83323,7 @@ use_preset_vocabulary: false
 奇黑無比	khi5 hek4 bo5 pi2	234
 奇點	khi5 tiam2	1647
 奈何	nai6 ho5	2761
-奈何不了	nai6 ho5 put4 liau3	160
+奈何不了	nai6 ho5 put4 liau2	160
 奈何橋	nai6 ho5 kio5	388
 奈及利亞	nai6 kip8 li6 a1	351
 奈向	nai6 hiang3	392
@@ -83916,7 +83915,7 @@ use_preset_vocabulary: false
 女二	nng2 zi6	573
 女人	nng2 zin5	33977
 女人來自金星	nng2 zin5 lai5 tsur6 kim1 tshenn1	463
-女人們	nng2 zin5 mung5	443
+女人們	nng2 nang5 mung5	443
 女人味	nng2 zin5 bi7	1041
 女人家	nng2 zin5 ke1	505
 女人心	nng2 zin5 sim1	409
@@ -84592,7 +84591,7 @@ use_preset_vocabulary: false
 好夥伴	ho2 hue2 phuann6	198
 好大	ho2 tua7	2270
 好大喜功	haunn3 tai6 hi2 kong1	513
-好大學	ho2 tua7 hak8	927
+好大學	ho2 tai6 hak8	927
 好天兒	ho2 thian1 zi5	326
 好天氣	ho2 thian1 khi3	629
 好奇	haunn3 khi5	6451
@@ -84639,7 +84638,6 @@ use_preset_vocabulary: false
 好學	haunn3 hak8	1230
 好學不倦	haunn3 hak8 put4 kuan6	410
 好學生	ho2 hak8 seng1	1081
-好學生	ho2 hak8 seng1	540
 好學近乎知	haunn3 hak8 kurn6 hu1 tsai1	286
 好官	ho2 kuann1	530
 好客	haunn3 kheh4	749
@@ -84699,7 +84697,7 @@ use_preset_vocabulary: false
 好心	ho2 sim1	1721
 好心人	ho2 sim1 nang5	1086
 好心好意	ho2 sim1 ho2 i3	476
-好心情	ho2 sim1 tsheng5	1064
+好心情	ho2 sim1 tsiann5	1064
 好心有好報	ho2 sim1 u6 ho2 po3	424
 好心沒好報	ho2 sim1 mok8 ho2 po3	454
 好心疼	ho2 sim1 thiann3	145
@@ -84711,7 +84709,7 @@ use_preset_vocabulary: false
 好急	ho2 kip4	513
 好怪	ho2 kuai3	582
 好惡	haunn3 u3	594
-好惡心	haunn3 u3 sim1	140
+好惡心	haunn3 ak4 sim1	140
 好想	ho2 sionn6	2502
 好想你	ho2 sionn6 lur2	884
 好惹	ho2 zia2	602
@@ -89068,7 +89066,7 @@ use_preset_vocabulary: false
 定日縣	tiann7 zit8 kuinn7	461
 定是	tiann7 si6	657
 定時	tiann7 si5	2726
-定時任務	tiann7 si5 zim7 bu6	129
+定時任務	tiann7 si5 zim6 bu6	129
 定時信管	tiann7 si5 sin3 kuan2	138
 定時器	tiann7 si5 khi3	851
 定時定量	tiann7 si5 tiann7 liang6	176
@@ -92347,8 +92345,8 @@ use_preset_vocabulary: false
 專門	tsuan1 mung5	29485
 專門人員	tsuan1 mung5 zin5 uan5	518
 專門人才	tsuan1 mung5 zin5 tshai5	610
-專門人民檢察院	tsuan1 mung5 zin5 min5 kiam2 tshat4 inn7	315
-專門人民法院	tsuan1 mung5 zin5 min5 huap4 inn7	343
+專門人民檢察院	tsuan1 mung5 nang5 min5 kiam2 tshat4 inn7	315
+專門人民法院	tsuan1 mung5 nang5 min5 huap4 inn7	343
 專門列車	tsuan1 mung5 liat8 tshia1	128
 專門化	tsuan1 mung5 hue3	515
 專門學校	tsuan1 mung5 hak8 hau6	252
@@ -93160,7 +93158,7 @@ use_preset_vocabulary: false
 小凱	siau2 khai2	177
 小刀	siau2 to1	1114
 小刀會	siau2 to1 hue6	475
-小刀會起義	siau2 to1 oi6 khi2 ngi6	357
+小刀會起義	siau2 to1 hue6 khi2 ngi6	357
 小分子	siau2 hun1 tsur2	956
 小分隊	siau2 hun1 tui7	830
 小划子	siau2 hua1 tsur2	326
@@ -93408,7 +93406,7 @@ use_preset_vocabulary: false
 小學生	siau2 hak8 seng1	4731
 小學畢業	siau2 hak8 pit8 ngiap8	729
 小學老師	siau2 hak8 lau6 sur1	664
-小學英語	siau2 oh8 eng1 gur2	115
+小學英語	siau2 hak8 eng1 gur2	115
 小學語文	siau2 hak8 gur2 bun5	379
 小學課本	siau2 hak8 khue3 pung2	151
 小學階段	siau2 hak8 kai1 tng7	451
@@ -93848,9 +93846,9 @@ use_preset_vocabulary: false
 小瓶酒	siau2 pan5 tsiu2	329
 小甜甜	siau2 tiam5 tiam5	748
 小生	sio2 seng1	1136
-小生命	sio2 seng1 miann7	142
+小生命	sio2 senn1 miann7	142
 小生意	sio2 seng1 i3	748
-小生產	sio2 seng1 suann2	490
+小生產	sio2 senn1 suann2	490
 小生產者	sio2 seng1 suann2 tsia2	409
 小產	siau2 suann2	513
 小產權房	siau2 suann2 khuan5 pang5	410
@@ -93905,10 +93903,10 @@ use_preset_vocabulary: false
 小祕密	siau2 pi3 mit8	635
 小票	siau2 phio3	720
 小禮	siau2 li2	24
-小禮品	siau2 li2 pin2	230
+小禮品	siau2 loi2 pin2	230
 小禮堂	siau2 li2 tng5	493
 小禮拜	siau2 li2 pai3	404
-小禮物	siau2 li2 mueh8	756
+小禮物	siau2 loi2 mueh8	756
 小秀才	siau2 siu3 tsai5	386
 小秋	siau2 tshiu1	571
 小秋收	siau2 tshiu1 siu1	288
@@ -94141,7 +94139,7 @@ use_preset_vocabulary: false
 小語	siau2 gur2	401
 小語種	siau2 gur2 tseng2	2015
 小說	siau2 sueh4	32986
-小說中的	siau2 sueh4 tong3 ti1	553
+小說中的	siau2 sueh4 tong3 tek8	553
 小說人物	siau2 sueh4 zin5 mueh8	106
 小說作家	siau2 sueh4 tsak4 ke1	114
 小說創作	siau2 sueh4 tshang3 tsak4	184
@@ -95244,7 +95242,7 @@ use_preset_vocabulary: false
 就由	tsu6 iu5	658
 就留下	tsu6 lau5 hia6	137
 就當	tsu6 tng3	3382
-就當作	tsu6 tng3 tsak4	580
+就當作	tsu6 tng3 tso3	580
 就疼	tsu6 thiann3	184
 就發現	tsu6 huat4 hin7	1823
 就發生	tsu6 huat4 senn1	217
@@ -95525,7 +95523,7 @@ use_preset_vocabulary: false
 尼克洛	ni5 khiok4 lok8	264
 尼克爾	ni5 khiok4 zur2	111
 尼克隊	ni5 khiok4 tui7	298
-尼加拉瀑布	ni5 kia1 la1 phak8 pou3	375
+尼加拉瀑布	ni5 kia1 la1 phak8 pu3	375
 尼加拉瓜	ni5 kia1 la1 kue1	563
 尼勒克	ni5 lek8 khiok4	531
 尼勒克縣	ni5 lek8 khiok4 kuinn7	503
@@ -95743,7 +95741,7 @@ use_preset_vocabulary: false
 居不求安	kur1 put4 khiu5 an1	153
 居世界	kur1 si3 kai3	776
 居中	kur1 tang1	1054
-居中的	kur1 tong3 tek8	135
+居中的	kur1 tang1 ti1	135
 居人	kur1 nang5	494
 居位	kur1 ui7	384
 居住	kur1 tsu6	4622
@@ -100096,7 +100094,7 @@ use_preset_vocabulary: false
 平易近人	pheng5 koi7 kurn6 nang5	778
 平昔	pheng5 tsa2	381
 平時	pheng5 si5	42042
-平時不燒香	pheng5 si5 put4 sio1 hionn1	333
+平時不燒香	pheng5 si5 put4 sio1 hiang1	333
 平時喜歡	pheng5 si5 hi2 huann1	343
 平時成績	pheng5 si5 seng5 tseh4	311
 平時要	pheng5 si5 iau3	268
@@ -100405,7 +100403,7 @@ use_preset_vocabulary: false
 年少	ninn5 siau3	1785
 年少得志	ninn5 siau3 tit4 tsi3	375
 年少時	ninn5 siau3 si5	940
-年少有爲	ninn5 siau3 u6 ui5	138
+年少有爲	ninn5 tsio2 u6 ui5	138
 年少氣盛	ninn5 siau3 khi3 seng6	45
 年少無知	ninn5 siau3 bo5 ti1	556
 年少輕狂	ninn5 siau3 khin1 khuang5	428
@@ -103207,7 +103205,7 @@ use_preset_vocabulary: false
 弧度	hu5 tou7	1481
 弧形	hu5 heng5	853
 弧線	hu5 suann3	1003
-弧線長	hu5 suann3 tshiang5	202
+弧線長	hu5 suann3 tsiang2	202
 弧菌	hu5 khun2	544
 弧長	hu5 tshiang5	469
 弧長參數	hu5 tshiang5 tsham1 siau3	208
@@ -104759,7 +104757,7 @@ use_preset_vocabulary: false
 很多問題	hurn2 to1 mung7 toi5	2711
 很多困難	hurn2 to1 khun3 lan5	210
 很多地方	hurn2 to1 ti7 hng1	3708
-很多大	hurn2 to1 tua7	323
+很多大	hurn2 to1 tai6	323
 很多天	hurn2 to1 thian1	234
 很多字	hurn2 to1 zi7	186
 很多學生	hurn2 to1 hak8 seng1	1582
@@ -104816,7 +104814,7 @@ use_preset_vocabulary: false
 很專業	hurn2 tsuan1 ngiap8	1172
 很對	hurn2 tui3	903
 很小	hurn2 soi3	10402
-很小心	hurn2 soi3 sim1	185
+很小心	hurn2 siau2 sim1	185
 很少	hurn2 tsio2	27897
 很少人	hurn2 tsio2 nang5	864
 很少去	hurn2 tsio2 khur3	269
@@ -104916,7 +104914,7 @@ use_preset_vocabulary: false
 很暗	hurn2 am3	557
 很會	hurn2 hue6	1044
 很有	hurn2 u6	11272
-很有個性	hurn2 u6 kai5 senn3	196
+很有個性	hurn2 u6 ko6 senn3	196
 很有利	hurn2 u6 li6	114
 很有前途	hurn2 u6 tsoinn5 thu5	239
 很有可能	hurn2 u6 kho2 leng5	8464
@@ -104994,7 +104992,7 @@ use_preset_vocabulary: false
 很用力	hurn2 eng7 lat8	190
 很疼	hurn2 thiann3	900
 很痛	hurn2 thiann3	972
-很痛苦	hurn2 thiann3 khou2	2521
+很痛苦	hurn2 thong3 khou2	2521
 很瘦	hurn2 san2	745
 很癢	hurn2 tsionn6	122
 很發達	hurn2 huat4 tat8	435
@@ -105109,8 +105107,8 @@ use_preset_vocabulary: false
 很酸	hurn2 sng1	191
 很醜	hurn2 tshiu2	882
 很重	hurn2 tang6	2529
-很重要	hurn2 tang6 iau3	26065
-很重視	hurn2 tang6 si6	922
+很重要	hurn2 tong6 iau3	26065
+很重視	hurn2 tong6 si6	922
 很長	hurn2 tng5	5132
 很長時間	hurn2 tshiang5 si5 kan1	2468
 很開	hurn2 khai1	130
@@ -105982,8 +105980,8 @@ use_preset_vocabulary: false
 從中	tshong5 tang1	5947
 從中作梗	tshong5 tong1 tsak4 kenn2	494
 從中取利	tshong5 tong1 tshu2 li6	366
-從中受益	tshong5 tong1 siu6 iah4	141
-從中獲利	tshong5 tong1 uak8 li6	178
+從中受益	tshong5 tang1 siu6 iah4	141
+從中獲利	tshong5 tang1 uak8 li6	178
 從主觀	tshong5 tsu2 kuan1	110
 從之	tshong5 tsur1	279
 從事	tshong5 sur7	23171
@@ -108447,7 +108445,7 @@ use_preset_vocabulary: false
 怎麼設置	tsa3 moh4 siat4 ti3	208
 怎麼說	tso3 moh4 sueh4	4591
 怎麼說呢	tso3 moh4 sueh4 ni5	4718
-怎麼說話	tso3 moh4 sueh4 ue7	135
+怎麼說話	tsa3 moh4 sueh4 ue7	135
 怎麼調	tsa3 moh4 thiau5	332
 怎麼講	tsa3 moh4 kang2	703
 怎麼變	tsa3 moh4 pian3	388
@@ -109115,7 +109113,7 @@ use_preset_vocabulary: false
 怯懦	khiak4 no3	721
 怯生	khiak4 senn1	410
 怯生生	khiak4 senn1 senn1	561
-怯生生地	khiak4 senn1 tshenn1 ti7	498
+怯生生地	khiak4 senn1 senn1 ti7	498
 怯生生的	khiak4 senn1 senn1 ti1	516
 怯疑	khiak4 gi5	135
 怯症	khiak4 tseng3	215
@@ -110818,7 +110816,7 @@ use_preset_vocabulary: false
 意下	i3 e6	528
 意下如何	i3 e6 zu5 ho5	513
 意中	i3 tang1	733
-意中事	i3 tong1 sur7	281
+意中事	i3 tang1 sur7	281
 意中人	i3 tong1 nang5	586
 意亂情迷	i3 luan6 tsheng5 mi5	594
 意佔	i3 tsiam3	306
@@ -111258,7 +111256,7 @@ use_preset_vocabulary: false
 愛荷華州	ainn3 ho5 hua5 tsiu1	470
 愛莉絲	ainn3 li6 si1	488
 愛莫利維爾	ainn3 mok8 li6 zui5 zur2	171
-愛莫大於心死	ainn3 mok8 tua7 ur1 sim1 si2	216
+愛莫大於心死	ainn3 mok8 tai6 ur1 sim1 si2	216
 愛莫能助	ainn3 mok8 leng5 tso6	542
 愛華	ainn3 hua5	764
 愛裏	ainn3 li2	597
@@ -113854,7 +113852,7 @@ use_preset_vocabulary: false
 我怎麼會	ua2 tso3 moh4 oi6	310
 我怎麼看	ua2 tso3 moh4 thoinn2	151
 我怎麼能	ua2 tso3 moh4 leng5	315
-我怎麼辦	ua2 tso3 moh4 phoinn7	166
+我怎麼辦	ua2 tsa3 moh4 phoinn7	166
 我怕	ua2 phann3	2318
 我怕你	ua2 phann3 lur2	205
 我思	ua2 sur1	132
@@ -114223,7 +114221,7 @@ use_preset_vocabulary: false
 我的看法	ua2 ti1 thoinn2 huap4	2461
 我的眼淚	ua2 ti1 ngan2 lui6	303
 我的眼睛	ua2 ti1 ngan2 tseng1	678
-我的確	ua2 ti1 khak4	523
+我的確	ua2 tek8 khak4	523
 我的祖國	ua2 ti1 tsou2 kok4	183
 我的童年	ua2 ti1 thong5 ninn5	248
 我的簡歷	ua2 ti1 kan2 leh8	367
@@ -115323,7 +115321,7 @@ use_preset_vocabulary: false
 所以現在	so2 inn2 hin7 tsai6	3252
 所以能	so2 inn2 leng5	817
 所以說	so2 inn2 sueh4	15023
-所以還是	so2 inn2 huan5 si6	2282
+所以還是	so2 inn2 huann1 si6	2282
 所佈之	so2 pu3 tsur1	266
 所佈的	so2 pu3 ti1	376
 所佔	so2 tsiam3	1536
@@ -115848,7 +115846,7 @@ use_preset_vocabulary: false
 手機遊戲	tshiu2 ki1 iu5 hi3	1391
 手機鈴聲	tshiu2 ki1 leng1 siann1	927
 手機銀行	tshiu2 ki1 ngurn5 hang5	624
-手機關機	tshiu2 ki1 kuan1 ki1	133
+手機關機	tshiu2 ki1 kuenn1 ki1	133
 手機電池	tshiu2 ki1 tian6 ti5	784
 手機電視	tshiu2 ki1 tian6 si6	919
 手機響了	tshiu2 ki1 hiang2 liau3	151
@@ -116485,7 +116483,7 @@ use_preset_vocabulary: false
 打屁股	phah4 phui3 kou2	546
 打岔	phah4 tsha1	529
 打工	phah4 kang1	7837
-打工人	phah4 kang1 nang5	2884
+打工人	phah4 kang1 zin5	2884
 打工仔	phah4 kang1 kiann2	796
 打工妹	phah4 kang1 mue6	713
 打工崽	phah4 kang1 tsai2	374
@@ -117044,7 +117042,7 @@ use_preset_vocabulary: false
 托足無門	thoh4 tsok4 bo5 mung5	191
 托辣斯	thoh4 lah8 sur1	326
 托辣斯法	thoh4 lah8 sur1 huap4	124
-托運行李	thoh4 un7 kiann5 li2	528
+托運行李	thoh4 un7 heng5 li2	528
 托里	thoh4 li2	576
 托里拆利	thoh4 li2 thiah4 li6	365
 托鉢人	thoh4 puah4 nang5	107
@@ -126612,7 +126610,7 @@ use_preset_vocabulary: false
 撥快	phuah4 khuai3	410
 撥打	phuah4 ta2	2423
 撥打了	phuah4 ta2 liau3	153
-撥打電話	phuah4 phah4 tian6 ue7	154
+撥打電話	phuah4 ta2 tian6 ue7	154
 撥接	phuah4 tsih4	440
 撥款	phuah4 khuan2	1108
 撥正	phuah4 tsiann3	413
@@ -126703,7 +126701,7 @@ use_preset_vocabulary: false
 撫順市	bu2 sun6 tshi6	626
 撫順縣	bu2 sun6 kuinn7	568
 撫養	bu2 iang2	1216
-撫養成人	bu2 iang2 seng5 nang5	507
+撫養成人	bu2 iang2 seng5 zin5	507
 撫養權	bu2 iang2 khuan5	564
 撫養費	bu2 iang2 hui3	607
 撬上	kiau6 tsionn7	251
@@ -127567,10 +127565,10 @@ use_preset_vocabulary: false
 擴增	khuang3 tseng1	739
 擴增到	khuang3 tseng1 kau3	369
 擴大	khuang3 tai6	8589
-擴大了	khuang3 tua7 liau3	1070
+擴大了	khuang3 tai6 liau3	1070
 擴大內需	khuang3 tai6 lai6 su1	805
 擴大再生產	khuang3 tai6 tsai3 senn1 suann2	510
-擴大到	khuang3 tua7 kau3	685
+擴大到	khuang3 tai6 kau3	685
 擴大化	khuang3 tai6 hue3	560
 擴大器	khuang3 tai6 khi3	387
 擴大招生	khuang3 tua7 tsio1 senn1	481
@@ -131651,8 +131649,8 @@ use_preset_vocabulary: false
 文末	bun5 buah8	2501
 文本	bun5 pung2	10795
 文本信息	bun5 pung2 sin3 sek4	104
-文本分析	bun5 pung2 hun7 sek4	114
-文本分類	bun5 pung2 hun7 lui7	215
+文本分析	bun5 pung2 hun1 sek4	114
+文本分類	bun5 pung2 hun1 lui7	215
 文本文件	bun5 pung2 bun5 kiann6	785
 文本框	bun5 pung2 khuang1	901
 文本編輯	bun5 pung2 phian1 tship4	127
@@ -132293,13 +132291,13 @@ use_preset_vocabulary: false
 新人房	sin1 nang5 pang5	30000
 新人新事	sin1 nang5 sin1 sur7	432
 新人爹	sin1 nang5 tia1	30000
-新人物	sin1 nang5 mueh8	509
+新人物	sin1 zin5 mueh8	509
 新人獎	sin1 nang5 tsiang3	222
 新人生觀	sin1 nang5 senn1 kuan1	324
 新人類	sin1 nang5 lui7	413
 新仇舊恨	sin1 tshiu5 ku7 hurn6	501
 新任	sin1 zim7	1071
-新任務	sin1 zim7 bu6	606
+新任務	sin1 zim6 bu6	606
 新低	sin1 ti1	1013
 新余	sin1 ur5	684
 新余市	sin1 ur5 tshi6	603
@@ -132730,11 +132728,11 @@ use_preset_vocabulary: false
 新生力量	sin1 senn1 lat8 liang6	554
 新生北路	sin1 seng1 pak4 lou7	210
 新生南路	sin1 seng1 nam5 lou7	316
-新生命	sin1 seng1 miann7	601
+新生命	sin1 senn1 miann7	601
 新生地	sin1 senn1 ti7	358
 新生報	sin1 seng1 po3	392
-新生活	sin1 seng1 uah8	704
-新生活運動	sin1 seng1 uah8 un7 tong6	419
+新生活	sin1 senn1 uah8	704
+新生活運動	sin1 senn1 uah8 un7 tong6	419
 新生界	sin1 senn1 kai3	395
 新生訓練	sin1 seng1 hun3 lian7	374
 新生路	sin1 seng1 lou7	451
@@ -134692,7 +134690,7 @@ use_preset_vocabulary: false
 明報	meng5 po3	578
 明大	meng5 tai6	514
 明天	meng5 thian1	58948
-明天上午	meng5 thinn1 tsionn7 ngou2	107
+明天上午	meng5 thian1 tsionn6 ngou2	107
 明天再	meng5 thian1 tsai3	533
 明天去	meng5 thian1 khur3	249
 明天啓	meng5 thian1 khi2	437
@@ -135035,7 +135033,7 @@ use_preset_vocabulary: false
 易怒	koi7 no7	588
 易患	koi7 huam6	788
 易感	koi7 kam2	207
-易感人羣	koi7 kam2 nang5 khun5	109
+易感人羣	koi7 kam2 zin5 khun5	109
 易懂	koi7 tong2	994
 易手	ek8 tshiu2	523
 易拉寶	koi7 la1 po2	114
@@ -136103,7 +136101,7 @@ use_preset_vocabulary: false
 時間過去	si5 kan1 kue3 khur3	176
 時間長	si5 kan1 tng5	2167
 時間長了	si5 kan1 tng5 liau3	2597
-時間長度	si5 kan1 tng5 tou7	343
+時間長度	si5 kan1 tshiang5 tou7	343
 時間長達	si5 kan1 tng5 tat8	164
 時間間隔	si5 kan1 koinn3 keh4	718
 時間關係	si5 kan1 kuan1 hi6	188
@@ -136208,7 +136206,7 @@ use_preset_vocabulary: false
 晚一年	mung2 tsek8 ninn5	101
 晚一點	mung2 tsek8 tiam2	365
 晚上	mung2 tsionn7	44772
-晚上下班	mung2 tsionn6 e6 pan1	263
+晚上下班	mung2 tsionn7 hia6 pan1	263
 晚上去	mung2 tsionn7 khur3	401
 晚上可以	mung2 tsionn7 kho2 inn2	145
 晚上回來	mung2 tsionn7 hue5 lai5	238
@@ -137721,8 +137719,8 @@ use_preset_vocabulary: false
 更大	keng3 tua7	23982
 更大了	keng3 tua7 liau3	771
 更大的	keng3 tua7 ti1	2932
-更大程度	keng3 tua7 thiann5 tou7	164
-更大程度上	keng3 tua7 thiann5 tou7 tsionn7	160
+更大程度	keng3 tai6 thiann5 tou7	164
+更大程度上	keng3 tai6 thiann5 tou7 tsionn7	160
 更大範圍	keng3 tai6 huam6 ui5	559
 更大膽	keng3 tua7 tann2	130
 更夫	kenn1 hu1	477
@@ -137992,7 +137990,7 @@ use_preset_vocabulary: false
 更重視	keng3 tong6 si6	557
 更鐘	keng3 tseng1	288
 更長	keng3 tng5	1548
-更長久	keng3 tng5 ku2	256
+更長久	keng3 tshiang5 ku2	256
 更長時間	keng3 tshiang5 si5 kan1	437
 更開心	keng3 khai1 sim1	325
 更開闊	keng3 khai1 khuah4	178
@@ -138283,7 +138281,7 @@ use_preset_vocabulary: false
 曾厝	tsan1 tshu3	3000
 曾參	tsan1 siam1	492
 曾參殺人	tsan1 siam1 suah4 nang5	329
-曾參與	tsan1 siam1 ur2	196
+曾參與	tsan1 tsham1 ur2	196
 曾向	tseng5 hiang3	831
 曾和	tseng5 hua5	298
 曾因	tseng5 in1	789
@@ -138346,7 +138344,7 @@ use_preset_vocabulary: false
 曾經有	tseng5 keng1 u6	1164
 曾經有人	tseng5 keng1 u6 nang5	245
 曾經滄海	tseng5 keng1 tshang1 hai2	581
-曾經滄海難爲水	tseng5 keng1 tshang1 hai2 lan7 ui5 tsui2	538
+曾經滄海難爲水	tseng5 keng1 tshang1 hai2 lan5 ui5 tsui2	538
 曾經的	tseng5 keng1 ti1	1138
 曾經說過	tseng5 keng1 sueh4 kue3	1749
 曾經輝煌	tseng5 keng1 hui1 huang5	130
@@ -138602,7 +138600,7 @@ use_preset_vocabulary: false
 最大的	tsue3 tua7 ti1	9683
 最大的努力	tsue3 tua7 ti1 no3 lat8	122
 最大程度	tsue3 tua7 thiann5 tou7	2115
-最大範圍	tsue3 tai6 huam6 ui5	500
+最大範圍	tsue3 tua7 huam6 ui5	500
 最大股東	tsue3 tua7 kou2 tang1	163
 最大能力	tsue3 tua7 leng5 lat8	488
 最大規模	tsue3 tai6 kui1 mo5	784
@@ -139113,8 +139111,8 @@ use_preset_vocabulary: false
 最黑	tsue3 hek4	102
 會一點	oi6 tsek8 tiam2	200
 會上	hue6 tsionn7	2376
-會上來	hue6 tsionn7 lai5	486
-會上去	hue6 tsionn7 khur3	478
+會上來	hue6 tsionn6 lai5	486
+會上去	hue6 tsionn6 khur3	478
 會上簽署	hue6 tsionn7 tshiam1 su2	299
 會上簽訂	hue6 tsionn7 tshiam1 teng3	339
 會上說	hue6 tsionn7 sueh4	178
@@ -139491,7 +139489,7 @@ use_preset_vocabulary: false
 會錯意	oi6 tsho3 i3	498
 會長	hue6 tsiang2	2767
 會長團	hue6 tsiang2 thuan5	301
-會長期	hue6 tsiang2 khi5	108
+會長期	hue6 tshiang5 khi5	108
 會門	oi6 mung5	477
 會關	oi6 kuan1	485
 會附	oi6 hu3	475
@@ -139761,8 +139759,8 @@ use_preset_vocabulary: false
 有一輛	u6 tsek8 liang2	249
 有一道	u6 tsek8 tau6	425
 有一部	u6 tsek8 pou6	520
-有一間	u6 tsek8 kan1	115
-有一陣	u6 tsek8 tin7	185
+有一間	u6 tsek8 koinn1	115
+有一陣	u6 tsek8 tsun7	185
 有一隻	u6 tsek8 tsiah4	945
 有一集	u6 tsek8 tsip8	438
 有一雙	u6 tsek8 sang1	317
@@ -139836,7 +139834,7 @@ use_preset_vocabulary: false
 有人嗎	u6 nang5 ma2	107
 有人在想你	u6 nang5 to6 sionn6 lur2	348
 有人性	u6 nang5 senn3	118
-有人情	u6 nang5 tsheng5	468
+有人情	u6 nang5 tsiann5	468
 有人想你	u6 nang5 sionn6 lur2	364
 有人把	u6 nang5 pa2	852
 有人會	u6 nang5 oi6	3388
@@ -139910,12 +139908,12 @@ use_preset_vocabulary: false
 有信心	u6 sin3 sim1	2397
 有倆	u6 liang2	367
 有個	u6 kai5	57088
-有個人	u6 kai5 nang5	1897
-有個別	u6 kai5 piat8	608
+有個人	u6 ko6 zin5	1897
+有個別	u6 ko6 piat8	608
 有個好歹	u6 kai5 ho2 tai2	400
 有個屁用	u6 kai5 phui3 eng7	506
 有個度	u6 kai5 tou7	135
-有個性	u6 kai5 senn3	873
+有個性	u6 ko6 senn3	873
 有個數兒	u6 kai5 siau3 zi5	143
 有個朋友	u6 kai5 pheng5 iu2	733
 有借有還再借不難	u6 tsioh4 u6 hoinn5 tsai3 tsioh4 put4 lan5	209
@@ -139998,7 +139996,7 @@ use_preset_vocabulary: false
 有到	u6 kau3	677
 有到過	u6 kau3 kue3	521
 有刺	u6 tshi3	569
-有刺激性	u6 tshi3 kek4 senn3	114
+有刺激性	u6 tshng3 kek4 senn3	114
 有則改之	u6 tsek4 koi2 tsur1	455
 有前途	u6 tsoinn5 thu5	1352
 有前途的	u6 tsoinn5 thu5 ti1	355
@@ -140135,7 +140133,7 @@ use_preset_vocabulary: false
 有多處	u6 to1 tshu3	130
 有多遠	u6 to1 hng6	959
 有多重	u6 to1 teng5	330
-有多重要	u6 to1 teng5 iau3	1082
+有多重要	u6 to1 tong6 iau3	1082
 有多長	u6 to1 tng5	752
 有多難	u6 to1 lan5	2023
 有多高	u6 to1 kau1	1897
@@ -140396,7 +140394,7 @@ use_preset_vocabulary: false
 有所區別	u6 so2 khu1 piat8	637
 有所取捨	u6 so2 tshu2 sia2	165
 有所增加	u6 so2 tseng1 kia1	366
-有所好轉	u6 so2 haunn3 tsuan2	295
+有所好轉	u6 so2 ho2 tsuan2	295
 有所建樹	u6 so2 kian6 su6	223
 有所得	u6 so2 tit4	149
 有所思	u6 so2 sur1	654
@@ -141038,7 +141036,7 @@ use_preset_vocabulary: false
 有輛	u6 liang2	118
 有輸有贏	u6 su1 u6 iann5	443
 有辦	u6 pian3	10000
-有辦法	u6 pian3 huap4	1288
+有辦法	u6 phoinn7 huap4	1288
 有追求	u6 tui1 khiu5	726
 有這些	u6 tse2 se1	1090
 有這個	u6 tse2 kai5	3552
@@ -141129,7 +141127,7 @@ use_preset_vocabulary: false
 有關政策	u6 kuan1 tseng3 tsheh4	798
 有關文件	u6 kuan1 bun5 kiann6	764
 有關方面	u6 kuan1 huang1 min7	1170
-有關於	u6 kuan1 ur1	1348
+有關於	u6 kuan1 i1	1348
 有關法律	u6 kuan1 huap4 lut8	1323
 有關聯	u6 kuan1 lian5	762
 有關規定	u6 kuan1 kui1 tiann7	4252
@@ -143569,7 +143567,7 @@ use_preset_vocabulary: false
 東南工專	tang1 nam5 kang1 tsuan1	226
 東南工業	tang1 nam5 kang1 ngiap8	345
 東南方	tang1 nam5 hng1	541
-東南方向	tang1 nam5 hng1 hiang3	103
+東南方向	tang1 nam5 huang1 hiang3	103
 東南歐	tang1 nam5 au1	266
 東南沿海	tang1 nam5 ian5 hai2	598
 東南西北	tang1 nam5 sai1 pak4	740
@@ -144715,7 +144713,7 @@ use_preset_vocabulary: false
 某企業	mong2 ki6 ngiap8	237
 某位	mong2 ui7	2647
 某個	mong2 kai5	28772
-某個人	mong2 ko6 zin5	1643
+某個人	mong2 kai5 nang5	1643
 某個方面	mong2 kai5 huang1 min7	147
 某個角落	mong2 kai5 kak4 loh8	243
 某公司	mong2 kong1 si1	835
@@ -145593,7 +145591,7 @@ use_preset_vocabulary: false
 核電廠	hek4 tian6 tshiang2	538
 核電磁脈衝	hek4 tian6 tshur5 meh8 tshong1	338
 核電站	hek4 tian6 tsam6	912
-核電荷數	hek4 tian6 ho5 siau3	379
+核電荷數	hek4 tian6 o6 siau3	379
 核顯	hek4 hian2	575
 核飛彈	hek4 pue1 than5	186
 核體	hek4 thi2	371
@@ -147740,7 +147738,7 @@ use_preset_vocabulary: false
 槍打出頭鳥	tshionn1 phah4 tshut4 thau5 tsiau2	465
 槍托	tshionn1 thoh4	557
 槍把	tshionn1 penn3	485
-槍把兒	tshionn1 penn3 zi5	151
+槍把兒	tshionn1 pa2 zi5	151
 槍擊	tshionn1 khek4	928
 槍擊案	tshionn1 khek4 uann3	761
 槍擊要犯	tshionn1 khek4 iau3 huam6	255
@@ -150158,7 +150156,7 @@ use_preset_vocabulary: false
 正南方	tsiann3 nam5 hng1	464
 正反	tsiann3 huan2	1113
 正反兩方	tsiann3 huan2 nonn6 huang1	478
-正反兩方面	tsiann3 huan2 liang2 huang1 min7	450
+正反兩方面	tsiann3 huan2 nonn6 huang1 min7	450
 正反兩面	tsiann3 huan2 liang2 min7	530
 正反合	tsiann3 huan2 hah8	468
 正反器	tsiann3 huan2 khi3	274
@@ -150425,7 +150423,7 @@ use_preset_vocabulary: false
 正直無私	tsiann3 tit8 bo5 sur1	416
 正相	tsiann3 siang3	3000
 正相反	tsiann3 siang3 huan2	511
-正相關	tsiann3 siang3 kuan1	766
+正相關	tsiann3 siang1 kuan1	766
 正眼	tsiann3 ngan2	561
 正着	tsiann3 tioh4	405
 正確	tsiann3 khak4	14975
@@ -150878,7 +150876,7 @@ use_preset_vocabulary: false
 武溪	bu2 khoi1	376
 武漢	bu2 han3	9246
 武漢三鎮	bu2 han3 sann1 tin3	514
-武漢人	bu2 han3 zin5	689
+武漢人	bu2 han3 nang5	689
 武漢地區	bu2 han3 ti7 khu1	571
 武漢大學	bu2 han3 tai6 hak8	1420
 武漢市	bu2 han3 tshi6	1530
@@ -150911,7 +150909,7 @@ use_preset_vocabulary: false
 武職	bu2 tseh4	483
 武臣	bu2 tshin5	101
 武舉	bu2 kur2	491
-武舉人	bu2 kur2 zin5	127
+武舉人	bu2 kur2 nang5	127
 武藏	bu2 tsang6	731
 武藝	bu2 goi7	833
 武藝高強	bu2 goi7 kau1 khiang5	511
@@ -151152,7 +151150,7 @@ use_preset_vocabulary: false
 歷史研究	leh8 sur2 ngian2 kiu3	702
 歷史社會學	leh8 sur2 sia6 hue6 hak8	365
 歷史第一	leh8 sur2 toinn6 it4	517
-歷史第一人	leh8 sur2 toinn6 tsek8 nang5	228
+歷史第一人	leh8 sur2 toinn6 it4 nang5	228
 歷史系	leh8 sur2 hi6	735
 歷史經驗	leh8 sur2 keng1 ngiam7	695
 歷史總在重演	leh8 sur2 tsong2 to6 teng5 in5	258
@@ -151856,7 +151854,7 @@ use_preset_vocabulary: false
 殺人不眨眼	suah4 nang5 put4 tsap4 ngan2	528
 殺人不見血	suah4 nang5 put4 kian3 hueh4	553
 殺人不過頭點地	suah4 nang5 put4 kue3 thau5 tiam2 ti7	395
-殺人事件	suah4 zin5 sur7 kiann6	665
+殺人事件	suah4 nang5 sur7 kiann6	665
 殺人償命	suah4 nang5 sionn5 miann7	450
 殺人兇手	suah4 nang5 hiong1 tshiu2	189
 殺人如麻	suah4 nang5 zu5 mua5	503
@@ -152271,8 +152269,8 @@ use_preset_vocabulary: false
 每增加	mue2 tseng1 kia1	285
 每夜	mue2 menn5	619
 每天	mue2 thian1	80837
-每天上	mue2 thinn1 tsionn7	108
-每天下午	mue2 thinn1 e6 ngou2	383
+每天上	mue2 thian1 tsionn7	108
+每天下午	mue2 thian1 e6 ngou2	383
 每天就	mue2 thian1 tsu6	353
 每天早晨	mue2 thian1 tsa2 sin5	427
 每天晚上	mue2 thian1 mung2 tsionn7	2328
@@ -152401,7 +152399,7 @@ use_preset_vocabulary: false
 每逢佳節倍思親	mue2 hong5 kia1 tsoih4 pue6 sur1 tshin1	509
 每週	mue2 tsiu1	11152
 每週一	mue2 tsiu1 it4	274
-每週一次	mue2 tsiu1 it4 tshur3	561
+每週一次	mue2 tsiu1 tsek8 tshur3	561
 每週三	mue2 tsiu1 sann1	238
 每週二	mue2 tsiu1 zi6	163
 每週五	mue2 tsiu1 ngou6	313
@@ -158156,7 +158154,7 @@ use_preset_vocabulary: false
 洄瀾	hue5 lan5	373
 洄闇	hue5 am3	117
 洇溼	in1 sip4	406
-洋中脊	ionn5 tong1 tsit4	342
+洋中脊	ionn5 tang1 tsit4	342
 洋乾漆	ionn5 kan1 tshat4	198
 洋人	ionn5 nang5	1177
 洋傘	ionn5 suann3	467
@@ -159620,7 +159618,7 @@ use_preset_vocabulary: false
 海上採油	hai2 tsionn7 tshai2 iu5	360
 海上游	hai2 tsionn7 iu5	406
 海上花	hai2 tsionn7 hue1	103
-海上花列傳	hai2 tsionn7 hue1 liat8 tuan6	409
+海上花列傳	hai2 tsionn7 hue1 liat8 thuan5	409
 海上運動	hai2 tsionn7 un7 tong6	438
 海上運輸	hai2 tsionn7 un7 su1	511
 海上颱風警報	hai2 tsionn7 thai5 huang1 keng6 po3	230
@@ -166861,11 +166859,11 @@ use_preset_vocabulary: false
 無一不精	bu5 it4 put4 tseng1	416
 無一不能	bu5 it4 put4 leng5	342
 無一不通	bu5 it4 put4 thong1	366
-無一事而不學	bu5 it4 sur7 zur5 put4 hak8	182
+無一事而不學	bu5 tsek8 sur7 zur5 put4 hak8	182
 無一人	bu5 it4 nang5	228
 無一例外	bu5 it4 li7 gua7	1386
 無一倖免	bu5 it4 heng6 mian2	526
-無一時而不學	bu5 it4 si5 zur5 put4 hak8	182
+無一時而不學	bu5 tsek8 si5 zur5 put4 hak8	182
 無三無頓	bo5 sann1 bo5 tng3	30000
 無上	bo5 siang6	832
 無上光榮	bo5 siang6 kuang1 iong5	430
@@ -167541,7 +167539,7 @@ use_preset_vocabulary: false
 無窮的	bo5 khong5 ti1	844
 無窮盡	bo5 khong5 tsin6	544
 無窮遠	bo5 khong5 ian2	149
-無窮遠點	bo5 khong5 hng6 tiam2	307
+無窮遠點	bo5 khong5 ian2 tiam2	307
 無窮集	bo5 khong5 tsip8	300
 無立足之地	bo5 lip8 tsok4 tsur1 ti7	442
 無端	bo5 tuan1	1031
@@ -174200,7 +174198,7 @@ use_preset_vocabulary: false
 理想大學	li2 siang2 tai6 hak8	161
 理想氣體	li2 siang2 khi3 thi2	138
 理想的	li2 siang2 ti1	4627
-理想的大學	li2 siang2 ti1 tua7 hak8	159
+理想的大學	li2 siang2 ti1 tai6 hak8	159
 理想與現實	li2 siang2 ur2 hin7 sit8	184
 理應	li2 eng1	1801
 理成	li2 seng5	651
@@ -175281,7 +175279,7 @@ use_preset_vocabulary: false
 生命不息戰鬥不止	senn1 miann7 put4 sek4 tsian3 tou3 put4 tsi2	309
 生命中最	senn1 miann7 tong1 tsue3	857
 生命中的	senn1 miann7 tong3 tek8	719
-生命令	senn1 miann7 leng6	267
+生命令	senn1 meng6 leng6	267
 生命值	senn1 miann7 tat8	596
 生命共同體	senn1 miann7 kang7 tang5 thi2	420
 生命力	senn1 miann7 lat8	2607
@@ -176392,7 +176390,7 @@ use_preset_vocabulary: false
 田七	tshan5 tshit4	553
 田中	tshan5 tang1	828
 田中角榮	tshan5 tong1 kak4 iong5	456
-田中鎮	tshan5 tong1 tin3	216
+田中鎮	tshan5 tang1 tin3	216
 田主	tshan5 tsu2	408
 田亮	tshan5 liang6	1178
 田作	tshan5 tsak4	322
@@ -176999,7 +176997,7 @@ use_preset_vocabulary: false
 留下	lau5 hia6	20126
 留下了	lau5 hia6 liau3	5600
 留下來	lau5 hia6 lai5	4257
-留下來了	liu5 hia6 lai5 liau3	274
+留下來了	lau5 hia6 lai5 liau3	274
 留下印象	lau5 hia6 in3 siang6	196
 留下去	lau5 hia6 khur3	418
 留下痕跡	lau5 hia6 hun5 tsiah4	289
@@ -177035,7 +177033,7 @@ use_preset_vocabulary: false
 留夠	liu5 kau3	423
 留好	liu5 ho2	503
 留存	liu5 tshun5	3267
-留存在	liu5 tshun5 tsai6	133
+留存在	liu5 tshun5 to6	133
 留存收益	liu5 tshun5 siu1 iah4	487
 留學	liu5 hak8	15502
 留學中介	liu5 hak8 tong1 kai3	317
@@ -177043,7 +177041,7 @@ use_preset_vocabulary: false
 留學回來	liu5 hak8 hue5 lai5	134
 留學日本	liu5 hak8 zit8 pung2	114
 留學生	liu5 hak8 seng1	7436
-留學生活	liu5 hak8 seng1 uah8	236
+留學生活	liu5 hak8 senn1 uah8	236
 留學申請	liu5 hak8 sin1 tshiann2	1407
 留學美國	liu5 hak8 mui2 kok4	142
 留守	liu5 siu2	1018
@@ -177662,7 +177660,7 @@ use_preset_vocabulary: false
 當上來	tng1 tsionn6 lai5	226
 當上去	tng1 tsionn6 khur3	265
 當下	tng1 e6	15643
-當下來	tng1 e6 lai5	382
+當下來	tng1 hia6 lai5	382
 當下去	tng1 e6 khur3	401
 當不上	tng1 put4 tsionn6	463
 當不了	tng1 put4 liau2	556
@@ -177711,7 +177709,7 @@ use_preset_vocabulary: false
 當令	tng1 leng6	514
 當以	tng1 inn2	171
 當作	tng3 tso3	8215
-當作家	tng3 tso3 ke1	108
+當作家	tng3 tsak4 ke1	108
 當你	tng1 lur2	30289
 當你在	tng1 lur2 to6	1193
 當來	tng1 lai5	497
@@ -178082,7 +178080,7 @@ use_preset_vocabulary: false
 疏財重義	so1 tshai5 tong6 ngi6	162
 疏通	so1 thong1	1264
 疏遠	so1 ian2	999
-疏遠了	so1 hng6 liau3	127
+疏遠了	so1 ian2 liau3	127
 疏開	so1 khai1	329
 疏闊	so1 khuah4	463
 疏附	so1 hu3	512
@@ -182712,7 +182710,7 @@ use_preset_vocabulary: false
 省時省力	senn2 si5 senn2 lat8	690
 省時間	senn2 si5 kan1	549
 省會	senn2 hue6	1710
-省會城市	senn2 oi6 siann5 tshi6	1073
+省會城市	senn2 hue6 siann5 tshi6	1073
 省民	senn2 min5	465
 省油	senn2 iu5	1276
 省油燈	senn2 iu5 teng1	391
@@ -182843,8 +182841,8 @@ use_preset_vocabulary: false
 看上我	thoinn2 tsionn6 ua2	142
 看上面	thoinn2 tsionn6 min7	371
 看下	thoinn2 e7	5558
-看下來	thoinn2 e7 lai5	1343
-看下去	thoinn2 e7 khur3	1596
+看下來	thoinn2 hia6 lai5	1343
+看下去	thoinn2 hia6 khur3	1596
 看下錶	thoinn2 e7 pio1	428
 看下鐘	thoinn2 e7 tseng1	229
 看不	thoinn2 put4	1490
@@ -182882,7 +182880,7 @@ use_preset_vocabulary: false
 看世界盃	thoinn2 si3 kai3 pue1	120
 看中	thoinn2 tong3	1969
 看中了	thoinn2 tong3 liau3	882
-看中國	thoinn2 tong3 kok4	210
+看中國	thoinn2 tong1 kok4	210
 看久了	thoinn2 ku2 liau3	313
 看也不看	thoinn2 ia7 put4 thoinn2	560
 看了	thoinn2 liau3	34388
@@ -182919,7 +182917,7 @@ use_preset_vocabulary: false
 看全	thoinn2 tshuan5	104
 看其	thoinn2 khi5	277
 看出	thoinn2 tshut4	10417
-看出了神	thoinn2 tshut4 liau3 sin5	291
+看出了神	thoinn2 tshut4 liau2 sin5	291
 看出來	thoinn2 tshut4 lai5	6107
 看出去	thoinn2 tshut4 khur3	510
 看到	thoinn2 kau3	136086
@@ -183065,7 +183063,7 @@ use_preset_vocabulary: false
 看盤	thoinn2 puann5	1081
 看相	khan3 sionn3	550
 看看	thoinn2 thoinn2	60666
-看看下面	thoinn2 thoinn2 e7 min7	540
+看看下面	thoinn2 thoinn2 e6 min7	540
 看看人家	thoinn2 thoinn2 nang5 ke1	554
 看看他	thoinn2 thoinn2 tha1	1052
 看看你	thoinn2 thoinn2 lur2	1079
@@ -183575,7 +183573,7 @@ use_preset_vocabulary: false
 眼不見爲淨	ngan2 put4 kian3 ui5 tseng6	486
 眼不轉睛	ngan2 put4 tsuan2 tseng1	188
 眼中	ngan2 tang1	9822
-眼中人	ngan2 tong1 nang5	390
+眼中人	ngan2 tang1 nang5	390
 眼中刺	ngan2 tong1 tshi3	316
 眼中釘	ngan2 tong1 teng1	559
 眼乾	ngan2 kan1	474
@@ -186054,7 +186052,7 @@ use_preset_vocabulary: false
 確實	khak4 sit8	72660
 確實可靠	khak4 sit8 kho2 kou6	376
 確實喜歡	khak4 sit8 hi2 huann1	111
-確實在	khak4 sit8 tsai6	603
+確實在	khak4 sit8 to6	603
 確實如此	khak4 sit8 zu5 tshur2	929
 確實強	khak4 sit8 khiang5	115
 確實性	khak4 sit8 senn3	377
@@ -186710,8 +186708,8 @@ use_preset_vocabulary: false
 社會平等	sia6 hue6 pheng5 teng2	426
 社會底層	sia6 hue6 toi2 tsan5	538
 社會形態	sia6 hue6 heng5 thai3	554
-社會影響	sia6 oi6 iann2 hiang2	783
-社會影響力	sia6 oi6 iann2 hiang2 lat8	220
+社會影響	sia6 hue6 iann2 hiang2	783
+社會影響力	sia6 hue6 iann2 hiang2 lat8	220
 社會心理	sia6 hue6 sim1 li2	616
 社會心理學	sia6 hue6 sim1 li2 hak8	582
 社會必要	sia6 hue6 pit4 iau3	462
@@ -192163,7 +192161,7 @@ use_preset_vocabulary: false
 等三人	teng2 sann1 nang5	113
 等上	teng2 tsionn7	618
 等下	tan2 e7	763
-等下去	tan2 e7 khur3	602
+等下去	tan2 hia6 khur3	602
 等不了	teng2 put4 liau2	187
 等不到	teng2 put4 kau3	602
 等不及	teng2 put4 kip8	615
@@ -192264,7 +192262,7 @@ use_preset_vocabulary: false
 等於	teng2 ur1	11729
 等於	teng2 i1	5864
 等於在	teng2 ur1 to6	530
-等於是	teng2 ur1 si6	869
+等於是	teng2 i1 si6	869
 等於有	teng2 ur1 u6	502
 等於說	teng2 ur1 sueh4	391
 等於零	teng2 ur1 lan5	559
@@ -193961,7 +193959,7 @@ use_preset_vocabulary: false
 粘痰	niam1 tham5	416
 粘皮帶骨	niam1 phue5 tua3 kut4	146
 粘着	niam1 tioh4	614
-粘着力	niam1 tioh8 lat8	436
+粘着力	niam1 tioh4 lat8	436
 粘着性	niam1 tioh4 senn3	411
 粘稠	niam1 tsiu1	791
 粘米	tsiam1 bi2	410
@@ -198190,7 +198188,7 @@ use_preset_vocabulary: false
 網站系統	mang6 tsam6 hi6 thong2	740
 網站設計	mang6 tsam6 siat4 koi3	799
 網站運營	mang6 tsam6 un7 iann5	211
-網站開發	mang6 tsam6 khui1 huat4	152
+網站開發	mang6 tsam6 khai1 huat4	152
 網站首頁	mang6 tsam6 siu2 hioh8	188
 網管	mang6 kuan2	2304
 網管員	mang6 kuan2 uan5	538
@@ -202363,7 +202361,7 @@ use_preset_vocabulary: false
 老太婆的裹腳布	lau6 thai3 phua5 ti1 ko2 kha1 pou3	296
 老太爺	lau6 thai3 ia5	563
 老夫	lau6 hu1	1053
-老夫人	lau6 hu1 zin5	197
+老夫人	lau6 hu1 nang5	197
 老夫妻	lau6 hu1 tshi1	360
 老夫婦	lau6 hu1 hu6	119
 老夫子	lau6 hu1 tsur2	603
@@ -202434,7 +202432,7 @@ use_preset_vocabulary: false
 老實講	lau2 sit8 kang2	292
 老寫	lau6 sia2	10000
 老將	lau6 tsiang3	1865
-老將軍	lau6 tsiang3 kun1	192
+老將軍	lau6 tsiang1 kun1	192
 老專家	lau6 tsuan1 ke1	148
 老對手	lau6 tui3 tshiu2	401
 老小	lau6 siau2	611
@@ -202851,7 +202849,7 @@ use_preset_vocabulary: false
 考上	khau2 tsionn6	7192
 考上了	khau2 tsionn6 liau3	2899
 考上大學	khau2 tsionn6 tai6 hak8	847
-考上好大學	khau2 tsionn6 ho2 tua7 hak8	135
+考上好大學	khau2 tsionn6 ho2 tai6 hak8	135
 考上清華	khau2 tsionn6 tsheng1 hua5	210
 考上研究生	khau2 tsionn6 ngian2 kiu3 seng1	439
 考不上	khau2 put4 tsionn6	2390
@@ -203628,7 +203626,7 @@ use_preset_vocabulary: false
 耶穌基督末世聖徒教會	ia5 sou1 ki1 tok4 buah8 si3 siann3 thu5 ka3 hue6	221
 耶穌教	ia5 sou1 ka3	397
 耶穌會	ia5 sou1 hue6	513
-耶穌會士	ia5 sou1 oi6 sur6	448
+耶穌會士	ia5 sou1 hue6 sur6	448
 耶穌降臨節	ia5 sou1 kang3 lim5 tsoih4	160
 耶耶	ia5 ia5	331
 耶西	ia5 sai1	408
@@ -207528,7 +207526,7 @@ use_preset_vocabulary: false
 膺懲	eng1 theng2	288
 膺選	eng1 suan2	317
 膻中	tsian1 tang1	501
-膻中穴	tsian1 tong1 huat8	450
+膻中穴	tsian1 tang1 huat8	450
 膽力	tann2 lat8	394
 膽囊	tann2 lang2	848
 膽囊炎	tann2 lang2 iam7	599
@@ -207539,7 +207537,7 @@ use_preset_vocabulary: false
 膽大如斗	tann2 tai6 zu5 tau2	263
 膽大妄爲	tann2 tai6 buang2 ui5	539
 膽大心細	tann2 tai6 sim1 soi3	510
-膽大於天	tann2 tua7 ur1 thian1	107
+膽大於天	tann2 tai6 ur1 thian1	107
 膽子	tann2 tsur2	1859
 膽子小	tann2 tsur2 siau2	213
 膽寒	tann2 han5	586
@@ -209826,7 +209824,7 @@ use_preset_vocabulary: false
 興平市	heng1 pheng5 tshi6	566
 興廢	heng1 hui3	488
 興建	heng1 kian6	1434
-興建中	heng1 kian6 tong1	440
+興建中	heng1 kian6 tang1	440
 興復	heng1 hok8	442
 興復不淺	heng1 hok8 put4 tshian2	230
 興德	heng1 tek4	480
@@ -213819,8 +213817,8 @@ use_preset_vocabulary: false
 萬紫千紅	buan7 tsi2 tshoinn1 ang5	607
 萬紮	buan7 tsat4	202
 萬綠叢中	buan7 lek8 tsang5 tang1	485
-萬綠叢中一點紅	buan7 lek8 tsang5 tong1 tsek8 tiam2 ang5	431
-萬綠叢中紅一點	buan7 lek8 tsang5 tong1 ang5 tsek8 tiam2	146
+萬綠叢中一點紅	buan7 lek8 tsang5 tang1 tsek8 tiam2 ang5	431
+萬綠叢中紅一點	buan7 lek8 tsang5 tang1 ang5 tsek8 tiam2	146
 萬維	buan7 zui5	111
 萬維網	buan7 zui5 mang6	555
 萬網	buan7 mang6	888
@@ -214352,7 +214350,7 @@ use_preset_vocabulary: false
 董事	tang2 sur7	2209
 董事局	tang2 sur7 kek8	797
 董事會	tang2 sur7 hue6	2799
-董事會決議	tang2 sur7 oi6 kuat4 ngi2	107
+董事會決議	tang2 sur7 hue6 kuat4 ngi2	107
 董事總經理	tang2 sur7 tsong2 keng1 li2	151
 董事長	tang2 sur7 tsiang2	3948
 董事長兼	tang2 sur7 tsiang2 kiam1	834
@@ -216447,7 +216445,7 @@ use_preset_vocabulary: false
 蘭迪	lan5 tek8	114
 蘭迪斯	lan5 tek8 sur1	489
 蘭鄭	lan5 tenn7	345
-蘭鄭長成品油管道	lan5 tenn7 tshiang5 seng5 pin2 iu5 kuan2 tau6	249
+蘭鄭長成品油管道	lan5 tenn7 tsiang2 seng5 pin2 iu5 kuan2 tau6	249
 蘭鄭長管道	lan5 tenn7 tshiang5 kuan2 tau6	252
 蘭開夏郡	lan5 khai1 he7 kun6	369
 蘭閨	lan5 kui1	371
@@ -219433,7 +219431,7 @@ use_preset_vocabulary: false
 被告	pi6 ko3	3327
 被告人	pi6 ko3 nang5	1575
 被告席	pi6 ko3 tshioh8	535
-被告知	pi6 ko3 tsai1	1201
+被告知	pi6 kau3 tsai1	1201
 被和諧	pi6 hua5 hai5	575
 被咬	pi6 ka6	656
 被問	pi6 mung7	762
@@ -221942,7 +221940,7 @@ use_preset_vocabulary: false
 覈實	hek4 sit8	2659
 覈審	hek4 sim2	422
 覈對	hek4 tui3	2002
-覈對峙	hek4 tui3 sur6	234
+覈對峙	hek4 tui3 si6	234
 覈對帳目	hek4 tui3 tionn3 mak8	318
 覈對表	hek4 tui3 piau2	391
 覈批	hek4 phoi1	408
@@ -222500,7 +222498,7 @@ use_preset_vocabulary: false
 親緣	tshin1 uan5	567
 親緣關係	tshin1 uan5 kuan1 hi6	540
 親美	tshin1 mui2	126
-親者痛仇者快	tshin1 tsia2 thong3 tshiu5 tsia2 khuai3	391
+親者痛仇者快	tshin1 tsia2 thiann3 tshiu5 tsia2 khuai3	391
 親耳	tshin1 zur2	555
 親耳所聞	tshin1 zur2 so2 bun6	381
 親聞	tshin1 bun6	439
@@ -224676,7 +224674,7 @@ use_preset_vocabulary: false
 詩云	si1 un5	584
 詩云子曰	si1 un5 tsur2 uat4	261
 詩人	si1 zin5	7488
-詩人們	si1 zin5 mung5	142
+詩人們	si1 nang5 mung5	142
 詩人節	si1 zin5 tsoih4	407
 詩仙	si1 sian1	571
 詩以言志	si1 inn2 ngan5 tsi3	300
@@ -225196,7 +225194,7 @@ use_preset_vocabulary: false
 認爲對	zin7 ui5 tui3	195
 認爲應該	zin7 ui5 eng1 kai1	293
 認爲是	zin7 ui5 si6	6017
-認爲自己	zin7 ui7 tsur6 ki2	5323
+認爲自己	zin7 ui5 tsur6 ki2	5323
 認生	zin7 tshenn1	524
 認用	zin7 eng7	227
 認真	zin7 tsin1	21923
@@ -225640,8 +225638,8 @@ use_preset_vocabulary: false
 說上來	sueh4 tsionn6 lai5	403
 說上去	sueh4 tsionn6 khur3	381
 說下	sueh4 e7	4289
-說下來	sueh4 e7 lai5	420
-說下去	sueh4 e7 khur3	612
+說下來	sueh4 hia6 lai5	420
+說下去	sueh4 hia6 khur3	612
 說不	sueh4 put4	5118
 說不上	sueh4 put4 tsionn6	1317
 說不上來	sueh4 put4 tsionn6 lai5	587
@@ -225738,7 +225736,7 @@ use_preset_vocabulary: false
 說太多	sueh4 thai3 to1	259
 說她	sueh4 tha1	3545
 說好	sueh4 ho2	1845
-說好了	sueh4 ho2 liau2	661
+說好了	sueh4 ho2 liau3	661
 說好就好	sueh4 ho2 tsu6 ho2	382
 說好聽	sueh4 ho2 thiann1	549
 說好話	sueh4 ho2 ue7	353
@@ -226934,7 +226932,7 @@ use_preset_vocabulary: false
 諾曼地	nap8 buan6 ti7	376
 諾曼地登陸	nap8 buan6 ti7 teng1 lek8	249
 諾曼底	nap8 buan6 toi2	596
-諾曼底人	nap8 buan6 ti7 nang5	312
+諾曼底人	nap8 buan6 toi2 nang5	312
 諾曼底半島	nap8 buan6 toi2 puann3 tau2	215
 諾曼底登陸	nap8 buan6 toi2 teng1 lek8	113
 諾曼第	nap8 buan6 toinn6	401
@@ -228260,7 +228258,7 @@ use_preset_vocabulary: false
 讓他明白	ziang6 tha1 meng5 peh8	115
 讓企業	ziang6 ki6 ngiap8	454
 讓位	ziang6 ui7	597
-讓位於	ziang6 ui7 ur1	541
+讓位於	ziang6 ui7 i1	541
 讓你	ziang6 lur2	57071
 讓你們	ziang6 lur2 mung5	2135
 讓你在	ziang6 lur2 to6	1988
@@ -228621,7 +228619,7 @@ use_preset_vocabulary: false
 豐年玉	hong1 ninn5 gek8	248
 豐年祭	hong1 ninn5 tsi3	385
 豐年稔歲	hong1 ninn5 zim2 sue3	117
-豐年節	hong1 ninn5 tsoih4	230
+豐年節	hong1 ninn5 tsat4	230
 豐年蝦	hong1 ninn5 he5	404
 豐度	hong1 tou7	416
 豐收	hong1 siu1	1297
@@ -229191,7 +229189,7 @@ use_preset_vocabulary: false
 負載均衡	hu6 tsai3 kurn1 huang5	730
 負載量	hu6 tsai3 liang6	438
 負重	hu6 tang6	2059
-負重擔	hu6 tang6 tann1	320
+負重擔	hu6 tang6 tann3	320
 負重致遠	hu6 tang6 ti3 ian2	328
 負隅	hu6 ngo5	509
 負隅頑抗	hu6 ngo5 nguan2 khang3	502
@@ -229916,7 +229914,7 @@ use_preset_vocabulary: false
 買大彩	boi2 tai6 tshai2	233
 買套	boi2 thau3	308
 買好	boi2 ho2	1105
-買好了	boi2 ho2 liau2	294
+買好了	boi2 ho2 liau3	294
 買它	boi2 tha1	781
 買完	boi2 uan5	996
 買完了	boi2 uan5 liau3	121
@@ -231409,7 +231407,7 @@ use_preset_vocabulary: false
 贊西佩	tsan3 sai1 pue6	182
 贊饗	tsan3 hiang2	169
 贍養	siam5 iang2	819
-贍養老人	siam5 iang2 lau2 nang5	268
+贍養老人	siam5 iang2 lau6 nang5	268
 贍養費	siam5 iang2 hui3	535
 贏上	iann5 tsionn7	378
 贏下	iann5 e6	906
@@ -231523,7 +231521,7 @@ use_preset_vocabulary: false
 赤木剛憲	tshiah4 bak8 kang1 hian3	125
 赤朮	tshiah4 tut8	300
 赤松	tshiah4 song5	536
-赤松子	tshiah4 seng5 tsur2	458
+赤松子	tshiah4 song5 tsur2	458
 赤條條	tshiah4 tiau5 tiau5	537
 赤棉	tshiah4 minn5	121
 赤楊	tshiah4 ionn5	424
@@ -232448,7 +232446,7 @@ use_preset_vocabulary: false
 越來越遠	uat8 lai5 uat8 hng6	737
 越來越重	uat8 lai5 uat8 tong6	465
 越來越重要	uat8 lai5 uat8 tong6 iau3	571
-越來越長	uat8 lai5 uat8 tng5	291
+越來越長	uat8 lai5 uat8 tsiang2	291
 越來越難	uat8 lai5 uat8 lan5	1801
 越來越高	uat8 lai5 uat8 kau1	3705
 越便宜	uat8 pian6 ngi5	256
@@ -233465,7 +233463,7 @@ use_preset_vocabulary: false
 路易十四	lou7 ek8 tsap8 si3	364
 路易吉	lou7 ek8 kit4	129
 路易士	lou7 ek8 sur6	430
-路易威登	lou7 ek8 ui1 teng1	584
+路易威登	lou7 koi7 ui1 teng1	584
 路易斯	lou7 ek8 sur1	759
 路易斯安那	lou7 ek8 sur1 an1 na2	522
 路易斯安那州	lou7 ek8 sur1 an1 na2 tsiu1	489
@@ -234191,7 +234189,7 @@ use_preset_vocabulary: false
 身當矢石	sin1 tng1 si2 tsioh8	218
 身着	sin1 tioh4	1197
 身穿	sin1 tshuan1	1340
-身穿着	sin1 tsheng7 tioh4	267
+身穿着	sin1 tshuan1 tioh4	267
 身經	sin1 keng1	571
 身經百戰	sin1 keng1 peh4 tsian3	563
 身繫囹圄	sin1 hi6 leng5 u5	247
@@ -234239,7 +234237,7 @@ use_preset_vocabulary: false
 身體質量指數	sin1 thi2 tsioh4 liang6 tsi2 siau3	407
 身體部位	sin1 thi2 pou6 ui7	284
 身體部分	sin1 thi2 pou6 hun7	445
-身體重心	sin1 thi2 tang6 sim1	174
+身體重心	sin1 thi2 tong6 sim1	174
 身體鍛鍊	sin1 thi2 tuan3 lian7	129
 身體障害	sin1 thi2 tsiang3 hai7	209
 身體髮膚	sin1 thi2 huat4 hu1	464
@@ -235037,7 +235035,7 @@ use_preset_vocabulary: false
 較多	ka3 to1	7477
 較多的	ka3 to1 ti1	2257
 較大	ka3 tua7	8301
-較大幅度	ka3 tua7 pak4 tou7	142
+較大幅度	ka3 tai6 pak4 tou7	142
 較大的	ka3 tua7 ti1	4858
 較好	ka3 ho2	3438
 較好的	ka3 ho2 ti1	3663
@@ -235781,7 +235779,7 @@ use_preset_vocabulary: false
 輿論導向	ur5 lun6 tau6 hiang3	186
 輿論界	ur5 lun6 kai3	488
 輿論監督	ur5 lun6 kam3 tok4	847
-輿論調查	ur5 lun6 tiau7 tshe5	436
+輿論調查	ur5 lun6 thiau5 tshe5	436
 輿論譁然	ur5 lun6 hua1 zian5	449
 轀車	un1 tshia1	279
 轂擊肩摩	kou3 khek4 koinn1 mo5	197
@@ -235969,7 +235967,7 @@ use_preset_vocabulary: false
 轉日回天	tsuan2 zit8 hue5 thian1	228
 轉晴	tsuan2 tsenn5	606
 轉會	tsuan2 hue6	2771
-轉會市場	tsuan2 oi6 tshi6 tionn5	291
+轉會市場	tsuan2 hue6 tshi6 tionn5	291
 轉會費	tsuan2 oi6 hui3	625
 轉校	tsuan2 hau6	525
 轉椅	tsuan2 inn2	598
@@ -236343,7 +236341,7 @@ use_preset_vocabulary: false
 辦喜事	phoinn7 hi2 sur7	532
 辦報	phoinn7 po3	560
 辦好	phoinn7 ho2	1547
-辦好了	phoinn7 ho2 liau2	118
+辦好了	phoinn7 ho2 liau3	118
 辦妥	phoinn7 tho2	706
 辦學	phoinn7 hak8	1709
 辦學不力	phoinn7 hak8 put4 lat8	117
@@ -236626,7 +236624,7 @@ use_preset_vocabulary: false
 農業品	long5 ngiap8 pin2	337
 農業國	long5 ngiap8 kok4	465
 農業大學	long5 ngiap8 tai6 hak8	889
-農業學大寨	long5 ngiap8 hak8 tua7 tse7	473
+農業學大寨	long5 ngiap8 hak8 tai6 tse7	473
 農業學校	long5 ngiap8 hak8 hau6	523
 農業專科學校	long5 ngiap8 tsuan1 khue1 hak8 hau6	385
 農業局	long5 ngiap8 kek8	979
@@ -238136,7 +238134,7 @@ use_preset_vocabulary: false
 逐鹿中原	tok8 tek8 tong1 nguan5	562
 途上	thu5 tsionn7	498
 途中	thu5 tang1	3688
-途中的	thu5 tong3 tek8	203
+途中的	thu5 tang1 ti1	203
 途人	thu5 nang5	486
 途安	thu5 an1	772
 途徑	thu5 kenn3	10662
@@ -238509,7 +238507,7 @@ use_preset_vocabulary: false
 這兩名	tse2 nonn6 miann5	127
 這兩塊	tse2 nonn6 ko3	458
 這兩大	tse2 nonn6 tai6	561
-這兩天	tse2 nonn6 thian1	4303
+這兩天	tse2 nonn6 thinn1	4303
 這兩家	tse2 nonn6 ke1	1532
 這兩年	tse2 nonn6 ninn5	6939
 這兩張	tse2 nonn6 tionn1	658
@@ -238561,7 +238559,7 @@ use_preset_vocabulary: false
 這啥	tse2 sa6	109
 這四	tse2 si3	838
 這四個	tse2 si3 kai5	2434
-這四個人	tse2 si3 ko6 zin5	285
+這四個人	tse2 si3 kai5 nang5	285
 這回	tse2 hue5	2308
 這回事	tse2 hue5 sur7	923
 這圖	tse2 tou5	540
@@ -240660,7 +240658,7 @@ use_preset_vocabulary: false
 遊子	iu5 tsur2	953
 遊子吟	iu5 tsur2 ngim5	511
 遊子天涯	iu5 tsur2 thian1 ngai5	265
-遊子身上衣	iu5 tsur2 sin1 tsionn6 i1	408
+遊子身上衣	iu5 tsur2 sin1 tsionn7 i1	408
 遊學	iu5 hak8	1054
 遊學生	iu5 hak8 seng1	318
 遊客	iu5 kheh4	6116
@@ -240998,7 +240996,7 @@ use_preset_vocabulary: false
 運球	un7 kiu5	2282
 運球過場	un7 kiu5 kue3 tionn5	146
 運用	un7 eng7	21230
-運用上	un7 eng7 tsionn6	535
+運用上	un7 eng7 tsionn7	535
 運用了	un7 eng7 liau3	1274
 運用好	un7 eng7 ho2	134
 運用於	un7 eng7 ur1	617
@@ -241844,7 +241842,7 @@ use_preset_vocabulary: false
 違法所得	ui5 huap4 so2 tit4	715
 違法案件	ui5 huap4 uann3 kiann6	734
 違法犯罪	ui5 huap4 huam6 tsue6	1055
-違法犯罪行爲	ui5 huap4 huam6 tsue6 heng6 ui5	154
+違法犯罪行爲	ui5 huap4 huam6 tsue6 kiann5 ui5	154
 違法的	ui5 huap4 ti1	1113
 違法行爲	ui5 huap4 kiann5 ui5	1530
 違法違紀	ui5 huap4 ui5 ki2	730
@@ -242132,13 +242130,13 @@ use_preset_vocabulary: false
 遠遠不如	hng6 hng6 put4 zu5	726
 遠遠不是	hng6 hng6 put4 si6	349
 遠遠不能	hng6 hng6 put4 leng5	151
-遠遠低於	ian2 ian2 ti1 ur1	728
+遠遠低於	hng6 hng6 ti1 ur1	728
 遠遠地	hng6 hng6 ti7	662
 遠遠的	hng6 hng6 ti1	944
 遠遠落後	hng6 hng6 loh8 au6	543
 遠遠超出	hng6 hng6 thiau3 tshut4	714
 遠遠超過	hng6 hng6 thiau3 kue3	2137
-遠遠高於	ian2 ian2 kau1 ur1	1275
+遠遠高於	hng6 hng6 kau1 ur1	1275
 遠避	ian2 pi7	456
 遠郊	ian2 kau1	574
 遠銷	ian2 siau1	799
@@ -243098,7 +243096,7 @@ use_preset_vocabulary: false
 還因爲	huann1 in1 ui7	967
 還在	huann1 to6	33229
 還在使用	huann1 to6 sai2 eng7	325
-還在於	huann1 to6 ur1	686
+還在於	huann1 to6 i1	686
 還在看	huann1 to6 thoinn2	163
 還在繼續	huann1 to6 ki3 sok8	939
 還在觀望	huann1 to6 kuan1 monn7	107
@@ -243439,7 +243437,7 @@ use_preset_vocabulary: false
 還要學	huann1 iau3 hak8	214
 還要小	huann1 iau3 siau2	143
 還要把	huann1 iau3 pa2	473
-還要求	huann1 iau3 khiu5	846
+還要求	huann1 iau1 khiu5	846
 還要給	huann1 iau3 kip4	418
 還要繼續	huann1 iau3 ki3 sok8	786
 還要自己	huann1 iau3 tsur6 ki2	281
@@ -245276,7 +245274,7 @@ use_preset_vocabulary: false
 配料	phue3 liau7	1579
 配料表	phue3 liau7 piau2	836
 配方	phue3 hng1	4749
-配方法	phue3 hng1 huap4	428
+配方法	phue3 huang1 huap4	428
 配景	phue3 keng2	278
 配有	phue3 u6	1682
 配槍	phue3 tshionn1	137
@@ -246357,7 +246355,7 @@ use_preset_vocabulary: false
 重大事故	tong6 tai6 sur7 ku3	600
 重大事項	tong6 tai6 sur7 hang6	904
 重大利好	tong6 tai6 li6 ho2	147
-重大問題	tong6 tua7 mung7 toi5	1112
+重大問題	tong6 tai6 mung7 toi5	1112
 重大失誤	tong6 tai6 sit4 gou7	178
 重大影響	tong6 tai6 iann2 hiang2	858
 重大意義	tong6 tai6 i3 ngi6	832
@@ -248945,7 +248943,7 @@ use_preset_vocabulary: false
 錄成	lok8 seng5	435
 錄播	lok8 pua3	772
 錄放	lok8 huang3	570
-錄放影機	lok8 huang3 iann2 ki1	330
+錄放影機	lok8 pang3 iann2 ki1	330
 錄放機	lok8 huang3 ki1	456
 錄放音機	lok8 huang3 im1 ki1	290
 錄歌	lok8 ko1	551
@@ -249682,7 +249680,7 @@ use_preset_vocabulary: false
 鏡面	kiann3 min7	1300
 鏡面呢	kiann3 min7 ni5	124
 鏡頭	kiann3 thau5	37679
-鏡頭下	kiann3 thau5 e7	421
+鏡頭下	kiann3 thau5 e6	421
 鏡頭前	kiann3 thau5 tsoinn5	641
 鏡鸞	kiann3 luan5	233
 鏢客	pio1 kheh4	498
@@ -249872,7 +249870,7 @@ use_preset_vocabulary: false
 鐵手	thih4 tshiu2	546
 鐵手無情	thih4 tshiu2 bo5 tsheng5	306
 鐵打	thih4 phah4	589
-鐵打的	thih4 phah4 tek8	571
+鐵打的	thih4 phah4 ti1	571
 鐵托	thih4 thoh4	498
 鐵拳	thih4 khun5	650
 鐵木	thih4 bak8	151
@@ -250478,7 +250476,7 @@ use_preset_vocabulary: false
 長效機制	tshiang5 hau7 ki1 tsi3	1036
 長教	tionn5 ka3	10000
 長文	tng5 bun5	1589
-長文章	tng5 bun5 tsiang1	179
+長文章	tng5 bun5 tsionn1	179
 長方	tshiang5 pang1	613
 長方形	tshiang5 pang1 heng5	924
 長方體	tshiang5 pang1 thi2	578
@@ -250648,7 +250646,7 @@ use_preset_vocabulary: false
 長盛不衰	tshiang5 seng6 put4 sue1	285
 長相	tsiang2 sionn3	3944
 長相左右	tsiang2 sionn3 tso2 iu6	286
-長相思	tsiang2 sionn3 sur1	580
+長相思	tsiang2 siang1 sur1	580
 長眠	tshiang5 min5	621
 長眠不醒	tshiang5 min5 put4 tshenn2	429
 長着	tsiang2 tioh4	1015
@@ -251967,7 +251965,7 @@ use_preset_vocabulary: false
 閒置不用	oinn5 ti3 put4 eng7	497
 閒置了	oinn5 ti3 liau3	153
 閒聊	oinn5 liau5	1815
-閒聊天	oinn5 liau5 thinn1	386
+閒聊天	oinn5 liau5 thian1	386
 閒職	oinn5 tseh4	464
 閒花	oinn5 hue1	537
 閒花野草	oinn5 hue1 ia2 tshau2	334
@@ -253540,7 +253538,7 @@ use_preset_vocabulary: false
 附文	hu3 bun5	445
 附於	hu3 ur1	540
 附會	hu3 hue6	573
-附會假借	hu3 oi6 kia2 tsioh4	141
+附會假借	hu3 hue6 kia2 tsioh4	141
 附有	hu3 u6	873
 附檔	hu3 tang3	336
 附款	hu3 khuan2	304
@@ -254207,7 +254205,7 @@ use_preset_vocabulary: false
 陰魂不散	im1 hun5 put4 suann3	575
 陰鷙	im1 tsi3	487
 陳三	tan5 sann1	10000
-陳三五娘	tan5 sann1 ngou2 nio5	371
+陳三五娘	tan5 sann1 ngou6 nio5	371
 陳世峯	tan5 si3 hong1	537
 陳世杰	tan5 si3 kiat8	381
 陳世美	tan5 si3 mui2	541
@@ -255957,7 +255955,7 @@ use_preset_vocabulary: false
 雙包	sang1 pau1	509
 雙匯	sang1 hue6	766
 雙十	sang1 tsap8	563
-雙十一活動	sang1 tsap8 it4 uah8 tong6	231
+雙十一活動	sang1 tsap8 tsek8 uah8 tong6	231
 雙十國慶	sang1 tsap8 kok4 kheng3	290
 雙十節	sang1 tsap8 tsoih4	412
 雙卡	sang1 kha2	836
@@ -256508,7 +256506,7 @@ use_preset_vocabulary: false
 雞蛋殼兒	koi1 nng6 khak4 zi5	240
 雞蛋清	koi1 nng6 tsheng1	106
 雞蛋灌餅	koi1 nng6 kuan3 piann2	216
-雞蛋炒飯	koi1 nng6 tsha2 pung7	406
+雞蛋炒飯	koi1 tan3 tsha2 pung7	406
 雞蛋碰石頭	koi1 nng6 phong3 tsioh8 thau5	455
 雞蛋糕	koi1 nng6 ko1	472
 雞蛋羹	koi1 nng6 kenn1	514
@@ -257484,7 +257482,7 @@ use_preset_vocabulary: false
 雷陣雨	lui5 tin7 hou6	759
 雷雨	lui5 hou6	945
 雷雨交加	lui5 hou6 kau1 kia1	486
-雷雨天	lui5 hou6 thinn1	158
+雷雨天	lui5 hou6 thian1	158
 雷雨雲	lui5 hou6 hun5	392
 雷雲	lui5 hun5	576
 雷電	lui5 tian6	1636
@@ -258461,7 +258459,7 @@ use_preset_vocabulary: false
 露光	lou3 kuang1	401
 露出	lou3 tshut4	4614
 露出了	lou3 tshut4 liau3	1122
-露出了狐狸尾巴	lou3 tshut4 liau3 hou5 lai5 bue2 pa1	345
+露出了狐狸尾巴	lou3 tshut4 liau2 hou5 lai5 bue2 pa1	345
 露出來	lou3 tshut4 lai5	613
 露出來了	lou3 tshut4 lai5 liau3	127
 露出原形	lou3 tshut4 nguan5 heng5	384
@@ -261829,7 +261827,7 @@ use_preset_vocabulary: false
 願意將	nguan6 i3 tsiang1	137
 願意幹	nguan6 i3 kan3	522
 願意把	nguan6 i3 pa2	413
-願意爲你	nguan6 i3 ui5 lur2	199
+願意爲你	nguan6 i3 ui7 lur2	199
 願景	nguan6 keng2	1751
 願望	nguan6 monn7	4620
 願爲	nguan6 ui5	790
@@ -263352,7 +263350,7 @@ use_preset_vocabulary: false
 養老金	iang2 lau2 kim1	3899
 養老院	iang2 lau2 inn7	887
 養老險	iang2 lau2 hiam2	112
-養老鼠咬布袋	iang2 lau2 tshur2 ka6 pou3 to7	135
+養老鼠咬布袋	iang2 ngiau2 tshur2 ka6 pou3 to7	135
 養而不教	iang2 zur5 put4 ka3	273
 養肝	iang2 kuann1	337
 養肥	iang2 pui5	524
@@ -264059,7 +264057,7 @@ use_preset_vocabulary: false
 香港政府	hiang1 kang2 tseng3 hu2	689
 香港文化中心	hiang1 kang2 bun5 hue3 tong1 sim1	453
 香港浸會大學	hiang1 kang2 tsim3 oi6 tai6 hak8	509
-香港浸會學院	hiang1 kang2 tsim3 oi6 hak8 inn7	300
+香港浸會學院	hiang1 kang2 tsim3 hue6 hak8 inn7	300
 香港溼地公園	hiang1 kang2 sip4 ti7 kong1 hng5	367
 香港特別行政區	hiang1 kang2 tek8 piat8 kiann5 tseng3 khu1	606
 香港特區	hiang1 kang2 tek8 khu1	721
@@ -264256,7 +264254,7 @@ use_preset_vocabulary: false
 馬克	be2 khiok4	2590
 馬克吐溫	be2 khiok4 thou3 un1	464
 馬克安東尼	be2 khiok4 an1 tong1 ni5	332
-馬克安諾	be2 khiok4 uann1 nap8	242
+馬克安諾	be2 khiok4 an1 nap8	242
 馬克思	be2 khiok4 sur1	3129
 馬克思主義	be2 khiok4 sur1 tsu2 ngi6	1633
 馬克思主義哲學	be2 khiok4 sur1 tsu2 ngi6 tiat4 hak8	217
@@ -264412,7 +264410,7 @@ use_preset_vocabulary: false
 馬房	be2 pang5	512
 馬扎	be2 tsat4	551
 馬扎爾	be2 tsap4 zur2	385
-馬扎爾語	be2 tsap4 zur2 gur2	210
+馬扎爾語	be2 tsat4 zur2 gur2	210
 馬拉	be2 la1	854
 馬拉加	be2 la1 kia1	568
 馬拉加西	be2 la1 kia1 sai1	202
@@ -265856,10 +265854,10 @@ use_preset_vocabulary: false
 髖骨	khuan1 kut4	476
 高一	kau1 it4	3778
 高一上	kau1 it4 tsionn7	519
-高一下	kau1 it4 e6	614
+高一下	kau1 tsek8 e7	614
 高一些	kau1 tsek8 se1	2383
-高一個	kau1 it4 kai5	195
-高一倍	kau1 it4 pue6	124
+高一個	kau1 tsek8 kai5	195
+高一倍	kau1 tsek8 pue6	124
 高一點	kau1 tsek8 tiam2	2238
 高三	kau1 sann1	8137
 高三上	kau1 sann1 tsionn7	578
@@ -265889,7 +265887,7 @@ use_preset_vocabulary: false
 高中物理	kau1 tong1 mueh8 li2	949
 高中班主任	kau1 tong1 pan1 tsu2 zim6	118
 高中生	kau1 tong1 seng1	5582
-高中生活	kau1 tong1 seng1 uah8	367
+高中生活	kau1 tong1 senn1 uah8	367
 高中生物	kau1 tong1 seng1 mueh8	300
 高中畢業	kau1 tong1 pit8 ngiap8	1633
 高中畢業生	kau1 tong1 pit8 ngiap8 seng1	245
@@ -266541,7 +266539,7 @@ use_preset_vocabulary: false
 高行健	kau1 kiann5 kian6	469
 高要	kau1 iau3	632
 高要市	kau1 iau3 tshi6	602
-高要求	kau1 iau3 khiu5	435
+高要求	kau1 iau1 khiu5	435
 高見	kau1 kian3	792
 高視闊步	kau1 si6 khuah4 pou7	363
 高觀	kau1 kuan1	383

@@ -4,15 +4,20 @@
 """
 
 import csv
+import logging
 import re
 import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 
+import jieba
+
 from swatow import phonology, sandhi
 from swatow.chars import LITERARY, Chars, Example
 from swatow.forms import Forms
 from swatow.sources import DATA, read, table
+
+jieba.setLogLevel(logging.WARNING)
 
 # 用《潮汕方言白話字辭典》連字符寫法記錄連讀分組的來源，見 swatow/sandhi.py。
 HYPHENATED = ('entries', 'phrases', 'swatow2', 'swatow3')
@@ -259,27 +264,59 @@ class Lexicon:
         return total == 0 or counts[self.default(char)] / total < 0.9
 
     def compose(self, word: str) -> Entry:
-        """按已定讀音的詞切分（偏好長的片段），其餘逐字取預設讀音。"""
+        """按已定讀音的詞切分（偏好長的片段，以片段長度的平方計分），其餘逐字取預設讀音。
+
+        切分以 jieba 切出的普通話詞界為準：片段只能落在一個詞之內，或剛好由完整的詞組成，否則「四個人」會切出「個人」（ko6 zin5），「報名人數」會切出「名人」。但 jieba 切出的單字詞，常是動詞、介詞或形容詞帶下一個詞（「上｜樓梯」「爲｜我們」「大｜路上」），這時跨入下一詞的已知片段（「上樓」「爲我」「大路」）正好說明這個字的讀法，所以切分後仍是單字的單字詞，取從它開始的最長已知片段中這個字的讀音。反方向（片段在單字詞結束）不取，以免「四個｜人」從「個人」取 zin5。
+
+        詞尾預設在 jieba 詞的末尾也生效（「聽證會｜上」的「會」讀 hue6，「途中｜的」的「中」讀 tang1）。
+        """
+        bounds = self._word_bounds(word)
         best: list[tuple[float, list[str]]] = [(0.0, [])]
         for end in range(1, len(word) + 1):
             candidates = [(best[end - 1][0] - 0.1, best[end - 1][1] + [word[end - 1]])]
             for start in range(end - 1):
                 piece = word[start:end]
-                if piece != word and self.known(piece):
+                aligned = start in bounds and end in bounds or not any(start < b < end for b in bounds)
+                if piece != word and aligned and self.known(piece):
                     candidates.append((best[start][0] + len(piece) ** 2 - 0.1, best[start][1] + [piece]))
             best.append(max(candidates, key=lambda c: c[0]))
         tlo: list[str] = []
         doubtful = []
         pieces = best[-1][1]
+        position = 0
         for index, piece in enumerate(pieces):
             if len(piece) > 1:
                 tlo.extend(self.known(piece)[0])
+                position += len(piece)
                 continue
-            final = index == len(pieces) - 1 and piece in self.chars.final_defaults
-            tlo.append(self.chars.final_defaults[piece] if final else self.default(piece))
-            if not final and self.doubtful(piece):
-                doubtful.append(piece)
+            if lead := self._lead(word, position, bounds):
+                tlo.append(lead)
+            elif piece in self.chars.final_defaults and (index == len(pieces) - 1 or position + 1 in bounds and position not in bounds):
+                tlo.append(self.chars.final_defaults[piece])
+            else:
+                tlo.append(self.default(piece))
+                if self.doubtful(piece):
+                    doubtful.append(piece)
+            position += 1
         return Entry(word, tuple(tlo), self._weight(word, 0), '拼合：' + '｜'.join(pieces), doubtful)
+
+    def _lead(self, word: str, position: int, bounds: set[int]) -> str | None:
+        """單字詞跨入下一詞的最長已知片段中，該字的讀音；不是單字詞或沒有這種片段時為 None。"""
+        if position not in bounds or position + 1 not in bounds:
+            return None
+        for end in range(len(word) - (position == 0), position + 1, -1):
+            if known := self.known(word[position:end]):
+                return known[0][0]
+        return None
+
+    def _word_bounds(self, word: str) -> set[int]:
+        """jieba（關閉 HMM 新詞識別，結果只取決於其詞表）對簡體詞形切出的詞界位置。"""
+        simplified = self.forms.t2s.convert(word)
+        bounds, position = {0}, 0
+        for token in jieba.cut(simplified, HMM=False):
+            position += len(token)
+            bounds.add(position)
+        return bounds
 
     def entries(self) -> list[Entry]:
         result = []
