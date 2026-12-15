@@ -8075,3 +8075,12 @@
 有個人	u6 kai5 nang5		有一個人，同「三個人」；jieba 切作「有｜個人」，誤取「個人」（ko6 zin5）的讀音，補列整詞。
 熠	sip8	330	現代汕頭讀 sip8（見 data/chars.tsv「熠」），單字權重與 pujbase 首選的 ip8 對調。
 熠	ip8	10	按中古以母推出的讀書音，現代汕頭不用，權重降為最低。
+鏡中人	kiann3 tang1 nang5		鏡裏的人，「中」讀 tang1；jieba 切作「鏡｜中人」，誤取「中人」（中間人）的讀音，補列整詞。
+劇中人	kiah8 tang1 nang5		劇裏的人物，「中」讀 tang1；理由同「鏡中人」。
+戲中人	hi3 tang1 nang5		戲裏的人物，「中」讀 tang1；理由同「鏡中人」。
+套中人	thau3 tang1 nang5		契訶夫小說名，套子裏的人，「中」讀 tang1；理由同「鏡中人」。
+局中人	kek8 tang1 nang5		局內的人，「中」讀 tang1；理由同「鏡中人」。
+意中人	i3 tang1 nang5		心意裏的人，「中」讀 tang1，同「意中事」；理由同「鏡中人」。
+性情中人	senn3 tsheng5 tang1 nang5		屬性情一類的人，「中」作在內義讀 tang1；理由同「鏡中人」。
+同道中人	tang5 tau6 tang1 nang5		同道裏的人，「中」作在內義讀 tang1；理由同「鏡中人」。
+風塵中人	huang1 tin5 tang1 nang5		風塵裏的人，「中」作在內義讀 tang1；理由同「鏡中人」。
