@@ -2,6 +2,7 @@
 
 import csv
 import hashlib
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -20,7 +21,8 @@ def fetch() -> None:
         path = CACHE / source['id']
         if path.exists() and hashlib.sha256(path.read_bytes()).hexdigest() == source['sha256']:
             continue
-        url = f"https://raw.githubusercontent.com/{source['repo']}/{source['commit']}/{source['path']}"
+        # 路徑可含中文（如熟語辭典的「熟语合并版.txt」），須先百分號編碼。
+        url = f"https://raw.githubusercontent.com/{source['repo']}/{source['commit']}/{urllib.parse.quote(source['path'])}"
         data = urllib.request.urlopen(url, timeout=120).read()
         if hashlib.sha256(data).hexdigest() != source['sha256']:
             raise RuntimeError(f'{url} 的 SHA-256 與 data/sources.tsv 不符')
