@@ -34,8 +34,8 @@ TIERS = {
 FUCHENG = ('common', 'teochew', 'place', 'history', 'reign')
 TRADITIONAL = ('dieghv',)
 
-# 八股文沒有收的方言詞，按證據層級給權重。八股文二字詞（詞頻 100 以上）的中位數約 540，30000 約為第 99.3 百分位；
-# 汕頭本地詞要能勝過普通話說法（「食飯」對「喫飯」詞頻 31690），所以第 0 層取 30000。
+# 八股文沒有收的方言詞，按證據層級給權重；八股文詞頻為 0（只收詞形、未見用例）的詞同樣處理。八股文二字詞（詞頻 100 以上）的中位數約 540，
+# 30000 約為第 99.3 百分位；汕頭本地詞要能勝過普通話說法（「食飯」對「喫飯」詞頻 31690），所以第 0 層取 30000。
 DIALECT_WEIGHTS = (30000, 10000, 3000)
 ESSAY_MIN_WEIGHT = 100
 
@@ -122,15 +122,32 @@ class Lexicon:
         self.unaligned: list[tuple[Example, str]] = []
         for example in _raw_examples(chars):
             self._collect(example)
-        self.essay = {word: int(weight) for word, weight in (line.split('\t') for line in read('essay').splitlines())}
+        self.essay = self._essay()
         for word, weight in self.essay.items():
             for char in word:
                 if not self._ensure(char):
                     self.missing[char] += weight
-        self.places = {forms.traditional(name, f'divisions:{code}') for name, code in _place_names()}
-        self.places = {place for place in self.places if all(self._ensure(char) for char in place)}
+        self.places: set[str] = set()
+        for name, code in _place_names():
+            reference = f'divisions:{code}'
+            place = forms.normalize(forms.traditional(name, reference), reference)
+            if all(self._ensure(char) for char in place):
+                self.places.add(place)
         self.usage = self._usage()
         self.decisions = self._decisions()
+
+    def _essay(self) -> dict[str, int]:
+        """八股文的詞形與詞頻。八股文夾有非標準字形的詞（如「巔峰」「粽子」），換成標準字形；它們的詞頻照抄自標準字形的同一詞，所以兩者取較大者，不相加。
+
+        單字不換：一簡對多繁的單字（如「并」）無從按上下文定字，單字頻次只用來分攤讀音權重。
+        """
+        essay: dict[str, int] = {}
+        for line in read('essay').splitlines():
+            word, weight = line.split('\t')
+            if len(word) > 1:
+                word = self.forms.normalize(word, f'essay:{word}')
+            essay[word] = max(essay.get(word, 0), int(weight))
+        return essay
 
     def _ensure(self, char: str) -> bool:
         """字表沒有的字先借異體讀音，再試府城字音。"""
@@ -146,7 +163,8 @@ class Lexicon:
         for form, (codes, separators) in pairs:
             if len(form) < 2 or not is_han(form):
                 continue
-            word = form if example.origin in TRADITIONAL else self.forms.traditional(form, f'{example.origin}:{example.line}')
+            reference = f'{example.origin}:{example.line}'
+            word = form if example.origin in TRADITIONAL else self.forms.traditional(form, reference)
             try:
                 tlo = self._align(word, codes, example.origin)
             except ValueError:
@@ -154,8 +172,10 @@ class Lexicon:
             if tlo is None:
                 self.unaligned.append((example, word))
             else:
+                # 讀音按來源原字對齊（如「拚命」的「拚」piann3），詞形換成標準字形（「拼命」）。
                 notation = sandhi.join(tlo, separators) if separators else None
-                self.evidence[word].append(Evidence(word, tlo, example.origin, example.line, notation))
+                standard = self.forms.normalize(word, reference)
+                self.evidence[standard].append(Evidence(standard, tlo, example.origin, example.line, notation))
 
     def _align(self, word: str, codes: list[str], origin: str) -> tuple[str, ...] | None:
         if len(word) != len(codes):
@@ -264,12 +284,12 @@ class Lexicon:
         result = []
         words = set(self.evidence) | self.places | {w for w in self.decisions if len(w) > 1}
         words |= {w for w, weight in self.essay.items() if len(w) > 1 and weight >= ESSAY_MIN_WEIGHT and all(ch in self.chars.readings for ch in w)}
-        for word in sorted(w for w in words if all(self.forms.standard(ch) for ch in w)):
+        for word in sorted(words):
             if word in self.decisions:
                 readings = [(tlo, weight, notation) for tlo, weight, notation in self.decisions[word] if tlo is not None]
                 for rank, (tlo, weight, notation) in enumerate(readings):
                     notations = [notation] if notation else self.notations(word, tlo)
-                    result.append(Entry(word, tlo, weight or self._weight(word, 0) // (rank + 1), '人工判斷', notations=notations))
+                    result.append(Entry(word, tlo, self._weight(word, 0) // (rank + 1) if weight is None else weight, '人工判斷', notations=notations))
                 continue
             if word in self.evidence:
                 tier = min(e.tier for e in self.evidence[word])

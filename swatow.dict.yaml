@@ -1535,8 +1535,8 @@ use_preset_vocabulary: false
 呼	hou1	499
 呼	khou1	118
 呼	kho1	59
-命	miann7	3195
-命	meng6	2551
+命	miann7	3246
+命	meng6	2500
 呾	tann3	200000
 咀	tsu1	794
 咂	tsap4	731
@@ -4288,7 +4288,7 @@ use_preset_vocabulary: false
 拴	tshuan5	471
 拶	tsat4	469
 拷	khau2	1654
-拼	pheng1	3080
+拼	pheng1	2219
 拽	tshuah4	234
 拽	tshua7	234
 拽	hi6	1364
@@ -23334,6 +23334,7 @@ use_preset_vocabulary: false
 並列關係	peng6 liat8 kuan1 hi6	449
 並制定	peng6 tsi3 tiann7	196
 並加以	peng6 kia1 inn2	515
+並包	peng6 pau1	504
 並及時	peng6 kip8 si5	442
 並取得	peng6 tshu2 tit4	536
 並受到	peng6 siu6 kau3	108
@@ -37303,6 +37304,7 @@ use_preset_vocabulary: false
 倍感	pue6 kam2	1224
 倍數	pue6 siau3	1536
 倍於	pue6 ur1	244
+倍日並行	pue6 zit8 peng6 kiann5	241
 倍率	pue6 lut8	603
 倍的	pue6 ti1	1012
 倍足綱	pue6 tsok4 kang1	222
@@ -37522,6 +37524,8 @@ use_preset_vocabulary: false
 倒閉了	to2 pi6 liau3	1443
 倒開	to2 khai1	397
 倒閣	to2 koh4	384
+倒霉	to2 bue5	2618
+倒霉鬼	to2 bue5 kui2	525
 倒頭	to2 thau5	596
 倒騰	to2 theng5	707
 倒黴了	to2 bue5 liau3	162
@@ -45729,6 +45733,8 @@ use_preset_vocabulary: false
 兼善	kiam1 sian6	465
 兼善天下	kiam1 sian6 thinn1 e6	405
 兼容	kiam1 iong5	3635
+兼容並包	kiam1 iong5 peng6 pau1	479
+兼容並蓄	kiam1 iong5 peng6 thiok4	503
 兼容問題	kiam1 iong5 mung7 toi5	122
 兼容性	kiam1 iong5 senn3	1687
 兼容性問題	kiam1 iong5 senn3 mung7 toi5	209
@@ -45736,6 +45742,7 @@ use_preset_vocabulary: false
 兼得	kiam1 tit4	779
 兼愛	kiam1 ainn3	503
 兼收	kiam1 siu1	578
+兼收並蓄	kiam1 siu1 peng6 thiok4	513
 兼施	kiam1 si1	579
 兼旬	kiam1 sun5	279
 兼有	kiam1 u6	829
@@ -45745,6 +45752,7 @@ use_preset_vocabulary: false
 兼祧	kiam1 thiau1	314
 兼程	kiam1 thiann5	613
 兼管	kiam1 kuan2	508
+兼籌並顧	kiam1 thiu5 peng6 ku3	199
 兼而有之	kiam1 zur5 u6 tsur1	530
 兼職	kiam1 tseh4	9265
 兼職工作	kiam1 tseh4 kang1 tsak4	180
@@ -52650,7 +52658,7 @@ use_preset_vocabulary: false
 努力實現	no3 lat8 sit8 hin7	874
 努力工作	no3 lat8 kang1 tsak4	1263
 努力想	no3 lat8 sionn6	133
-努力拼搏	no3 lat8 pheng1 phak4	185
+努力拼搏	no3 lat8 piann3 phak4	185
 努力提高	no3 lat8 thi5 kau1	946
 努力爭取	no3 lat8 tsenn1 tshu2	272
 努力的	no3 lat8 ti1	3939
@@ -100558,6 +100566,8 @@ use_preset_vocabulary: false
 年齡結構	ninn5 leng5 kat4 kou3	142
 年齡限制	ninn5 leng5 han6 tsi3	329
 年齡階段	ninn5 leng5 kai1 tng7	300
+幷州	peng6 tsiu1	590
+幷州剪	peng6 tsiu1 tsoinn2	128
 幸不辱命	heng6 put4 zok8 miann7	390
 幸事	heng6 sur7	574
 幸位	heng6 ui7	177
@@ -109233,6 +109243,8 @@ use_preset_vocabulary: false
 恐龍蛋	khiong2 leng5 tan3	550
 恐龍類	khiong2 leng5 lui7	337
 恐龍骨	khiong2 leng5 kut4	342
+恒大	heng5 tai6	5258
+恒生科技	heng5 seng1 khue1 ki6	120
 恓惶	tshi1 huang5	347
 恕一下	su3 tsek8 e7	30000
 恕不	su3 put4	627
@@ -119243,6 +119255,7 @@ use_preset_vocabulary: false
 抹面	buah4 min7	510
 抹香鯨	buah4 hiang1 kheng5	469
 抹黑	buah4 hek4	1943
+抻麪	tian2 minn7	449
 押上	ah4 tsionn7	163
 押中	ah4 tang1	363
 押中了	ah4 tong1 liau3	126
@@ -120889,10 +120902,13 @@ use_preset_vocabulary: false
 拼刺刀	pheng1 tshng3 to1	472
 拼力	pheng1 lat8	470
 拼勁	pheng1 kenn3	246
+拼去	pheng1 khur3	153
 拼合	pheng1 hah8	529
 拼命	pheng1 miann7	6893
+拼命	piann3 miann7	3446
 拼命三郎	pheng1 miann7 sann1 nng5	519
 拼命工作	pheng1 miann7 kang1 tsak4	166
+拼命幹	pheng1 miann7 kan3	242
 拼命掙扎	pheng1 miann7 tseng1 tsat4	107
 拼命的	pheng1 miann7 ti1	973
 拼命討好	pheng1 miann7 tho2 ho2	317
@@ -120919,9 +120935,10 @@ use_preset_vocabulary: false
 拼拼	pheng1 pheng1	493
 拼拼湊湊	pheng1 pheng1 tshou3 tshou3	433
 拼拼看	pheng1 pheng1 thoinn2	382
+拼捨	pheng1 sia2	190
 拼接	pheng1 tsih4	2654
-拼搏	pheng1 phak4	1602
-拼搏精神	pheng1 phak4 tseng1 sin5	110
+拼搏	piann3 phak4	1602
+拼搏精神	piann3 phak4 tseng1 sin5	110
 拼搶	pheng1 tshionn2	737
 拼攏	pheng1 long2	311
 拼攢	pheng1 tsan3	138
@@ -120931,6 +120948,7 @@ use_preset_vocabulary: false
 拼板膠	pheng1 pan2 ka1	404
 拼板舟	pheng1 pan2 tsiu1	135
 拼板遊戲	pheng1 pan2 iu5 hi3	279
+拼棄	pheng1 khi3	309
 拼死	pheng1 si2	772
 拼死拼活	pheng1 si2 pheng1 uah8	529
 拼殺	pheng1 suah4	723
@@ -150689,7 +150707,7 @@ use_preset_vocabulary: false
 步步驚魂	pou7 pou7 kiann1 hun5	391
 步步高	pou7 pou7 kau1	865
 步步高升	pou7 pou7 kau1 seng1	562
-步步高昇	pou7 pou7 kau1 seng1	108
+步步高昇	pou7 pou7 kau1 seng1	400
 步武	pou7 bu2	380
 步法	pou7 huap4	800
 步測	pou7 tshek4	374
@@ -152608,7 +152626,7 @@ use_preset_vocabulary: false
 比手劃腳	pi2 tshiu2 ueh8 kha1	400
 比手畫腳	pi2 tshiu2 ue7 kha1	390
 比才	pi2 tshai5	519
-比拼	pi2 pheng1	1473
+比拼	pi2 piann3	1473
 比擬	pi2 ngi2	1081
 比數	pi2 siau3	466
 比斯特	pi2 sur1 tek8	403
@@ -158248,6 +158266,7 @@ use_preset_vocabulary: false
 洋鬼子	ionn5 kui2 tsur2	564
 洋鹼	ionn5 kiam2	289
 洋麪	ionn5 minn7	536
+洒家	soi2 ke1	525
 洗一下	soi2 tsek8 e7	146
 洗一次	soi2 tsek8 tshur3	468
 洗一洗	soi2 tsek8 soi2	119
@@ -194273,8 +194292,10 @@ use_preset_vocabulary: false
 粿條麪	kue2 tiau5 minn7	3000
 粿汁	kue2 tsap4	26
 糅合	ziu3 hah8	606
+糉子	tsang3 tsur2	1656
 糉球	tsang3 kiu5	10000
 糉球縛	tsang3 kiu5 pak8	30000
+糉粑葉	tsang3 pa1 hioh8	197
 糊了	hu5 liau3	571
 糊住	hu5 tsu6	431
 糊刷	hu5 sueh4	174
@@ -194485,6 +194506,7 @@ use_preset_vocabulary: false
 糯米紙	tsut8 bi2 tsua2	372
 糯米豬腸	tsut8 bi2 tur1 tng5	10000
 糯米飯	tsut8 bi2 pung7	171
+糯米餈	tsut8 bi2 tshur5	496
 糯糯的	tsut8 tsut8 ti1	132
 糯麥	tsut8 beh8	221
 糰子	thuan5 tsur2	596
@@ -201390,7 +201412,7 @@ use_preset_vocabulary: false
 美餐	mui2 tshan1	563
 美饌	mui2 tsuan6	414
 美體	mui2 thi2	898
-美體小鋪	mui2 thi2 siau2 phou1	500
+美體小鋪	mui2 thi2 siau2 phou1	570
 美髮	mui2 huat4	1204
 美髮師	mui2 huat4 sur1	593
 美髮店	mui2 huat4 tiam3	613
@@ -204877,6 +204899,7 @@ use_preset_vocabulary: false
 肉票	nek8 phio3	492
 肉禽	nek8 khim5	514
 肉穗花序	nek8 sui7 hue1 su6	368
+肉糉	nek8 tsang3	537
 肉糜	nek8 mi5	503
 肉紅	nek8 ang5	383
 肉絲	nek8 si1	853
@@ -223053,6 +223076,7 @@ use_preset_vocabulary: false
 觸類旁通	tshok4 lui7 phang5 thong1	520
 觸鬚	tshok4 tshiu1	540
 觸點	tshok4 tiam2	763
+觸黴頭	tshok4 bue5 thau5	412
 言下	ngan5 e6	591
 言下之意	ngan5 e6 tsur1 i3	555
 言不及義	ngan5 put4 kip8 ngi6	416
@@ -231837,6 +231861,7 @@ use_preset_vocabulary: false
 走高	tsau2 kau1	1373
 走鬼	tsau2 kui2	511
 走點	tsau2 tiam2	479
+走黴運	tsau2 bue5 un7	440
 赳赳	kiu2 kiu2	478
 赳赳武夫	kiu2 kiu2 bu2 hu1	371
 赴中國	hu3 tong1 kok4	499
@@ -238473,6 +238498,7 @@ use_preset_vocabulary: false
 這其中	tse2 khi5 tang1	5213
 這具	tse2 ku6	579
 這出	tse2 tshut4	153
+這出戲	tse2 tshut4 hi3	135
 這分明	tse2 hun1 meng5	239
 這到底	tse2 kau3 toi2	249
 這則	tse2 tsek4	859
@@ -263194,7 +263220,7 @@ use_preset_vocabulary: false
 餅鐺	piann2 tang1	588
 餅餌	piann2 zi7	318
 餅餡	piann2 ann7	339
-餈粑	tshur5 pa1	245
+餈粑	tshur5 pa1	542
 餉客	hiang3 kheh4	247
 餉銀	hiang3 ngurn5	462
 養下來	iang2 hia6 lai5	336
@@ -268254,6 +268280,7 @@ use_preset_vocabulary: false
 鷺序	lu6 su6	193
 鷺鷥	lu6 si1	498
 鸂鶒	khoi1 thek4	367
+鸕鷀	lu5 tsur1	535
 鸚哥	eng1 ko1	485
 鸚哥魚	eng1 ko1 hur5	10000
 鸚鵡	eng1 bu2	1085
@@ -269244,6 +269271,7 @@ use_preset_vocabulary: false
 黃鈺筑	ng5 gek8 tok4	182
 黃銅	ng5 tang5	648
 黃銅礦	ng5 tang5 khuang3	422
+黃鍾公	ng5 tseng1 kong1	112
 黃鐘	ng5 tseng1	529
 黃鐘大呂	ng5 tseng1 tai6 lur6	439
 黃鐘毀棄	ng5 tseng1 huinn2 khi3	333
@@ -270177,8 +270205,11 @@ use_preset_vocabulary: false
 黯然銷魂	am3 zian5 siau1 hun5	537
 黴乾菜	bue5 kan1 tshai3	474
 黴味	bue5 bi7	536
+黴天	bue5 thian1	355
 黴女	bue5 nng2	352
 黴毒	bue5 tak8	358
+黴氣	bue5 khi3	485
+黴氣沖天	bue5 khi3 tshong1 thian1	238
 黴潮	bue5 tio5	237
 黴爛	bue5 nuann7	501
 黴病	bue5 penn7	576
@@ -270186,6 +270217,9 @@ use_preset_vocabulary: false
 黴菌	bue5 khun2	979
 黴菌毒素	bue5 khun2 tak8 su3	467
 黴變	bue5 pian3	578
+黴運	bue5 un7	590
+黴運當頭	bue5 un7 tng1 thau5	423
+黴雨	bue5 hou6	414
 黴黑	bue5 hek4	253
 黴黴	bue5 bue5	2933
 黷武	tok8 bu2	490

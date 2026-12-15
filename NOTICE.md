@@ -6,7 +6,7 @@
 
 | 來源 | 用途 | 授權 |
 |---|---|---|
-| [kahaani/dieghv](https://github.com/kahaani/dieghv) 的汕頭表 `suantau.dict.yaml`（騰達據吳華重、林適民主編《潮州音字典》錄入） | 汕頭市區字音的主要依據，以及 90 條整詞讀音 | GPL-3.0 |
+| [kahaani/dieghv](https://github.com/kahaani/dieghv) 的汕頭表 `suantau.dict.yaml`（騰達據吳華重、林適民主編《潮州音字典》錄入） | 汕頭市區字音的主要依據，以及少量整詞讀音 | GPL-3.0 |
 | [pujdict/pujbase](https://github.com/pujdict/pujbase) 的字表 `entries.yml`、詞表 `phrases.yml`、口音規則 `fuzzy_rules.yml` | 潮羅韻部（-n/-ng 等）、文白讀與常用度標記、例詞與詞條讀音、汕頭市區口音規則 | 資料 CC BY-SA 4.0 |
 | [pujdict/pujcorpora](https://github.com/pujdict/pujcorpora) 的《汕頭方言詞彙（二）（三）》整理本 | 汕頭口語詞的整詞讀音 | 隨 pujbase 資料發佈，未另附授權 |
 | [p1an-lin-jung/Dictionary_of_Teochew_Dialect_Phraseology](https://github.com/p1an-lin-jung/Dictionary_of_Teochew_Dialect_Phraseology)（林倫倫《潮汕方言熟語辭典》整理本） | 熟語詞頭的汕頭讀音 | 整理本未附授權，原書版權屬作者及出版社 |

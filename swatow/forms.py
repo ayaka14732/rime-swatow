@@ -39,3 +39,12 @@ class Forms:
         converted = self.s2t.convert(form)
         self.unchecked.setdefault(form, (converted, set()))[1].add(reference)
         return converted
+
+    def normalize(self, word: str, reference: str) -> str:
+        """繁體詞形換成 OpenCC 標準：各字都是標準字形時照舊，否則轉成簡體再按 `traditional()` 轉回。
+
+        字形以 OpenCC 對整詞的轉換結果為準，所以「粽子」作「糉子」、「巔峰」作「巔峯」，「倒霉」「恒大」則照 OpenCC 的詞組表保留。
+        """
+        if all(self.standard(ch) for ch in word):
+            return word
+        return self.traditional(self.t2s.convert(word), reference)
