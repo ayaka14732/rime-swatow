@@ -325,9 +325,11 @@ class Lexicon:
         for word in sorted(words):
             if word in self.decisions:
                 readings = [(tlo, weight, notation) for tlo, weight, notation in self.decisions[word] if tlo is not None]
+                # 八股文沒有的詞，有整詞證據時按證據層級給權重，沒有證據的人工判斷按第 0 層（方言詞）給。
+                tier = min((e.tier for e in self.evidence.get(word, ())), default=0)
                 for rank, (tlo, weight, notation) in enumerate(readings):
                     notations = [notation] if notation else self.notations(word, tlo)
-                    result.append(Entry(word, tlo, self._weight(word, 0) // (rank + 1) if weight is None else weight, '人工判斷', notations=notations))
+                    result.append(Entry(word, tlo, self._weight(word, tier) // (rank + 1) if weight is None else weight, '人工判斷', notations=notations))
                 continue
             if word in self.evidence:
                 tier = min(e.tier for e in self.evidence[word])
