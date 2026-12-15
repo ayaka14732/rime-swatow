@@ -12357,8 +12357,8 @@ use_preset_vocabulary: false
 醕	sun5	285
 醚	mi5	784
 醛	tshuan5	793
-醜	tshiu2	318
-醜	thiu2	953
+醜	tshiu2	636
+醜	thiu2	636
 醞	un1	625
 醢	ai2	522
 醤	tsionn3	375
@@ -26877,7 +26877,6 @@ use_preset_vocabulary: false
 乾癮	kan1 in2	432
 乾白	kan1 peh8	531
 乾的	kan1 ti1	4854
-乾的事	kan1 ti1 sur7	817
 乾皮	kan1 phue5	402
 乾盛世	kan1 seng6 si3	335
 乾眼	kan1 ngan2	447
@@ -49795,7 +49794,7 @@ use_preset_vocabulary: false
 刮骨療毒	kuah4 kut4 liau5 tak8	453
 刮鬍	kuah4 hou5	536
 刮鬍刀	kuah4 hou5 to1	502
-刮鬍子	kuah4 hou5 tsur2	556
+刮鬍子	kuah4 hu5 tsur2	556
 刮鬚	kuah4 tshiu1	385
 刮鼻子	kuah4 phinn7 tsur2	344
 到一個	kau3 tsek8 kai5	2261
@@ -64725,9 +64724,9 @@ use_preset_vocabulary: false
 吹風胡哨	tshue1 huang1 hu5 sau3	107
 吹髮	tshue1 huat4	449
 吹鬍	tshue1 hou5	336
-吹鬍子	tshue1 hou5 tsur2	501
-吹鬍子瞪眼	tshue1 hou5 tsur2 theng5 ngan2	477
-吹鬍子瞪眼睛	tshue1 hou5 tsur2 theng5 ngan2 tseng1	411
+吹鬍子	tshue1 hu5 tsur2	501
+吹鬍子瞪眼	tshue1 hu5 tsur2 theng5 ngan2	477
+吹鬍子瞪眼睛	tshue1 hu5 tsur2 theng5 ngan2 tseng1	411
 吹鼓手	tshue1 kou2 tshiu2	477
 吻了	mut4 liau3	826
 吻你	mut4 lur2	877
@@ -76584,7 +76583,6 @@ use_preset_vocabulary: false
 塗塗改改	thu5 thu5 koi2 koi2	363
 塗好	thu5 ho2	480
 塗完	thu5 uan5	139
-塗家	thu5 ke1	512
 塗寫	thu5 sia2	498
 塗層	thu5 tsan5	2444
 塗山	thu5 suann1	541
@@ -81446,7 +81444,7 @@ use_preset_vocabulary: false
 大體上	tai6 thi2 tsionn7	1619
 大體相同	tai6 thi2 siang1 tang5	102
 大體積	tai6 thi2 tseh4	111
-大鬍子	tai6 hou5 tsur2	792
+大鬍子	tai6 hu5 tsur2	792
 大鬧	tai6 nau7	865
 大鬧一場	tai6 nau7 tsek8 tionn5	464
 大鬧天宮	tai6 nau7 thian1 keng1	569
@@ -94348,7 +94346,7 @@ use_preset_vocabulary: false
 小高潮	siau2 kau1 tio5	260
 小高爐	siau2 kau1 lou5	408
 小鬆糕	siau2 song1 ko1	249
-小鬍子	siau2 hou5 tsur2	570
+小鬍子	siau2 hu5 tsur2	570
 小鬚鯨	siau2 tshiu1 kheng5	324
 小鬼	siau2 kui2	1391
 小鬼子	siau2 kui2 tsur2	114
@@ -96441,7 +96439,7 @@ use_preset_vocabulary: false
 山羊絨	suann1 ionn5 zong5	507
 山羊肉	suann1 ionn5 nek8	435
 山羊鬍	suann1 ionn5 hou5	462
-山羊鬍子	suann1 ionn5 hou5 tsur2	463
+山羊鬍子	suann1 ionn5 hu5 tsur2	463
 山羊鬚	suann1 ionn5 tshiu1	317
 山羌	suann1 kiang1	350
 山美	suann1 bue2	10000
@@ -174307,7 +174305,7 @@ use_preset_vocabulary: false
 理髮廳	li2 huat4 thiann1	406
 理髮院	li2 huat4 inn7	289
 理髮館	li2 huat4 kuan2	427
-理鬍子	li2 hou5 tsur2	228
+理鬍子	li2 hu5 tsur2	228
 琉球	liu5 kiu5	717
 琉球人	liu5 kiu5 nang5	392
 琉球國	liu5 kiu5 kok4	428
@@ -177161,7 +177159,7 @@ use_preset_vocabulary: false
 留香	liu5 hiang1	602
 留駐	liu5 tsu6	537
 留髮	liu5 huat4	439
-留鬍子	liu5 hou5 tsur2	473
+留鬍子	liu5 hu5 tsur2	473
 留鬍鬚	liu5 hou5 tshiu1	418
 留鳥	liu5 tsiau2	444
 留點	liu5 tiam2	954
@@ -180259,7 +180257,7 @@ use_preset_vocabulary: false
 白髮青衫	peh8 huat4 tshenn1 sann1	176
 白髮齊眉	peh8 huat4 tshi5 bai5	335
 白鬍	peh8 hou5	420
-白鬍子	peh8 hou5 tsur2	765
+白鬍子	peh8 hu5 tsur2	765
 白鬚	peh8 tshiu1	502
 白鬼	peh8 kui2	426
 白魚	peh8 hur5	510
@@ -182798,7 +182796,7 @@ use_preset_vocabulary: false
 眉毛	bai5 mo5	3351
 眉毛的	bai5 mo5 ti1	327
 眉毛鉗	bai5 mo5 khinn5	293
-眉毛鬍子一把抓	bai5 mo5 hou5 tsur2 tsek8 pe2 tsua1	425
+眉毛鬍子一把抓	bai5 mo5 hu5 tsur2 tsek8 pe2 tsua1	425
 眉清目秀	bai5 tsheng1 mak8 siu3	541
 眉皺皺	bai5 niau3 niau3	10000
 眉目	bai5 mak8	867
@@ -195205,7 +195203,7 @@ use_preset_vocabulary: false
 紅高粱	ang5 kau1 liang5	549
 紅髮	ang5 huat4	707
 紅髮女郎	ang5 huat4 nng2 lang5	373
-紅鬍子	ang5 hou5 tsur2	493
+紅鬍子	ang5 hu5 tsur2	493
 紅鬚綠眼	ang5 tshiu1 lek8 ngan2	166
 紅魔	ang5 mo5	920
 紅魔鬼	ang5 mo5 kui2	442
@@ -196882,7 +196880,7 @@ use_preset_vocabulary: false
 絡繹不絕	lok8 ek8 put4 tsoh8	832
 絡繹於途	lok8 ek8 ur1 thu5	316
 絡腮鬍	lok8 sai1 hou5	499
-絡腮鬍子	lok8 sai1 hou5 tsur2	516
+絡腮鬍子	lok8 sai1 hu5 tsur2	516
 絡頭	lok8 thau5	300
 絢爛	hian3 lan6	1009
 絢爛歸於平淡	hian3 lan6 kui1 ur1 pheng5 tann6	329
@@ -202235,6 +202233,7 @@ use_preset_vocabulary: false
 老下去	lau6 hia6 khur3	391
 老不修	lau6 put4 siu1	360
 老不死	lau6 put4 si2	568
+老丑	lau6 thiu2	30000
 老世交	lau6 si3 kau1	184
 老中	lau6 tang1	475
 老中醫	lau6 tong1 ui1	721
@@ -202776,7 +202775,6 @@ use_preset_vocabulary: false
 老鄉	lau6 hionn1	2517
 老酒	lau6 tsiu2	718
 老醋	lau6 tshou3	492
-老醜	lau6 thiu2	30000
 老金	lau6 kim1	687
 老鋪	lau6 phou1	451
 老鐵	lau6 thih4	850
@@ -215099,7 +215097,7 @@ use_preset_vocabulary: false
 蔥薑蒜	tshang1 kionn1 sng3	525
 蔥蘢	tshang1 long5	579
 蔥頭	tshang1 thau5	574
-蔥鬍子	tshang1 hou5 tsur2	166
+蔥鬍子	tshang1 hu5 tsur2	166
 蔥鬱	tshang1 ut4	574
 蔥黃	tshang1 ng5	292
 蔫了	ian1 liau3	121
@@ -215674,7 +215672,7 @@ use_preset_vocabulary: false
 藍顏知己	nann5 nguan5 ti1 ki2	600
 藍飾帶花	nann5 sek4 tua3 hue1	162
 藍髮	nann5 huat4	502
-藍鬍子	nann5 hou5 tsur2	448
+藍鬍子	nann5 hu5 tsur2	448
 藍魔	nann5 mo5	854
 藍鯨	nann5 kheng5	546
 藍鳥	nann5 tsiau2	186
@@ -240062,7 +240060,7 @@ use_preset_vocabulary: false
 連體嬰	lian5 thi2 eng1	466
 連體嬰兒	lian5 thi2 eng1 zi5	462
 連體雙胞胎	lian5 thi2 sang1 pau1 tho1	375
-連鬢鬍子	lian5 pin3 hou5 tsur2	304
+連鬢鬍子	lian5 pin3 hu5 tsur2	304
 連麥	lian5 beh8	242
 連點	lian5 tiam2	201
 逮住	tai6 tsu6	742
@@ -261577,7 +261575,7 @@ use_preset_vocabulary: false
 頭髮上	thau5 huat4 tsionn7	273
 頭髮上指	thau5 huat4 tsionn7 tsi2	244
 頭髮花白	thau5 huat4 hue1 peh8	137
-頭髮鬍子一把抓	thau5 huat4 hou5 tsur2 tsek8 pe2 tsua1	206
+頭髮鬍子一把抓	thau5 huat4 hu5 tsur2 tsek8 pe2 tsua1	206
 頰上三毛	kih4 tsionn7 sann1 mo5	174
 頰上添毫	kih4 tsionn7 thiam1 hau5	149
 頰溝	kih4 kau1	10000
@@ -266869,11 +266867,11 @@ use_preset_vocabulary: false
 鬈毛	kuan2 mo5	347
 鬈髮	kuan2 huat4	433
 鬍匪	hou5 huinn2	384
-鬍子	hou5 tsur2	2343
-鬍子工程	hou5 tsur2 kang1 thiann5	287
-鬍子拉碴	hou5 tsur2 la1 tsa1	465
-鬍子渣	hou5 tsur2 tsa1	363
-鬍子阿姨	hou5 tsur2 a1 i5	128
+鬍子	hu5 tsur2	2343
+鬍子工程	hu5 tsur2 kang1 thiann5	287
+鬍子拉碴	hu5 tsur2 la1 tsa1	465
+鬍子渣	hu5 tsur2 tsa1	363
+鬍子阿姨	hu5 tsur2 a1 i5	128
 鬍梢	hou5 sau1	315
 鬍渣	hou5 tsa1	509
 鬍碴子	hou5 tsa1 tsur2	248
